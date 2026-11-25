@@ -29,7 +29,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11009.8,
+      "FrequencyMHz": 11009.5,
       "Polarization": "H",
       "SymbolRateKs": 8750,
       "Fec": "1/4",
@@ -56,7 +56,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11075.3,
+      "FrequencyMHz": 11075,
       "Polarization": "V",
       "SymbolRateKs": 2700,
       "Fec": "3/4",
@@ -65,7 +65,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11090.5,
+      "FrequencyMHz": 11090.2,
       "Polarization": "V",
       "SymbolRateKs": 4000,
       "Fec": "1/2",
@@ -74,10 +74,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11105.4,
+      "FrequencyMHz": 11105.1,
       "Polarization": "V",
       "SymbolRateKs": 3333,
-      "Fec": "3/5",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11110.8,
+      "FrequencyMHz": 11110.5,
       "Polarization": "V",
       "SymbolRateKs": 1904,
       "Fec": "1/4",
@@ -111,16 +111,34 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11126.6,
+      "FrequencyMHz": 11126.3,
       "Polarization": "V",
       "SymbolRateKs": 7053,
-      "Fec": "3/4",
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11221.3,
+      "FrequencyMHz": 11169.3,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11173.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11220.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -227,7 +245,16 @@
       ]
     },
     {
-      "FrequencyMHz": 11262.8,
+      "FrequencyMHz": 11261.7,
+      "Polarization": "V",
+      "SymbolRateKs": 39485,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11262.4,
       "Polarization": "H",
       "SymbolRateKs": 34250,
       "Fec": "3/4",
@@ -236,16 +263,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11304.3,
+      "FrequencyMHz": 11303.9,
       "Polarization": "H",
       "SymbolRateKs": 20000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11345.8,
+      "FrequencyMHz": 11345.4,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -385,7 +412,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11387.3,
+      "FrequencyMHz": 11386.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -394,16 +421,40 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11416.7,
+      "FrequencyMHz": 11387.1,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11416.5,
       "Polarization": "V",
       "SymbolRateKs": 5000,
       "Fec": "1/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "5GEMA",
+          "Package": "Eutelsat",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "IP/MAC NOTIFICATION",
+          "Package": "Eutelsat",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
-      "FrequencyMHz": 11428.8,
+      "FrequencyMHz": 11428.4,
       "Polarization": "H",
       "SymbolRateKs": 34250,
       "Fec": "3/4",
@@ -412,16 +463,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11459.2,
+      "FrequencyMHz": 11457.6,
       "Polarization": "V",
-      "SymbolRateKs": 1905,
-      "Fec": "None",
+      "SymbolRateKs": 3810,
+      "Fec": "5/6",
       "Standard": "DVB-S2X",
-      "Modulation": "AUTOStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11462.2,
+      "FrequencyMHz": 11461.9,
       "Polarization": "V",
       "SymbolRateKs": 3220,
       "Fec": "5/6",
@@ -440,16 +491,25 @@
       ]
     },
     {
-      "FrequencyMHz": 11470.2,
+      "FrequencyMHz": 11465.9,
       "Polarization": "V",
-      "SymbolRateKs": 3200,
+      "SymbolRateKs": 3220,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11473.2,
+      "FrequencyMHz": 11469.9,
+      "Polarization": "V",
+      "SymbolRateKs": 1750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11472.9,
       "Polarization": "V",
       "SymbolRateKs": 1750,
       "Fec": "5/6",
@@ -477,7 +537,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11483.4,
+      "FrequencyMHz": 11482.9,
       "Polarization": "V",
       "SymbolRateKs": 3700,
       "Fec": "5/6",
@@ -491,7 +551,7 @@
       "SymbolRateKs": 1500,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -504,21 +564,30 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11490.5,
+      "FrequencyMHz": 11490.2,
       "Polarization": "H",
       "SymbolRateKs": 46000,
-      "Fec": "1/2",
+      "Fec": "None",
       "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11491.9,
+      "Polarization": "V",
+      "SymbolRateKs": 2963,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11501.6,
+      "FrequencyMHz": 11501.4,
       "Polarization": "V",
       "SymbolRateKs": 7300,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -527,11 +596,11 @@
       "SymbolRateKs": 3810,
       "Fec": "3/5",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11508.3,
+      "FrequencyMHz": 11507.9,
       "Polarization": "V",
       "SymbolRateKs": 2800,
       "Fec": "2/3",
@@ -550,16 +619,16 @@
       ]
     },
     {
-      "FrequencyMHz": 11513.4,
+      "FrequencyMHz": 11513.1,
       "Polarization": "V",
       "SymbolRateKs": 1048,
-      "Fec": "5/11",
+      "Fec": "2/3",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11518,
+      "FrequencyMHz": 11517.7,
       "Polarization": "V",
       "SymbolRateKs": 7069,
       "Fec": "1/2",
@@ -568,10 +637,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11521.2,
+      "FrequencyMHz": 11520.8,
       "Polarization": "H",
       "SymbolRateKs": 12380,
-      "Fec": "1/2",
+      "Fec": "3/5",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": [
@@ -587,10 +656,19 @@
       ]
     },
     {
-      "FrequencyMHz": 11541.4,
+      "FrequencyMHz": 11535.7,
+      "Polarization": "V",
+      "SymbolRateKs": 500,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11541.1,
       "Polarization": "V",
       "SymbolRateKs": 6582,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -627,22 +705,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11555.9,
-      "Polarization": "H",
-      "SymbolRateKs": 16667,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11555.9,
+      "FrequencyMHz": 11555.6,
       "Polarization": "V",
       "SymbolRateKs": 3333,
       "Fec": "3/4",
@@ -651,30 +720,48 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11556.1,
+      "FrequencyMHz": 11555.9,
       "Polarization": "H",
       "SymbolRateKs": 16667,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11562,
-      "Polarization": "V",
-      "SymbolRateKs": 6666,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11569.8,
+      "FrequencyMHz": 11559.7,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11563.6,
+      "Polarization": "V",
+      "SymbolRateKs": 3200,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11567.7,
+      "Polarization": "V",
+      "SymbolRateKs": 3200,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11569.4,
       "Polarization": "H",
       "SymbolRateKs": 7048,
-      "Fec": "1/3",
+      "Fec": "26/45",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -683,24 +770,24 @@
       "SymbolRateKs": 3048,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11583.5,
+      "FrequencyMHz": 11583.2,
       "Polarization": "V",
       "SymbolRateKs": 10333,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11586.6,
+      "FrequencyMHz": 11586.2,
       "Polarization": "H",
       "SymbolRateKs": 2170,
       "Fec": "3/4",
-      "Standard": "DVB-S",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": [
         {
@@ -715,16 +802,16 @@
       ]
     },
     {
-      "FrequencyMHz": 11590.8,
+      "FrequencyMHz": 11590.4,
       "Polarization": "H",
       "SymbolRateKs": 5048,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Fec": "2/3",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11593.4,
+      "FrequencyMHz": 11593.1,
       "Polarization": "V",
       "SymbolRateKs": 2500,
       "Fec": "3/4",
@@ -743,7 +830,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11598.8,
+      "FrequencyMHz": 11598.4,
       "Polarization": "H",
       "SymbolRateKs": 1750,
       "Fec": "5/6",
@@ -771,16 +858,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11605.1,
+      "FrequencyMHz": 11604.8,
       "Polarization": "V",
       "SymbolRateKs": 5127,
-      "Fec": "1/2",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11605.5,
+      "FrequencyMHz": 11605.1,
       "Polarization": "H",
       "SymbolRateKs": 8840,
       "Fec": "5/11",
@@ -798,6 +885,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11626.5,
+      "Polarization": "V",
+      "SymbolRateKs": 6666,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11640.3,
       "Polarization": "V",
       "SymbolRateKs": 30000,
@@ -807,12 +903,30 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11646.3,
-      "Polarization": "H",
-      "SymbolRateKs": 40000,
+      "FrequencyMHz": 11642.3,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11644.5,
+      "Polarization": "H",
+      "SymbolRateKs": 37500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11658.1,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -834,6 +948,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11682,
+      "Polarization": "H",
+      "SymbolRateKs": 1666,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11689.3,
       "Polarization": "H",
       "SymbolRateKs": 8000,
@@ -852,23 +975,41 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11727.6,
+      "FrequencyMHz": 11693.8,
+      "Polarization": "H",
+      "SymbolRateKs": 1250,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11728.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "colorbar",
-          "Package": null,
+          "Package": "EUTELSAT",
           "Languages": [],
           "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Salvation TV",
+          "Package": "ViewMedia",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": true
         },
         {
-          "Name": "Limelight Family",
-          "Package": null,
+          "Name": "ACNN",
+          "Package": "ViewMedia",
           "Languages": [
             "eng"
           ],
@@ -914,6 +1055,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11766.4,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11785,
       "Polarization": "H",
       "SymbolRateKs": 27500,
@@ -932,16 +1082,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11823,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11842.6,
+      "FrequencyMHz": 11823.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -950,12 +1091,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11843,
+      "FrequencyMHz": 11843.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -977,30 +1118,39 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11900,
+      "FrequencyMHz": 11900.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11919,
+      "FrequencyMHz": 11900.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11919.9,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11938,
+      "FrequencyMHz": 11939.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1040,7 +1190,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12034,
+      "FrequencyMHz": 12035,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1058,22 +1208,345 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12073,
+      "FrequencyMHz": 12073.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "ETVE",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Tiwa",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ABBAY",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NBC E",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ADBN",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Wed",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "EOTC",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Marsi",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Nesih",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Globl",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "RTP N",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ISLAM",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Famly",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Adom",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SCITY",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Joy P",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Sunna",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ETV N",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Amhra",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NTA I",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVPar",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "EWTN",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "RTPm",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "C\u002BMag",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NBStv",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SCity",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12092,
+      "FrequencyMHz": 12092.5,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "TLC AHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "DiscFHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ID HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZimboHD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ESPN 2 HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "KIX HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CN HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZeeW HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ESPN2P HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NickAHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NovelasHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NICK HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CitizHD",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 12111,
@@ -1085,7 +1558,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12130,
+      "FrequencyMHz": 12130.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1215,7 +1688,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1224,7 +1697,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1233,7 +1706,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1242,7 +1715,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1251,22 +1724,22 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 12149,
+      "FrequencyMHz": 12150,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12169,
+      "FrequencyMHz": 12169.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1284,12 +1757,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12207,
+      "FrequencyMHz": 12207.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Pearl",
@@ -1308,7 +1781,7 @@
           "IsFta": false
         },
         {
-          "Name": "L2W",
+          "Name": "TBN",
           "Package": "MCK",
           "Languages": [],
           "Type": "Unknown",
@@ -1396,42 +1869,42 @@
           "Name": "EFM",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "KBCes",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "TAIFA",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "CORO",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "East",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Nosim",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1440,322 +1913,322 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "MshFM",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Radio 5",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Ngola",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Canal A",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Symph",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Chamb",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "A \u0026 O",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "LiteC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Beaut",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "ContI",
+          "Name": "HolyI",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Light",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "ClasR",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "HsPty",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Dance",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Y2K",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "CampR",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "HardR",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "AltR",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "TdayH",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "PowrH",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "UBeat",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "GoldO",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "\u002790s",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "\u002770s",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "80\u0027s",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "R\u0026B",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Love",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "SoftH",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "FamF",
+          "Name": "HolyF",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "AdulC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "urban",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "SmthJ",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "ClasJ",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Afrob",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "City",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Blues",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "AfriR",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Trots",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Regga",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "TradC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Gospl",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "ItalC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "MetrB",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "FrenC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "ModnC",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
@@ -1779,7 +2252,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12265,
+      "FrequencyMHz": 12265.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1788,7 +2261,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12284,
+      "FrequencyMHz": 12284.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1797,10 +2270,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12304,
+      "FrequencyMHz": 12303.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
-      "Fec": "3/4",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -1912,13 +2385,128 @@
       ]
     },
     {
-      "FrequencyMHz": 12322,
+      "FrequencyMHz": 12322.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
+        {
+          "Name": "MM\u002BW HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MMStaHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TENISHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MNetEHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Foot\u002BHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SwahilHD",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SS Events old",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TenisHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TENSPHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MMLeg HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MM\u002BE HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "PREMLHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "PREMPHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
         {
           "Name": "ODS VOD Nano",
           "Package": "MCK",
@@ -1930,34 +2518,34 @@
           "Name": "NG CatVOD Nano",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NG Guide Nano",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NG Data Nano",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Nano Guide 6",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12341,
+      "FrequencyMHz": 12341.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1966,7 +2554,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12360,
+      "FrequencyMHz": 12361,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1976,9 +2564,7 @@
         {
           "Name": "Inoroo TV",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -1994,54 +2580,46 @@
         {
           "Name": "Trybe",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "TV 47",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Tigray TV",
-          "Package": "Multichoice Africa",
+          "Name": "Zacu",
+          "Package": "MCK",
           "Languages": [
-            "ara"
+            "fra"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Oromia TV",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "amh"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Urban TV (Uganda)",
-          "Package": "Multichoice Africa",
+          "Name": "JJW",
+          "Package": "MCK",
           "Languages": [
-            "eng"
+            "por"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "AREWA24",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -2057,18 +2635,14 @@
         {
           "Name": "Kass TV",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Televista",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -2089,11 +2663,133 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "CARTO",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "DsnJ P",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "VinTV",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "StarM",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TToca",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "RNews",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TLN",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "AFRO P",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FOOD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "C\u002B S3",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FR2",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Nolly",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "C\u002B S1",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FOOD P",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 12380,
+      "FrequencyMHz": 12380.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2102,21 +2798,280 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12399,
+      "FrequencyMHz": 12399.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "SBN",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SunuY",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ONETV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BABA",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SALT",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Buk2",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ARTS",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Pulag",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FANATV\u002B",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Muzik",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mndek",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Kana",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ADDIS",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MUZIKA",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "StarC",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "StaCo",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVMoz",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVCEd",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVCEm",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVCA",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "A Tua",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dsny P",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SPICE",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Bravo",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "C\u002BPre",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TV5",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "HIST",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BravP",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TVMA",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CitFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12418,
+      "FrequencyMHz": 12418.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "Dish",
@@ -2133,30 +3088,96 @@
           "IsFta": true
         },
         {
+          "Name": "Mani HD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Holi HD",
+          "Package": "Multichoice Africa",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SSEveHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "GirasHD",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Abol HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ABOL HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "NG Guide Eng",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NG Data Eng",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NG CatVOD Eng",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "NG AVC EPG service",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "NG AVC DDA service",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12437,
+      "FrequencyMHz": 12437.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2209,12 +3230,12 @@
           "IsFta": false
         },
         {
-          "Name": "KTN News Kenya",
-          "Package": "Multichoice Africa",
+          "Name": "PKids",
+          "Package": "MCK",
           "Languages": [
-            "eng"
+            "por"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2270,14 +3291,181 @@
           "IsFta": false
         },
         {
-          "Name": "SMART",
-          "Package": "Multichoice Africa",
-          "Languages": [],
+          "Name": "Moonb",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MoonP",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "TLN  P",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SXS",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CN P",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NickT",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BBC C",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dove",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mziki",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "STAR",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "AIT",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Joy N",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TV3",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SY4",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FRA 24",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MOONB",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NICKT",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BBC c",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Okapi",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RFI",
           "Package": "MCK",
           "Languages": [],
           "Type": "Unknown",
@@ -2295,16 +3483,286 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12476,
+      "FrequencyMHz": 12476.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "MUNDL",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Piwi\u002B",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CCTVE",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Metro",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "GTV",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "AFRO",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mambo",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "C\u002BAct",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FR24",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SkyN",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "A\u002B",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Planete",
+          "Package": "MCK",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ROK",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UniTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TPA 1",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TPA 2",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "PANDA",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Comdy",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Jama",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NGwld",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MTV P",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NGeoP",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "RealT",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TeleM P",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "GLOOM",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "StarMu",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NGwld  P",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "AfroM",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Rythm",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "RayFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "STARFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12524.6,
+      "FrequencyMHz": 12525.2,
       "Polarization": "V",
       "SymbolRateKs": 5667,
       "Fec": "3/4",
@@ -2313,7 +3771,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12560.3,
+      "FrequencyMHz": 12560.8,
       "Polarization": "V",
       "SymbolRateKs": 1150,
       "Fec": "3/4",
@@ -2322,7 +3780,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12561.7,
+      "FrequencyMHz": 12562.1,
       "Polarization": "V",
       "SymbolRateKs": 1150,
       "Fec": "3/4",
@@ -2331,7 +3789,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12564.3,
+      "FrequencyMHz": 12562.5,
+      "Polarization": "V",
+      "SymbolRateKs": 1150,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12564.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -2340,7 +3807,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12573.3,
+      "FrequencyMHz": 12569.2,
+      "Polarization": "H",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12573.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -2349,7 +3825,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12574.8,
+      "FrequencyMHz": 12575.2,
       "Polarization": "V",
       "SymbolRateKs": 1667,
       "Fec": "3/5",
@@ -2385,10 +3861,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12620.1,
+      "FrequencyMHz": 12620.6,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "SymbolRateKs": 22500,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -2412,39 +3888,31 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12635.8,
+      "FrequencyMHz": 12636.3,
       "Polarization": "V",
       "SymbolRateKs": 5021,
-      "Fec": "5/11",
+      "Fec": "1/3",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12640.5,
+      "FrequencyMHz": 12641,
       "Polarization": "H",
       "SymbolRateKs": 1880,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Dijlah HD",
-          "Package": null,
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Radio",
-          "Package": null,
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12643.4,
+      "Polarization": "V",
+      "SymbolRateKs": 691,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12656.6,
@@ -2465,6 +3933,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 12675.8,
+      "Polarization": "H",
+      "SymbolRateKs": 768,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12676.9,
       "Polarization": "H",
       "SymbolRateKs": 2000,
@@ -2474,7 +3951,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12683.2,
+      "FrequencyMHz": 12683.6,
       "Polarization": "V",
       "SymbolRateKs": 18000,
       "Fec": "3/4",
@@ -2501,12 +3978,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12695.3,
+      "FrequencyMHz": 12695.7,
       "Polarization": "H",
       "SymbolRateKs": 4750,
-      "Fec": "None",
+      "Fec": "3/5",
       "Standard": "DVB-S2",
-      "Modulation": "64APSKStream",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12698,
+      "Polarization": "V",
+      "SymbolRateKs": 6000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -2515,7 +4001,7 @@
       "SymbolRateKs": 1250,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -2533,11 +4019,11 @@
       "SymbolRateKs": 2000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12733.9,
+      "FrequencyMHz": 12734.3,
       "Polarization": "H",
       "SymbolRateKs": 2731,
       "Fec": "1/3",
@@ -2551,7 +4037,25 @@
       "SymbolRateKs": 1000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12738.5,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12738.8,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {

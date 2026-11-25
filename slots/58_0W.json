@@ -190,147 +190,147 @@
           "Name": "EWTN Radio Catolica Mundial",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-1M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-2M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-3M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-4M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-5M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-6M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-7M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-8M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-9M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-15M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-3S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-4S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-8S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-10S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-11S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-12S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-13S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-18S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-19S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS8-20S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -786,7 +786,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3885,
+      "FrequencyMHz": 3884.5,
       "Polarization": "H",
       "SymbolRateKs": 5825,
       "Fec": "8/9",
@@ -794,8 +794,8 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Canal Internacional",
-          "Package": "Caracol TV",
+          "Name": "CARACOL INTERNACIONAL",
+          "Package": "CARACOL TELEVISION S.A.",
           "Languages": [
             "eng"
           ],
@@ -803,18 +803,18 @@
           "IsFta": false
         },
         {
-          "Name": "Caracol Nacional",
-          "Package": "Caracol TV",
+          "Name": "Caracol TV",
+          "Package": "CARACOL TELEVISION S.A.",
           "Languages": [
-            "eng"
+            "esp"
           ],
-          "Type": "Unknown",
-          "IsFta": false
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3894,
+      "FrequencyMHz": 3893,
       "Polarization": "H",
       "SymbolRateKs": 8200,
       "Fec": "8/9",
@@ -825,7 +825,7 @@
           "Name": "T2-MI CARACOL",
           "Package": "CARACOL TELEVSION SA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
@@ -835,7 +835,7 @@
       "Polarization": "H",
       "SymbolRateKs": 8200,
       "Fec": "8/9",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -844,7 +844,7 @@
       "Polarization": "H",
       "SymbolRateKs": 8200,
       "Fec": "8/9",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -858,6 +858,20 @@
       "Channels": [
         {
           "Name": "TCM Brasil R",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "OS Download LA3-1",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "OS Download LA3-2",
           "Package": null,
           "Languages": [],
           "Type": "Unknown",
@@ -1516,7 +1530,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3976,
+      "FrequencyMHz": 3977,
       "Polarization": "H",
       "SymbolRateKs": 2500,
       "Fec": "2/3",
@@ -1531,7 +1545,7 @@
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
@@ -1690,9 +1704,9 @@
       "FrequencyMHz": 4040,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "5/6",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -2323,6 +2337,23 @@
       ]
     },
     {
+      "FrequencyMHz": 4147.9,
+      "Polarization": "V",
+      "SymbolRateKs": 1875,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "ENLACE",
+          "Package": "Enlace",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 4151,
       "Polarization": "V",
       "SymbolRateKs": 3000,
@@ -2370,12 +2401,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4166,
+      "FrequencyMHz": 4160,
       "Polarization": "H",
-      "SymbolRateKs": 19910,
-      "Fec": "1/2",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "NHK World HD",
@@ -2385,6 +2416,46 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "MTV LATAM",
+          "Package": "Paramount",
+          "Languages": [
+            "esp",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "COMEDY CENTRAL LATAM",
+          "Package": "Paramount",
+          "Languages": [
+            "esp",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NICK LATAM",
+          "Package": "Paramount",
+          "Languages": [
+            "esp",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NICK JR LATAM",
+          "Package": "Paramount",
+          "Languages": [
+            "esp",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "NHK Premium",
@@ -2401,7 +2472,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2410,7 +2481,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2419,17 +2490,17 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4169,
+      "FrequencyMHz": 4169.5,
       "Polarization": "V",
       "SymbolRateKs": 2500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
+      "Fec": "1/2",
+      "Standard": "DVB-S",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -2470,14 +2541,14 @@
           "Name": "MVradioMX",
           "Package": "TV-Channel3",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MVradioUSA",
           "Package": "TV-Channel4",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2496,7 +2567,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]

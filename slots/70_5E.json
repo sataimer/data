@@ -2,6 +2,60 @@
   "SlotKey": "70.5E",
   "Transponders": [
     {
+      "FrequencyMHz": 11231.1,
+      "Polarization": "V",
+      "SymbolRateKs": 51428,
+      "Fec": "3/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11418.6,
+      "Polarization": "H",
+      "SymbolRateKs": 51428,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11465.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3181,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11490.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3348,
+      "Fec": "1/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11649.2,
+      "Polarization": "H",
+      "SymbolRateKs": 45000,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12507,
+      "Polarization": "H",
+      "SymbolRateKs": 1739,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12507,
       "Polarization": "V",
       "SymbolRateKs": 2222,
@@ -16,6 +70,25 @@
             "ara"
           ],
           "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12513.5,
+      "Polarization": "V",
+      "SymbolRateKs": 2220,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "Mcr2",
+          "Package": "Mcr2",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -38,6 +111,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12516.6,
+      "Polarization": "H",
+      "SymbolRateKs": 7809,
+      "Fec": "8/15",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12519,
@@ -73,6 +155,25 @@
             "ara"
           ],
           "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12528,
+      "Polarization": "V",
+      "SymbolRateKs": 1600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "Service-1",
+          "Package": "Service Provider",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -116,6 +217,15 @@
         {
           "Name": "Mcr2",
           "Package": "Mcr2",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "MCR2",
+          "Package": "MCR2",
           "Languages": [
             "eng"
           ],
@@ -196,6 +306,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "TV-101",
+          "Package": "TV-Provider",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -244,10 +363,20 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Al Nujaba TV",
+          "Package": "Net 1",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12682,
+      "FrequencyMHz": 12682.3,
       "Polarization": "V",
       "SymbolRateKs": 16046,
       "Fec": "1/2",
@@ -270,6 +399,24 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12708.4,
+      "Polarization": "V",
+      "SymbolRateKs": 4170,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12731,
+      "Polarization": "V",
+      "SymbolRateKs": 12190,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
     }
   ]
 }

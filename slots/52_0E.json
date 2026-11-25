@@ -2,7 +2,7 @@
   "SlotKey": "52.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 10720.6,
+      "FrequencyMHz": 10720.3,
       "Polarization": "H",
       "SymbolRateKs": 35000,
       "Fec": "None",
@@ -20,7 +20,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10762.3,
+      "FrequencyMHz": 10762,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -164,11 +164,39 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Afra Series HD",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Promo",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "WNS",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Iran Intl HD",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10762.3,
+      "FrequencyMHz": 10762,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -302,11 +330,39 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Cafe Trade",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rahe Nejat HD",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "4Turk HD",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HODHOD FARSI",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10804,
+      "FrequencyMHz": 10803.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -369,15 +425,6 @@
           "IsFta": true
         },
         {
-          "Name": "Home\u002B HD",
-          "Package": "Persiana Cast",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Persiana Sports 2",
           "Package": "Persiana Cast",
           "Languages": [
@@ -392,13 +439,6 @@
           "Languages": [
             "far"
           ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Persiana Nostalgia",
-          "Package": "Persiana Cast",
-          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
@@ -461,14 +501,21 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Home\u002B HD",
+          "Package": "Persiana Cast",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10845.7,
+      "FrequencyMHz": 10845.4,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "9/10",
+      "Fec": "8/9",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -740,7 +787,7 @@
       ]
     },
     {
-      "FrequencyMHz": 10845.7,
+      "FrequencyMHz": 10845.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -857,22 +904,6 @@
           "IsFta": true
         },
         {
-          "Name": "ICC (Iranian Cinema Channel)",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Payam TV",
-          "Package": "WNS",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Sharq TV",
           "Package": "WNS",
           "Languages": [
@@ -930,24 +961,66 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Iran Intl Radio",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TMTV",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "WNS",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Radio Jawanan",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ICC - Film \u0026 Series",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Payam TV",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Iran International",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10887.4,
+      "FrequencyMHz": 10887.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "9/10",
+      "Fec": "8/9",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
-        {
-          "Name": "MY5 Uzbekistan",
-          "Package": "\u00C4lem TV",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
         {
           "Name": "ZOR TV",
           "Package": "\u00C4lem TV",
@@ -997,8 +1070,35 @@
           "IsFta": false
         },
         {
+          "Name": "Service-906",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Service-907",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Service-908",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "Service-911",
-          "Package": "AREF",
+          "Package": "\u00C4lem TV",
           "Languages": [
             "tur"
           ],
@@ -1195,47 +1295,11 @@
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "QSport",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Dorama",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Saga HD",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Kinoliving HD",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 10887.4,
+      "FrequencyMHz": 10887.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1309,25 +1373,11 @@
           "IsFta": true
         },
         {
-          "Name": "Datis TV",
-          "Package": "WNS",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Iran Republic TV",
           "Package": "WNS",
           "Languages": [
             "far"
           ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Arax TV",
-          "Package": "WNS",
-          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
@@ -1342,15 +1392,6 @@
         },
         {
           "Name": "ICNet",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Royal TV",
           "Package": "WNS",
           "Languages": [
             "far"
@@ -1375,12 +1416,12 @@
           "IsFta": true
         },
         {
-          "Name": "Rah-e-Farda TV",
+          "Name": "Radio Shemroon",
           "Package": "WNS",
           "Languages": [
             "far"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1429,32 +1470,333 @@
           "IsFta": true
         },
         {
+          "Name": "Mozhda TV",
+          "Package": "WNS",
+          "Languages": [
+            "far"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Radio Payam",
           "Package": "WNS",
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10925.75,
+      "FrequencyMHz": 10928.8,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
+      "SymbolRateKs": 30000,
+      "Fec": "8/9",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Uzbekiston",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Yoshlar",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Madaniyat va Marifat",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dunyo Boylab",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Bolajon",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Navo",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mahalla",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Kinoteatr",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "O\u0060zbekiston 24",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "LUX TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Sport UZ",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Futbol TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "S Ikbol TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MY5",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TTV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UzReport",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Renessans TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Ellikqala TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "AQLVOY",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dasturxon TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "8 TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u0421\u043E\u043B\u043D\u0435\u0447\u043D\u044B\u0439 \u0422\u0412",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZOR HD",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Milliy TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Sevimli TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BIZ MUSIC",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BIZ CINEMA",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "O\u0060zbekiston Tarixi HD",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "S Music",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Makon TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TTV Musiqa",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Shifo TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Tabiat TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Biznes TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MiMi TV",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FTV Telekanali",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 10976.5,
       "Polarization": "V",
       "SymbolRateKs": 1500,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1463,7 +1805,7 @@
       "SymbolRateKs": 4540,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -1481,11 +1823,11 @@
       "SymbolRateKs": 4540,
       "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11204.8,
+      "FrequencyMHz": 11204.5,
       "Polarization": "H",
       "SymbolRateKs": 2500,
       "Fec": "3/4",
@@ -1513,7 +1855,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11220.6,
+      "FrequencyMHz": 11220.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1681,13 +2023,20 @@
           "Name": "Radio Payam",
           "Package": "WNS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Iran International",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11223.5,
+      "FrequencyMHz": 11223.3,
       "Polarization": "H",
       "SymbolRateKs": 5800,
       "Fec": "5/6",
@@ -1696,16 +2045,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11239.7,
+      "FrequencyMHz": 11239.4,
       "Polarization": "H",
       "SymbolRateKs": 1100,
       "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11245.5,
+      "FrequencyMHz": 11245.2,
       "Polarization": "V",
       "SymbolRateKs": 2000,
       "Fec": "2/3",
@@ -1719,11 +2068,11 @@
       "SymbolRateKs": 4100,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11257.6,
+      "FrequencyMHz": 11257.3,
       "Polarization": "V",
       "SymbolRateKs": 5000,
       "Fec": "4/5",
@@ -1732,12 +2081,30 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11268.3,
+      "FrequencyMHz": 11268,
       "Polarization": "V",
       "SymbolRateKs": 6100,
       "Fec": "None",
       "Standard": "DVB-S2",
       "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11292.8,
+      "Polarization": "H",
+      "SymbolRateKs": 4000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11302.8,
+      "Polarization": "H",
+      "SymbolRateKs": 4000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1750,6 +2117,24 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11312.8,
+      "Polarization": "H",
+      "SymbolRateKs": 4000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11313.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3805,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11318,
       "Polarization": "H",
       "SymbolRateKs": 4000,
@@ -1759,21 +2144,21 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11343.6,
+      "Polarization": "V",
+      "SymbolRateKs": 32000,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11343.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11343.8,
-      "Polarization": "V",
-      "SymbolRateKs": 32000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1786,10 +2171,72 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11381.9,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "Iran Wire",
+          "Package": "WNS",
+          "Languages": [
+            "far"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Kurd Channel",
+          "Package": "WNS",
+          "Languages": [
+            "kur"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Komala TV",
+          "Package": "WNS",
+          "Languages": [
+            "far"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "4Kurd",
+          "Package": "WNS",
+          "Languages": [
+            "kur"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Balochistan TV",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Iran International",
+          "Package": "WNS",
+          "Languages": [
+            "far"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 11382,
       "Polarization": "H",
       "SymbolRateKs": 27500,
-      "Fec": "1/2",
+      "Fec": "2/3",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": [
@@ -1903,98 +2350,25 @@
       ]
     },
     {
-      "FrequencyMHz": 11382,
-      "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "AVA Family",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "AVA Series",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "FX HD Farsi",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "FX 2 HD",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Iran Wire",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "DEJ TV",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Setareh TV",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Iran International",
-          "Package": "WNS",
-          "Languages": [
-            "far"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
       "FrequencyMHz": 11396.6,
       "Polarization": "V",
       "SymbolRateKs": 1500,
       "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11416.8,
+      "FrequencyMHz": 11411.1,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11416.5,
       "Polarization": "H",
       "SymbolRateKs": 1000,
       "Fec": "5/6",
@@ -2012,16 +2386,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11420.6,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11420.6,
+      "FrequencyMHz": 11420.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2131,11 +2496,126 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Balochistan TV",
+          "Package": "WNS",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12226.3,
+      "FrequencyMHz": 11420.6,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11421.2,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11422.4,
+      "Polarization": "H",
+      "SymbolRateKs": 800,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11425.3,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11425.6,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11678.1,
+      "Polarization": "H",
+      "SymbolRateKs": 3600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11683.1,
+      "Polarization": "H",
+      "SymbolRateKs": 3600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11686.3,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11688.6,
+      "Polarization": "H",
+      "SymbolRateKs": 1500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11690.1,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11693.1,
+      "Polarization": "H",
+      "SymbolRateKs": 3600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11919,
+      "Polarization": "V",
+      "SymbolRateKs": 2467,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12226.8,
       "Polarization": "V",
       "SymbolRateKs": 28000,
       "Fec": "9/10",
@@ -2420,11 +2900,18 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "ALEM BOX",
+          "Package": "AREF",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12264.6,
+      "FrequencyMHz": 12265.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2477,34 +2964,34 @@
           "Name": "Watan",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Char-tarapdan",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Miras",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Owaz",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12302.9,
+      "FrequencyMHz": 12303.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2555,7 +3042,7 @@
           "Name": "Turkmen Radio",
           "Package": "TandbergTV",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2570,7 +3057,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12341.3,
+      "FrequencyMHz": 12341.9,
       "Polarization": "V",
       "SymbolRateKs": 28000,
       "Fec": "9/10",
@@ -2752,16 +3239,6 @@
           "IsFta": false
         },
         {
-          "Name": "Animal Planet HD",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "rus",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Tochka.RF",
           "Package": "\u00C4lem TV",
           "Languages": [
@@ -2870,7 +3347,43 @@
         },
         {
           "Name": "Amedia Premium HD",
-          "Package": "AREF",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Dorama",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Saga HD",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Kinoliving HD",
+          "Package": "\u00C4lem TV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Big Planet HD",
+          "Package": "\u00C4lem TV",
           "Languages": [
             "rus"
           ],
@@ -2880,7 +3393,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12379.7,
+      "FrequencyMHz": 12380.3,
       "Polarization": "V",
       "SymbolRateKs": 28000,
       "Fec": "9/10",
@@ -2894,15 +3407,6 @@
             "rus"
           ],
           "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Service-702",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2952,6 +3456,13 @@
             "rus",
             "eng"
           ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Animal Planet",
+          "Package": "\u00C4lem TV",
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -3039,33 +3550,6 @@
           "IsFta": false
         },
         {
-          "Name": "Service-722",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Service-727",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Service-728",
-          "Package": "\u00C4lem TV",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
           "Name": "Mir 24",
           "Package": "\u00C4lem TV",
           "Languages": [
@@ -3093,9 +3577,11 @@
           "IsFta": false
         },
         {
-          "Name": "TNT Myzicalni",
-          "Package": "\u00C4lem TV",
-          "Languages": [],
+          "Name": "Fon Music",
+          "Package": "AREF",
+          "Languages": [
+            "rus"
+          ],
           "Type": "TV",
           "IsFta": false
         },
@@ -3163,8 +3649,8 @@
           "IsFta": false
         },
         {
-          "Name": "Big Planet HD",
-          "Package": "\u00C4lem TV",
+          "Name": "QSport",
+          "Package": "AREF",
           "Languages": [
             "rus"
           ],
@@ -3173,24 +3659,10 @@
         },
         {
           "Name": "Biz TV",
-          "Package": "AREF",
+          "Package": "\u00C4lem TV",
           "Languages": [],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "Biz Music",
-          "Package": "\u00C4lem TV",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Biz Cinema",
-          "Package": "\u00C4lem TV",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
         }
       ]
     },

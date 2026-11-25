@@ -2,16 +2,7 @@
   "SlotKey": "5.0W",
   "Transponders": [
     {
-      "FrequencyMHz": 10971.5,
-      "Polarization": "H",
-      "SymbolRateKs": 29950,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10971.5,
+      "FrequencyMHz": 10971,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "2/3",
@@ -110,7 +101,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11054.5,
+      "FrequencyMHz": 11054,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "2/3",
@@ -218,7 +209,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11096,
+      "FrequencyMHz": 11095.5,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "3/4",
@@ -353,30 +344,12 @@
       ]
     },
     {
-      "FrequencyMHz": 11099,
+      "FrequencyMHz": 11098.5,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11167.1,
-      "Polarization": "H",
-      "SymbolRateKs": 2116,
-      "Fec": "3/4",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11174.2,
-      "Polarization": "H",
-      "SymbolRateKs": 2135,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -389,16 +362,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11453.9,
-      "Polarization": "H",
-      "SymbolRateKs": 543,
-      "Fec": "1/2",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11456.3,
+      "FrequencyMHz": 11455.8,
       "Polarization": "H",
       "SymbolRateKs": 2548,
       "Fec": "3/4",
@@ -411,7 +375,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -420,62 +384,62 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA NRJGROUP",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA LMN",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA RDS TDF",
           "Package": "TDF",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-RTL",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-EUROPE1",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-RFM",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-EUROPE2",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11461.3,
+      "FrequencyMHz": 11460.8,
       "Polarization": "H",
       "SymbolRateKs": 5780,
       "Fec": "3/4",
@@ -488,7 +452,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -497,7 +461,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -506,7 +470,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -515,7 +479,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -524,7 +488,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -533,63 +497,63 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA NRJGROUP",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-RIRE ET CHANSONS",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-NOSTALGIE",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DAB_M1_M2",
           "Package": "towerCast_M",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA LMN",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA RDS TDF",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-RTL2",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MPX-FUN",
           "Package": "towerCast_A",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -608,20 +572,20 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ALOUETTE - SECOURS",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11471,
+      "FrequencyMHz": 11470.5,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "3/4",
@@ -674,6 +638,15 @@
           "Languages": [
             "fra",
             "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Figaro TV",
+          "Package": "Fransat",
+          "Languages": [
+            "fra"
           ],
           "Type": "TV",
           "IsFta": false
@@ -745,343 +718,343 @@
           "Name": "ICI PARIS ILE-DE-FRANCE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI ALSACE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI ARMORIQUE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI AUXERRE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI AZUR",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI NORMANDIE CAEN",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BEARN BIGORRE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BELFORT-MONTBELIARD",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BERRY",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BESANCON",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BOURGOGNE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI BREIZH IZEL",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI CHAMPAGNE-ARDENNE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI COTENTIN",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI CREUSE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI DROME ARDECHE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI RCFM",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI GARD LOZERE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI GASCOGNE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI GIRONDE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI NORMANDIE ROUEN",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI HERAULT",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI ISERE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI LA ROCHELLE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI LIMOUSIN",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI LOIRE OCEAN",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI LORRAINE NORD",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI MAINE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI MAYENNE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI NORD",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI ORLEANS",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PAYS BASQUE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PAYS D\u0027AUVERGNE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PAYS DE SAVOIE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PERIGORD",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PICARDIE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI POITOU",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI PROVENCE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI ROUSSILLON",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI SAINT-ETIENNE LOIRE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI SUD LORRAINE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI OCCITANIE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI TOURAINE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI VAUCLUSE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FRANCE INTER",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FRANCE CULTURE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FRANCE MUSIQUE",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FIP",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FRANCE INFO",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1090,7 +1063,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1099,7 +1072,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1108,7 +1081,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1117,14 +1090,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EUROPE 1",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1133,14 +1106,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFM",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1149,20 +1122,20 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NOVA",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11471.5,
+      "FrequencyMHz": 11471,
       "Polarization": "H",
       "SymbolRateKs": 9900,
       "Fec": "4/5",
@@ -1173,315 +1146,315 @@
           "Name": "ICI Paris IDF",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Alsace",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Armorique",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Auxerre",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Azur",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Normandie Caen",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Bearn",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Belfort Montbeliard",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Berry",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Besancon",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Bourgogne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Breizh Izel",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Champagne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Cotentin",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Creuse",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Drome Ardeche",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI RCFM",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Gard Lozere",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Gascogne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Gironde",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Normandie Rouen",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Herault",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Isere",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI La Rochelle",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Limousin",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Loire Ocean",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Lorraine Nord",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Maine",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Mayenne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Natio",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Nord",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Orleans",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Pays Basque",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Pays d Auvergne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Pays de Savoie",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Perigord",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Picardie",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Poitou",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Provence",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Roussillon",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Saint Etienne",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Sud Lorraine",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Occitanie",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Touraine",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ICI Vaucluse",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1490,7 +1463,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1499,7 +1472,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1508,7 +1481,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1517,7 +1490,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1526,7 +1499,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1535,7 +1508,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1544,7 +1517,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1553,7 +1526,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1562,7 +1535,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1571,7 +1544,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1580,7 +1553,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1589,7 +1562,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1598,7 +1571,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1607,7 +1580,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1616,7 +1589,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1625,7 +1598,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1634,7 +1607,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1643,7 +1616,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1652,7 +1625,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1661,7 +1634,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1670,7 +1643,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1679,7 +1652,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1688,7 +1661,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1697,7 +1670,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1706,7 +1679,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1715,14 +1688,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RF Contrib",
           "Package": "Radio France",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1731,7 +1704,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1741,27 +1714,27 @@
             "ita",
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tiers-RDS",
           "Package": "TDF",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RDS TDF",
           "Package": "TDF-TdR_RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11479.6,
+      "FrequencyMHz": 11478.9,
       "Polarization": "H",
       "SymbolRateKs": 3167,
       "Fec": "3/4",
@@ -1774,7 +1747,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1783,7 +1756,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1792,7 +1765,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1801,7 +1774,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1810,7 +1783,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1819,7 +1792,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1828,7 +1801,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1837,7 +1810,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1846,7 +1819,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1855,7 +1828,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1864,7 +1837,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1873,7 +1846,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1882,45 +1855,54 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TDF-RDS1",
           "Package": "FM-DVB TDF RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TDF-RDS2",
           "Package": "FM-DVB TDF RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tiers-RDS",
           "Package": "FM-DVB TDF RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TWC-SIRC",
           "Package": "FM-DVB TDF RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Oui FM",
           "Package": "FM-DVB TDF RMV",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11481.2,
+      "Polarization": "H",
+      "SymbolRateKs": 543,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11481.8,
@@ -1936,7 +1918,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1945,22 +1927,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11482.1,
-      "Polarization": "H",
-      "SymbolRateKs": 544,
-      "Fec": "1/2",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11512.5,
+      "FrequencyMHz": 11512,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "2/3",
@@ -2133,16 +2106,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11554,
-      "Polarization": "H",
-      "SymbolRateKs": 29949,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11554,
+      "FrequencyMHz": 11553.5,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "3/4",
@@ -2189,6 +2153,16 @@
           "IsFta": false
         },
         {
+          "Name": "Dog and Cat TV",
+          "Package": "EUTELSAT",
+          "Languages": [
+            "fra",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Fransat Info HD",
           "Package": "EUTELSAT",
           "Languages": [
@@ -2201,70 +2175,70 @@
           "Name": "SSU TWISE USB",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU DSR3031",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU SIRIUS 4K",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU SIRIUS 9852",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU ALDEN",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU S9640",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU Neo13",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU Neotion Pro",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU S3340",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU SIRIUS III",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2279,16 +2253,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11637,
-      "Polarization": "V",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11678.5,
+      "FrequencyMHz": 11678,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "2/3",
@@ -2402,7 +2367,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12522.3,
+      "FrequencyMHz": 12522,
       "Polarization": "V",
       "SymbolRateKs": 29950,
       "Fec": "2/3",
@@ -2430,26 +2395,6 @@
           "IsFta": false
         },
         {
-          "Name": "Test UHD - TNT R9",
-          "Package": "BisFransat",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Test UHD",
-          "Package": "BisFransat",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
           "Name": "FRANSAT UHD",
           "Package": "Fransat",
           "Languages": [
@@ -2462,19 +2407,129 @@
           "Name": "DVB-SIS - TNT R9",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12535,
+      "FrequencyMHz": 12535.5,
       "Polarization": "H",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "QPSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "Rai 1 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 2 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Puglia",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Basilicata",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Molise",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Puglia",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Basilicata",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Molise",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Rai 1 HD",
           "Package": "RAI",
@@ -2584,17 +2639,7 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12535.5,
-      "Polarization": "H",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
         {
           "Name": "TeleNorba",
           "Package": "Rai Way",
@@ -2741,139 +2786,18 @@
       ]
     },
     {
-      "FrequencyMHz": 12535.8,
-      "Polarization": "H",
-      "SymbolRateKs": 35294,
-      "Fec": "None",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "Rai 1 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 2 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Puglia",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Basilicata",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Molise",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Puglia",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Basilicata",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Molise",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
-    },
-    {
       "FrequencyMHz": 12564,
       "Polarization": "V",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Rai 1 HD",
-          "Package": "RAI",
+          "Package": "Rai",
           "Languages": [
             "ita",
-            "vo",
             "eng"
           ],
           "Type": "TV",
@@ -2909,7 +2833,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Lombardia HD",
+          "Name": "Rai 3 TGR Lombardia",
           "Package": "Rai",
           "Languages": [
             "ita"
@@ -2918,7 +2842,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Piemonte HD",
+          "Name": "Rai 3 TGR Piemonte",
           "Package": "Rai",
           "Languages": [
             "ita"
@@ -2936,7 +2860,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Lombardia HD",
+          "Name": "Rai 3 TGR Lombardia",
           "Package": "Rai",
           "Languages": [
             "ita"
@@ -2945,7 +2869,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Piemonte HD",
+          "Name": "Rai 3 TGR Piemonte",
           "Package": "Rai",
           "Languages": [
             "ita"
@@ -2976,99 +2900,6 @@
           "Package": "Rai",
           "Languages": [
             "ita",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 2 HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Trentino HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Alto Adige",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 S\u00FCdtirol HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Trentino HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Alto Adige",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 S\u00FCdtirol HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 1 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
             "eng"
           ],
           "Type": "TV",
@@ -3174,33 +3005,118 @@
           "IsFta": true
         },
         {
-          "Name": "DAB TEST",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
+          "Name": "Rai 1",
+          "Package": "Rai",
+          "Languages": [
+            "ita",
+            "eng"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "MEDIA DAB",
+          "Name": "Rai 2",
           "Package": "Rai",
-          "Languages": [],
-          "Type": "Data",
+          "Languages": [
+            "ita",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Trentino",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Alto Adige",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 S\u00FCdtirol",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Trentino",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Alto Adige",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 S\u00FCdtirol",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DAB Naz",
           "Package": "Rai",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Rai 3 HD",
+          "Name": "MEDIA DAB",
           "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Data",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -3209,10 +3125,250 @@
       "FrequencyMHz": 12585,
       "Polarization": "H",
       "SymbolRateKs": 35500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": [
+        {
+          "Name": "LA7 HD",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7CINEMA",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 HD",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7CINEMA",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 HD",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7CINEMA",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7CINEMA TEST",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 on demand",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 121",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ARTE ITALIA 124",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ARTE ITALIA 125",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 126",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 127",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 135",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 134",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 161",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 156",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 136",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 154",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 148",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 143",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 164",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 142",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 160",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 159",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ITALIA 155",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 TEST",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 Servizi on demand",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Caccia e Pesca",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 TEST",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "LA7 Test",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FRANCE 24",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Videolina",
           "Package": null,
@@ -3352,257 +3508,7 @@
           "Name": "RADIO SINTONY INT.",
           "Package": "RADIO SINTONY INT.",
           "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12585.3,
-      "Polarization": "H",
-      "SymbolRateKs": 35500,
-      "Fec": "None",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "LA7 HD",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
           "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "La7 Cinema",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7 HD",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7CINEMA",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "La 7 HD",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7CINEMA",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7CINEMA TEST",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "La 7",
-          "Package": null,
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Italia 121",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Arte Italia 124",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Arte Italia 125",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Italia 126",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Italia 127",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Italia 135",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Italia 134",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 161",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 156",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 136",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 154",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 148",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 143",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 164",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 142",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 160",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 159",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ITALIA 155",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7 TEST",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7 Servizi on demand",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "Caccia e Pesca",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7 TEST",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "LA7 Test",
-          "Package": null,
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "FRANCE 24",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "Data",
           "IsFta": true
         }
       ]
@@ -3612,133 +3518,8 @@
       "Polarization": "V",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "Rai 1 HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 2 HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio 2 Visual",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Scuola HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 4 HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24 HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Storia HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Sport HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Movie HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Gulp HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai YoYo HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Premium HD",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "SMTV San Marino HD",
-          "Package": "Rai",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 4K",
-          "Package": "Rai",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12606.3,
-      "Polarization": "V",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Rai Sport HD",
@@ -3896,7 +3677,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 4 HD",
+          "Name": "Rai 4",
           "Package": "RAI",
           "Languages": [
             "ita"
@@ -3905,12 +3686,12 @@
           "IsFta": true
         },
         {
-          "Name": "Rai Scuola HD",
+          "Name": "Italiana",
           "Package": "RAI",
           "Languages": [
             "ita"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -3937,7 +3718,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3946,7 +3727,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3955,331 +3736,46 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OTA-A",
           "Package": "RAI",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12627,
-      "Polarization": "H",
-      "SymbolRateKs": 35295,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "Rai Radio MF1 Roma",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
-        {
-          "Name": "Rai Radio1 AO",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 AN",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 BA",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 BO",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 BZ",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 CA",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 CB",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 CS",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 FI",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 GE",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 MI",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 NA",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 PA",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 PE",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 PG",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 PZ",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 TN",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 TO",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 TS",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 VE",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 SDT",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio1 SLV",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio 1",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio 3",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio GR Parlamento",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio 2",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio Classica",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Isoradio",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai Radio2 BZ",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12627,
-      "Polarization": "H",
-      "SymbolRateKs": 35295,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
         {
           "Name": "Rai 1 HD",
-          "Package": "RAI",
+          "Package": "Rai",
           "Languages": [
-            "ita",
-            "vo",
-            "eng"
+            "ita"
           ],
           "Type": "TV",
           "IsFta": true
         },
         {
           "Name": "Rai 2 HD",
-          "Package": "RAI",
+          "Package": "Rai",
           "Languages": [
-            "ita",
-            "vo",
-            "eng"
+            "ita"
           ],
           "Type": "TV",
           "IsFta": true
         },
         {
-          "Name": "Rai News 24",
-          "Package": "RAI",
+          "Name": "Rai Radio 2 Visual",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Italiana",
+          "Package": "Rai",
           "Languages": [
             "ita"
           ],
@@ -4288,80 +3784,89 @@
         },
         {
           "Name": "Rai 3 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Lazio",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Toscana",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Umbria",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Lazio HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Toscana",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Umbria",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
+          "Package": "Rai",
           "Languages": [
             "ita"
           ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 4 HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24 HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Storia HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Sport HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Movie HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Gulp HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai YoYo HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Premium HD",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "SMTV San Marino HD",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 4K",
+          "Package": "Rai",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
           "Type": "Unknown",
           "IsFta": true
         }
@@ -4372,128 +3877,8 @@
       "Polarization": "H",
       "SymbolRateKs": 35295,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "Rai 1 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 2 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR FVG",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 Bis",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Valle d\u0027Aosta",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR FVG",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 Bis",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Valle d\u0027Aosta",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12627.3,
-      "Polarization": "H",
-      "SymbolRateKs": 35295,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Rai 1 HD",
@@ -4577,7 +3962,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Emilia-Romagna HD",
+          "Name": "Rai 3 TGR Emilia-Romagna",
           "Package": "RAI",
           "Languages": [
             "ita",
@@ -4604,6 +3989,496 @@
           ],
           "Type": "Unknown",
           "IsFta": true
+        },
+        {
+          "Name": "Rai Radio MF1 Roma",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 AO",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 AN",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 BA",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 BO",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 BZ",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 CA",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 CB",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 CS",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 FI",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 GE",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 MI",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 NA",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 PA",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 PE",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 PG",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 PZ",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 TN",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 TO",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 TS",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 VE",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 SDT",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio1 SLV",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio 1",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio 3",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio GR Parlamento",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio 2",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio Classica",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Isoradio",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai Radio2 BZ",
+          "Package": "Rai",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 1 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 2 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Lazio",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Toscana",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Umbria",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Lazio",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Toscana",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Umbria",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 1 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 2 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR FVG",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 Bis",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Valle d\u0027Aosta",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR FVG",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 Bis",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Valle d\u0027Aosta",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -4611,10 +4486,59 @@
       "FrequencyMHz": 12648,
       "Polarization": "V",
       "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": [
+        {
+          "Name": "TF1 S\u00E9ries Films",
+          "Package": "MHD7",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "L\u00B4Equipe 21",
+          "Package": "MHD7",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RMC Life",
+          "Package": "MHD7",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RMC D\u00E9couverte",
+          "Package": "MHD7",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RMC Story",
+          "Package": "MHD7",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
         {
           "Name": "BFM TV HD",
           "Package": "NTN",
@@ -4674,68 +4598,9 @@
       ]
     },
     {
-      "FrequencyMHz": 12648.3,
-      "Polarization": "V",
-      "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "TF1 S\u00E9ries Films",
-          "Package": "MHD7",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "L\u00B4Equipe 21",
-          "Package": "MHD7",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "RMC Life",
-          "Package": "MHD7",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "RMC D\u00E9couverte",
-          "Package": "MHD7",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "RMC Story",
-          "Package": "MHD7",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
       "FrequencyMHz": 12690,
       "Polarization": "H",
-      "SymbolRateKs": 35293,
+      "SymbolRateKs": 35295,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4746,8 +4611,8 @@
       "Polarization": "V",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Rai 1 HD",
@@ -4791,127 +4656,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Campania",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Basilicata",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Calabria",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Campania",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Basilicata",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Calabria",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12690,
-      "Polarization": "V",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "Rai 1 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 2 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai News 24",
-          "Package": "RAI",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 HD",
-          "Package": "RAI",
-          "Languages": [
-            "ita",
-            "vo"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rai 3 TGR Abruzzo HD",
+          "Name": "Rai 3 TGR Abruzzo",
           "Package": "RAI",
           "Languages": [
             "ita",
@@ -4941,7 +4686,7 @@
           "IsFta": true
         },
         {
-          "Name": "Rai 3 TGR Abruzzo HD",
+          "Name": "Rai 3 TGR Abruzzo",
           "Package": "RAI",
           "Languages": [
             "ita",
@@ -4978,17 +4723,7 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12690,
-      "Polarization": "V",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
         {
           "Name": "Rai 1 HD",
           "Package": "RAI",
@@ -5098,17 +4833,38 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12690.3,
-      "Polarization": "V",
-      "SymbolRateKs": 35294,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
+        {
+          "Name": "Rai 1 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 2 HD",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
         {
           "Name": "Rai 3 HD",
           "Package": "RAI",
@@ -5117,18 +4873,135 @@
             "vo"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Campania",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Basilicata",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Calabria",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Campania",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Basilicata",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai 3 TGR Calabria",
+          "Package": "RAI",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rai News 24",
+          "Package": "RAI",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
       "FrequencyMHz": 12732,
+      "Polarization": "H",
+      "SymbolRateKs": 29500,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12732,
       "Polarization": "V",
       "SymbolRateKs": 29500,
       "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "France 2 HD",
+          "Package": "GR1 B",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "France 4 HD",
+          "Package": "GR1 B",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Franceinfo: HD",
+          "Package": "GR1 B",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "France 3 Sat HD",
+          "Package": "GR1",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
         {
           "Name": "M6 HD",
           "Package": "MULTI 4",
@@ -5196,17 +5069,7 @@
           ],
           "Type": "TV",
           "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12732,
-      "Polarization": "V",
-      "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
         {
           "Name": "TF 1",
           "Package": "SMR6",
@@ -5251,64 +5114,6 @@
           "Package": "SMR6",
           "Languages": [
             "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12732.1,
-      "Polarization": "H",
-      "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12732.3,
-      "Polarization": "V",
-      "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
-        {
-          "Name": "France 2 HD",
-          "Package": "GR1 B",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "France 4 HD",
-          "Package": "GR1 B",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Franceinfo: HD",
-          "Package": "GR1 B",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "France 3 Sat HD",
-          "Package": "GR1",
-          "Languages": [
-            "fra",
-            "qad"
           ],
           "Type": "TV",
           "IsFta": true

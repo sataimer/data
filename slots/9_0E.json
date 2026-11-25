@@ -2,7 +2,16 @@
   "SlotKey": "9.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 11727.5,
+      "FrequencyMHz": 11727.6,
+      "Polarization": "H",
+      "SymbolRateKs": 29999,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11727.7,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -24,21 +33,21 @@
           "Languages": [
             "tam"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DAB Radio Italian 1",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DAB Radio Italian 2",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -62,7 +71,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11785,
+      "FrequencyMHz": 11785.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -136,7 +145,8 @@
           "Name": "Comedy Central Germany   Nights",
           "Package": "BASIS 1",
           "Languages": [
-            "ger"
+            "ger",
+            "eng"
           ],
           "Type": "TV",
           "IsFta": true
@@ -145,7 +155,7 @@
           "Name": "TC ATV 1",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -160,7 +170,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11823.4,
+      "FrequencyMHz": 11823.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -240,20 +250,20 @@
           "Name": "Carrefour Iper",
           "Package": "M-Three satcom",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Carrefour Market",
           "Package": "M-Three satcom",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11842.7,
+      "FrequencyMHz": 11842.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/5",
@@ -371,7 +381,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11861.7,
+      "FrequencyMHz": 11861.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -602,7 +612,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11900.1,
+      "FrequencyMHz": 11900.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -752,7 +762,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -761,7 +771,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -770,7 +780,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -779,7 +789,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -788,7 +798,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -797,7 +807,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -806,7 +816,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -815,7 +825,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -824,7 +834,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -833,7 +843,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -842,7 +852,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -851,7 +861,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -860,7 +870,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -869,7 +879,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -878,7 +888,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -887,13 +897,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11919.4,
+      "FrequencyMHz": 11919.5,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -989,7 +999,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11938.5,
+      "FrequencyMHz": 11938.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1145,7 +1155,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11957.75,
+      "FrequencyMHz": 11957.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1266,7 +1276,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1275,7 +1285,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1284,7 +1294,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1293,7 +1303,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1302,7 +1312,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1311,16 +1321,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "NSR (AAC)",
-          "Package": "MTVA",
-          "Languages": [
-            "hun"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1329,7 +1330,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1338,7 +1339,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1347,7 +1348,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1356,7 +1357,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1365,7 +1366,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1374,7 +1375,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1383,13 +1384,13 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11976.8,
+      "FrequencyMHz": 11976.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1537,7 +1538,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11996,
+      "FrequencyMHz": 11996.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1593,13 +1594,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12015.1,
+      "FrequencyMHz": 12015.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1646,7 +1647,8 @@
           "Name": "Comedy Central HD Germany  Nights",
           "Package": "Kabelkiosk",
           "Languages": [
-            "ger"
+            "ger",
+            "eng"
           ],
           "Type": "TV",
           "IsFta": false
@@ -1684,13 +1686,13 @@
           "Name": "TC ATV 2",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12034.5,
+      "FrequencyMHz": 12034.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1760,13 +1762,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12053.6,
+      "FrequencyMHz": 12053.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1819,6 +1821,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "NFL International",
+          "Package": "Cosmote",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
         },
         {
           "Name": "ANT 1",
@@ -1926,7 +1937,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12091.9,
+      "FrequencyMHz": 12092.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1955,7 +1966,8 @@
           "Name": "Diva Balkans",
           "Package": "Arqiva",
           "Languages": [
-            "eng"
+            "eng",
+            "ser"
           ],
           "Type": "TV",
           "IsFta": false
@@ -1965,12 +1977,9 @@
           "Package": "Arqiva",
           "Languages": [
             "eng",
-            "ger",
             "fra",
             "pol",
-            "tur",
-            "cze",
-            "hun"
+            "cze"
           ],
           "Type": "TV",
           "IsFta": false
@@ -1979,14 +1988,14 @@
           "Name": "Premier Radio",
           "Package": "Arqiva",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "talkSPORT Dist",
           "Package": "Arqiva",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1995,7 +2004,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2004,7 +2013,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2013,7 +2022,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2022,7 +2031,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2031,39 +2040,39 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DAB D1",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D1 Scotland",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SDL NATL",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12111,
+      "FrequencyMHz": 12111.3,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "LA7 HD",
@@ -2281,26 +2290,16 @@
           "Name": "Caccia e Pesca",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FRANCE 24",
           "Package": "Canale Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12111,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Cusano News 7",
           "Package": null,
@@ -2623,61 +2622,58 @@
           "Name": "Radio Margherita Piu\u0027",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ARTEORA TV",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BABEL",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADIO ROMA NETWORK",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SUPERSIX TV",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MOMENTO TV",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FANTASFERA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IT CHANNEL",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12111,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Boing",
           "Package": "Mediaset",
@@ -2811,12 +2807,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12149.5,
+      "FrequencyMHz": 12149.4,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "Rete 4 HD",
@@ -2964,17 +2960,7 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12149.5,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "R101 TV",
           "Package": "Mediaset",
@@ -3132,7 +3118,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3141,7 +3127,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3150,7 +3136,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3159,19 +3145,9 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12149.5,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Rete 4 HD",
           "Package": "Mediaset",
@@ -3201,11 +3177,18 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12168.7,
+      "FrequencyMHz": 12168.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -3241,10 +3224,10 @@
           "IsFta": false
         },
         {
-          "Name": "Magenta Cinema 007",
+          "Name": "Pop Up HD",
           "Package": "Cosmote",
           "Languages": [
-            "eng"
+            "gre"
           ],
           "Type": "TV",
           "IsFta": false
@@ -3358,12 +3341,12 @@
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12207,
+      "FrequencyMHz": 12206.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -3515,12 +3498,12 @@
       ]
     },
     {
-      "FrequencyMHz": 12226.25,
+      "FrequencyMHz": 12226.4,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "Telecity Lombardia",
@@ -3659,19 +3642,9 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12226.25,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "TEST RL AO2",
           "Package": null,
@@ -3680,17 +3653,7 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12226.25,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Canale 10",
           "Package": "CANALE 10",
@@ -3864,19 +3827,9 @@
           "Name": "ROMANTICA RADIO",
           "Package": "ROMANTICA RADIO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12226.25,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "RTV 38",
           "Package": "RTV38",
@@ -4020,7 +3973,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12245.34,
+      "FrequencyMHz": 12245.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4097,12 +4050,12 @@
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "3/4",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12283.75,
+      "FrequencyMHz": 12283.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4113,6 +4066,16 @@
           "Name": "Sirina TV HD",
           "Package": "Cosmote",
           "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Novasports2 League HD",
+          "Package": "Cosmote",
+          "Languages": [
+            "gre",
             "eng"
           ],
           "Type": "TV",
@@ -4238,125 +4201,44 @@
           ],
           "Type": "TV",
           "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12302.46,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
-          "Name": "Canale 21",
-          "Package": "CANALE 21",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
+          "Name": "PPV TST2",
+          "Package": "OTE",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Televomero",
-          "Package": "TELEVOMERO",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
+          "Name": "COSMOTESportSuperleaguePass",
+          "Package": "OTE",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Tele A",
-          "Package": "AjV-Ottcast",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
+          "Name": "Opap",
+          "Package": "\u039F\u03A4\u0395",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Canale 9",
-          "Package": "Canale 9",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Canale 8",
-          "Package": "CANALE 8",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TeleCapri",
-          "Package": "In Aria!",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Otto Channel",
-          "Package": "Otto Channel",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Primativv\u00F9",
-          "Package": "Primativv\u00F9",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Lira TV HD",
-          "Package": "LIRA TV",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Irpinia TV",
-          "Package": "GLOBAL",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Kiss Kiss Napoli TV",
-          "Package": "KISS KISS NAPOLI TV",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
+          "Name": "TEST 9",
+          "Package": "OTE",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12303,
+      "FrequencyMHz": 12303.1,
       "Polarization": "V",
       "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Top Calcio 24",
@@ -4378,7 +4260,7 @@
         },
         {
           "Name": "Sesta Rete",
-          "Package": "Global",
+          "Package": "INTECGROUP",
           "Languages": [
             "ita"
           ],
@@ -4531,24 +4413,113 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12303,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "8/9",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
         {
-          "Name": "Teleclub Italia",
-          "Package": "ASSOCIAZIONE DREAMER",
+          "Name": "Canale 21",
+          "Package": "CANALE 21",
           "Languages": [
             "ita"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Televomero",
+          "Package": "TELEVOMERO",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Tele A",
+          "Package": "AjV-Ottcast",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canale 9",
+          "Package": "Canale 9",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canale 8",
+          "Package": "CANALE 8",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TeleCapri",
+          "Package": "In Aria!",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Otto Channel",
+          "Package": "Otto Channel",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Primativv\u00F9",
+          "Package": "Primativv\u00F9",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Lira TV HD",
+          "Package": "LIRA TV",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Irpinia TV",
+          "Package": "GLOBAL",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Kiss Kiss Napoli TV",
+          "Package": "KISS KISS NAPOLI TV",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "teleclub",
+          "Package": "ASSOCIAZIONE DREAMER",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4665,7 +4636,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4680,12 +4651,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12341.25,
+      "FrequencyMHz": 12341.3,
       "Polarization": "V",
       "SymbolRateKs": 31400,
-      "Fec": "5/6",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "Giallo",
@@ -4809,10 +4780,10 @@
           "IsFta": true
         },
         {
-          "Name": "Match Music TV",
+          "Name": "MATCH MUSIC",
           "Package": "Persidera",
           "Languages": [],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4831,6 +4802,13 @@
             "ita"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Bike Channel",
+          "Package": "Persidera",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4984,7 +4962,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4993,7 +4971,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5002,19 +4980,30 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12341.25,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
-      "Channels": [
+        },
+        {
+          "Name": "CANALE 227",
+          "Package": "Persidera",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "CANALE 268",
+          "Package": "Persidera",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIO CLASSICA TV",
+          "Package": "Persidera",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Super Tennis",
           "Package": "Persidera",
@@ -5169,7 +5158,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5178,7 +5167,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5187,33 +5176,23 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "VH1",
           "Package": "Persidera",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TV8 News On Demand",
           "Package": "Persidera",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12341.25,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Nove",
           "Package": "Persidera",
@@ -5571,7 +5550,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5580,7 +5559,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5589,7 +5568,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5598,7 +5577,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5607,7 +5586,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -5622,13 +5601,288 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12379.18,
+      "FrequencyMHz": 12379.8,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": [
+        {
+          "Name": "Primocanale HD",
+          "Package": "Global",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telenord",
+          "Package": "TELENORD HD",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Teleradiopace 1",
+          "Package": "TELERADIOPACE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telecity Liguria",
+          "Package": "In Aria!",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TeleGenova Sat",
+          "Package": "TEGENOVA",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TLS TeleLiguriaSud",
+          "Package": "TLS",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Primocanale Primo Piano",
+          "Package": "Global",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telecolor",
+          "Package": "TELECOLOR",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canale Italia",
+          "Package": "Canale Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Valenza TV",
+          "Package": "VALENZA TV",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Primantenna",
+          "Package": "Primantenna",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rete Sette",
+          "Package": "RETE 7 HD",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Teleradiopace 2",
+          "Package": "TELERADIOPACE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Luna TV",
+          "Package": "TLS",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TLS TeleLiguriaSud",
+          "Package": "TLS",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canale Italia",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rete 8",
+          "Package": "RETE8",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telemolise",
+          "Package": "Telemolise",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Laqtv",
+          "Package": "Global",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV Sei",
+          "Package": "Telemolise",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "InfoMediaNews",
+          "Package": "WiTel",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Super J",
+          "Package": "In Aria!",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Teleregione Live",
+          "Package": "TELEREGIONE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Diciotto",
+          "Package": "TELEMOLISE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canale Italia",
+          "Package": "Canale Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rete 8 Sport",
+          "Package": "RETE8",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TLT Canale 77",
+          "Package": "AjV-Ottcast",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Vera TV",
+          "Package": "In Aria!",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TRSP",
+          "Package": "AjV-Ottcast",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Radio Parsifal TV",
+          "Package": "Radio Parsifal",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "CANALE ITALIA extra",
+          "Package": "Canale Italia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Video Calabria",
           "Package": "Video Calabria",
@@ -5838,317 +6092,13 @@
           "Name": "ROMANTICA RADIO",
           "Package": "ROMANTICA RADIO",
           "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12379.7,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
-        {
-          "Name": "Primocanale HD",
-          "Package": "Global",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Telenord",
-          "Package": "TELENORD HD",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Teleradiopace 1",
-          "Package": "TELERADIOPACE",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Telecity Liguria",
-          "Package": "In Aria!",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TeleGenova Sat",
-          "Package": "TEGENOVA",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TLS TeleLiguriaSud",
-          "Package": "TLS",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Primocanale Primo Piano",
-          "Package": "Global",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Telecolor",
-          "Package": "TELECOLOR",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Canale Italia",
-          "Package": "Canale Italia",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Valenza TV",
-          "Package": "VALENZA TV",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Primantenna",
-          "Package": "Primantenna",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rete Sette",
-          "Package": "RETE 7 HD",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Teleradiopace 2",
-          "Package": "TELERADIOPACE",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Luna TV",
-          "Package": "TLS",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TLS TeleLiguriaSud",
-          "Package": "TLS",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Canale Italia",
-          "Package": "Canale Italia",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12379.7,
-      "Polarization": "V",
-      "SymbolRateKs": 31400,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
-        {
-          "Name": "Rete 8",
-          "Package": "RETE8",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Telemolise",
-          "Package": "Telemolise",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Laqtv",
-          "Package": "Global",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TV Sei",
-          "Package": "Telemolise",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Telemax",
-          "Package": "GruppoAir",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "InfoMediaNews",
-          "Package": "WiTel",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Super J",
-          "Package": "In Aria!",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Teleregione Live",
-          "Package": "TELEREGIONE",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Diciotto",
-          "Package": "TELEMOLISE",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Canale Italia",
-          "Package": "Canale Italia",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Rete 8 Sport",
-          "Package": "RETE8",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TLT Canale 77",
-          "Package": "AjV-Ottcast",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Vera TV",
-          "Package": "In Aria!",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TRSP",
-          "Package": "AjV-Ottcast",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Radio Parsifal TV",
-          "Package": "Radio Parsifal",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "CANALE ITALIA extra",
-          "Package": "Canale Italia",
-          "Languages": [],
           "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12398.8,
+      "FrequencyMHz": 12398.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6289,12 +6239,64 @@
           "IsFta": false
         },
         {
+          "Name": "Novasports1 League HD",
+          "Package": "Cosmote",
+          "Languages": [
+            "gre",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "\u03A0\u0395\u0399\u03A1\u0391\u0399\u039A\u0397 \u0395\u039A\u039A\u039B\u0397\u03A3\u0399\u0391",
           "Package": "\u039F\u03A4\u0395",
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "\u0391\u03A1\u03A4",
+          "Package": "OTE",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TEST BISS",
+          "Package": "\u039F\u03A4\u0395",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "\u03A4\u0395\u03A3\u03A4 8",
+          "Package": "\u039F\u03A4\u0395",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TEST Radio1",
+          "Package": "\u039F\u03A4\u0395",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TEST FREE",
+          "Package": "\u039F\u03A4\u0395",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TEST Radio 2",
+          "Package": "OTE",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -6305,7 +6307,7 @@
       "SymbolRateKs": 31400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSKStream",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -6318,12 +6320,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12466,
+      "FrequencyMHz": 12466.1,
       "Polarization": "V",
       "SymbolRateKs": 41950,
-      "Fec": "None",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "64APSKStream",
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "Rete Sette",
@@ -6385,17 +6387,7 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12466,
-      "Polarization": "V",
-      "SymbolRateKs": 41950,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "Trentino TV",
           "Package": null,
@@ -6504,17 +6496,7 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12466,
-      "Polarization": "V",
-      "SymbolRateKs": 41950,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "TRC Modena",
           "Package": "M-Three",
@@ -6659,19 +6641,9 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12466,
-      "Polarization": "V",
-      "SymbolRateKs": 41950,
-      "Fec": "2/3",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "16APSKStream",
-      "Channels": [
+        },
         {
           "Name": "TV Centro Marche",
           "Package": null,
@@ -6772,7 +6744,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12475.5,
+      "FrequencyMHz": 12475.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",

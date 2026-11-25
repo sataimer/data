@@ -22,19 +22,19 @@
     {
       "FrequencyMHz": 11919,
       "Polarization": "H",
-      "SymbolRateKs": 1284,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTOStream",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11919,
-      "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11919.2,
+      "Polarization": "H",
+      "SymbolRateKs": 1284,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -129,7 +129,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -138,7 +138,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -147,41 +147,41 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn26",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn26BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn26BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn26BSC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12092.1,
+      "FrequencyMHz": 12092.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -273,7 +273,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -282,7 +282,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -291,41 +291,41 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn25",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn25BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn25BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn25BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12111.1,
+      "FrequencyMHz": 12111.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -406,41 +406,41 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "MSGn12",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn12BC2",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn12BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn12BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn12BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -464,7 +464,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12169.1,
+      "FrequencyMHz": 12169.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -516,10 +516,10 @@
         },
         {
           "Name": "Epic Drama HD",
-          "Package": "neosat",
+          "Package": "Neosat",
           "Languages": [],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Deluxe Music HD",
@@ -610,13 +610,6 @@
           "IsFta": false
         },
         {
-          "Name": "This is Bulgaria HD",
-          "Package": "Neosat",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "TNT Myzicalni",
           "Package": "Neosat",
           "Languages": [
@@ -631,7 +624,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -640,7 +633,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -649,7 +642,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -658,7 +651,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -667,35 +660,35 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn24",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn24BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn24BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn24BSC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -710,7 +703,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12207.1,
+      "FrequencyMHz": 12207.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -733,7 +726,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Fen Folk TV",
@@ -743,15 +736,6 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "Travel TV Bulgaria",
-          "Package": "Neosat",
-          "Languages": [
-            "bul"
-          ],
-          "Type": "TV",
-          "IsFta": false
         },
         {
           "Name": "Filmbox Bulgaria",
@@ -812,48 +796,48 @@
           "Name": "MSGn21",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn21BC2",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn21BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn21BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn21BC1",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn21BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12226,
+      "FrequencyMHz": 12226.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -954,35 +938,35 @@
           "Name": "MSGn08",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn08BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn8BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn08BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn08BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1015,7 +999,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12303.1,
+      "FrequencyMHz": 12303.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1108,62 +1092,62 @@
           "Name": "MSGn16",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn16BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn16BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn16BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn16BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn16BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn16BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn16BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12323.1,
+      "FrequencyMHz": 12323.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1204,7 +1188,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "VTK",
@@ -1255,41 +1239,41 @@
           "Name": "MSGn19",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn19BC2",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn19BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn19BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn19BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12341.1,
+      "FrequencyMHz": 12341.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1364,76 +1348,76 @@
           "Name": "MSGn15",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn15",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn15BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn15BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn15BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12360.1,
+      "FrequencyMHz": 12360.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1475,7 +1459,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "PPTV",
@@ -1493,7 +1477,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "DSTV",
@@ -1511,7 +1495,7 @@
             "fra"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Motorvision",
@@ -1569,7 +1553,7 @@
           "IsFta": false
         },
         {
-          "Name": "TV 1000 Balkan",
+          "Name": "Viasat Kino",
           "Package": "Neosat",
           "Languages": [
             "bul"
@@ -1602,47 +1586,47 @@
             "fra"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "MSGn14",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn14BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn14BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn14BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn14BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12380.1,
+      "FrequencyMHz": 12380.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1739,7 +1723,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Nick Jr Bulgaria",
@@ -1776,7 +1760,7 @@
             "ger"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "24 Horas HD",
@@ -1856,35 +1840,35 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "radio Ultra",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn23",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn23BC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn23BSC3",
           "Package": "neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1899,7 +1883,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12418.1,
+      "FrequencyMHz": 12418,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12418.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1993,35 +1986,35 @@
           "Name": "MSGn18",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn18BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn18BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn18BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn18BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2036,7 +2029,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12456,
+      "FrequencyMHz": 12456.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -2098,15 +2091,6 @@
           "IsFta": false
         },
         {
-          "Name": "Duga TV",
-          "Package": "Neosat",
-          "Languages": [
-            "ser"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "TgCom24",
           "Package": "Neosat",
           "Languages": [
@@ -2131,7 +2115,7 @@
             "ser"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "TVE International",
@@ -2140,7 +2124,7 @@
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "TLC Bulgaria",
@@ -2246,42 +2230,42 @@
           "Name": "MSGn10BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn10BC2",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAn10BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CHLn10BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATAt10BC1",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MSGn10BC3",
           "Package": "Neosat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]

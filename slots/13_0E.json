@@ -2,7 +2,7 @@
   "SlotKey": "13.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 10719.3,
+      "FrequencyMHz": 10719,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -48,6 +48,15 @@
           "IsFta": false
         },
         {
+          "Name": "Canal\u002B Extra 2",
+          "Package": "Platforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "TVP HD",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
@@ -84,91 +93,12 @@
           "IsFta": false
         },
         {
-          "Name": "Hustler HD",
-          "Package": "NovaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Blue Hustler",
-          "Package": "Platforma Canal\u002BPolsat Box",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Private TV HD",
-          "Package": "Platforma Canal\u002BPolsat Box",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "TVP Seriale",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
             "pol"
           ],
           "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Hustler HD SBB",
-          "Package": "Total TV",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Hustler HD Nova",
-          "Package": "Nova",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Private HD SBB",
-          "Package": "Total TV",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Blue Hustler Nova",
-          "Package": "Nova",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Private HD Nova",
-          "Package": "Nova",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Blue Hustler SBB",
-          "Package": "Total TV",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -187,6 +117,15 @@
             "pol"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "CANAL\u002B EXTRA 2",
+          "Package": "Platforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -229,34 +168,34 @@
           "Name": "GDATA",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "STB GFR",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "NETFLIX",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10727.2,
+      "FrequencyMHz": 10727,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -306,7 +245,7 @@
         },
         {
           "Name": "Simaye Azadi HD",
-          "Package": null,
+          "Package": "Globecast UK",
           "Languages": [
             "far"
           ],
@@ -314,7 +253,7 @@
           "IsFta": true
         },
         {
-          "Name": "GEB TV",
+          "Name": "APEX",
           "Package": null,
           "Languages": [
             "eng"
@@ -324,7 +263,7 @@
         },
         {
           "Name": "Daystar HD",
-          "Package": "Sky Digital",
+          "Package": "BSkyB",
           "Languages": [
             "eng"
           ],
@@ -333,7 +272,7 @@
         },
         {
           "Name": "Zed TV Arabic",
-          "Package": null,
+          "Package": "SES",
           "Languages": [
             "ara"
           ],
@@ -355,19 +294,26 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10757.6,
+      "FrequencyMHz": 10757.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "test17011",
+          "Package": "Polsat Box",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "wPolsce.pl",
           "Package": "Platforma Canal\u002BPolsat Box",
@@ -897,7 +843,7 @@
       ]
     },
     {
-      "FrequencyMHz": 10796,
+      "FrequencyMHz": 10795.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -941,34 +887,7 @@
           "IsFta": false
         },
         {
-          "Name": "WP",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Puls 2 HD",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "TVP ABC",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV Puls HD",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
             "pol"
@@ -1097,13 +1016,22 @@
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10801.31,
+      "FrequencyMHz": 10801.4,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10810.5,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -1121,7 +1049,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10818.6,
+      "FrequencyMHz": 10818.2,
       "Polarization": "V",
       "SymbolRateKs": 3674,
       "Fec": "3/4",
@@ -1130,7 +1058,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10823.1,
+      "FrequencyMHz": 10819.4,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10822.8,
       "Polarization": "V",
       "SymbolRateKs": 3674,
       "Fec": "3/4",
@@ -1139,16 +1076,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10828.7,
+      "FrequencyMHz": 10827,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9700,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 10829.9,
+      "FrequencyMHz": 10829.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -1157,7 +1094,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10834.05,
+      "FrequencyMHz": 10834.1,
       "Polarization": "V",
       "SymbolRateKs": 9700,
       "Fec": "3/4",
@@ -1166,18 +1103,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10838.46,
+      "FrequencyMHz": 10838.6,
       "Polarization": "V",
-      "SymbolRateKs": 8500,
-      "Fec": "11/15",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 10841.5,
+      "FrequencyMHz": 10839.8,
       "Polarization": "H",
-      "SymbolRateKs": 9700,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1195,14 +1132,14 @@
     {
       "FrequencyMHz": 10846.3,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 9700,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 10847.9,
+      "FrequencyMHz": 10847.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -1211,25 +1148,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10853.5,
-      "Polarization": "H",
-      "SymbolRateKs": 29900,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10862.5,
-      "Polarization": "H",
-      "SymbolRateKs": 14400,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10867,
+      "FrequencyMHz": 10848.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -1238,7 +1157,43 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10872.7,
+      "FrequencyMHz": 10854,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10857.9,
+      "Polarization": "H",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10862.5,
+      "Polarization": "H",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10868.3,
+      "Polarization": "H",
+      "SymbolRateKs": 4938,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10872.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1333,7 +1288,7 @@
           "Name": "Radio Nationale",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1342,14 +1297,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Inter",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1358,14 +1313,14 @@
           "Languages": [
             "ber"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Med VI",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1374,7 +1329,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1383,7 +1338,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1392,7 +1347,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1401,7 +1356,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1410,7 +1365,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1419,7 +1374,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1428,7 +1383,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1437,7 +1392,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1446,7 +1401,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1455,7 +1410,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1464,13 +1419,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10891.8,
+      "FrequencyMHz": 10891.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1685,7 +1640,7 @@
       ]
     },
     {
-      "FrequencyMHz": 10911,
+      "FrequencyMHz": 10910.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1848,13 +1803,13 @@
           "Name": "B",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10930.2,
+      "FrequencyMHz": 10930,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -1874,8 +1829,38 @@
           "IsFta": false
         },
         {
+          "Name": "Brazzers TV POL",
+          "Package": "Polsat BoxTotal TV",
+          "Languages": [
+            "eng",
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Brazzers TV UM",
+          "Package": "Polsat BoxTotal TV",
+          "Languages": [
+            "eng",
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Brazzers TV UM Nova",
+          "Package": "Polsat BoxTotal TV",
+          "Languages": [
+            "eng",
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "UA TV",
-          "Package": null,
+          "Package": "COSMONOVA LLC",
           "Languages": [
             "rus"
           ],
@@ -1903,7 +1888,7 @@
         },
         {
           "Name": "Class TV Moda",
-          "Package": null,
+          "Package": "M-Three Satcom",
           "Languages": [
             "ita"
           ],
@@ -1941,7 +1926,7 @@
         },
         {
           "Name": "Salvation TV MENA",
-          "Package": null,
+          "Package": "ViewMedia",
           "Languages": [],
           "Type": "TV",
           "IsFta": true
@@ -1977,7 +1962,7 @@
         },
         {
           "Name": "DIM TV",
-          "Package": null,
+          "Package": "COSMONOVA LLC",
           "Languages": [
             "ukr"
           ],
@@ -2004,7 +1989,7 @@
         },
         {
           "Name": "TVP World",
-          "Package": null,
+          "Package": "Telewizja Polska S.A.",
           "Languages": [
             "pol"
           ],
@@ -2015,13 +2000,13 @@
           "Name": "Eutelsat Data 1",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10949.4,
+      "FrequencyMHz": 10949.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2143,7 +2128,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2152,7 +2137,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2161,13 +2146,13 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10971.5,
+      "FrequencyMHz": 10971.3,
       "Polarization": "H",
       "SymbolRateKs": 29700,
       "Fec": "2/3",
@@ -2260,7 +2245,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2269,7 +2254,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2278,7 +2263,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2287,7 +2272,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2296,14 +2281,14 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio RTR",
           "Package": "Radio RTR",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2312,7 +2297,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2321,7 +2306,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2330,7 +2315,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2339,7 +2324,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2348,7 +2333,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2357,7 +2342,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2366,7 +2351,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2375,7 +2360,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2384,7 +2369,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2393,7 +2378,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2402,7 +2387,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2411,7 +2396,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2420,7 +2405,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2429,7 +2414,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2438,7 +2423,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2447,7 +2432,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2456,7 +2441,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2465,7 +2450,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2474,7 +2459,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2483,22 +2468,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10975.8,
-      "Polarization": "H",
-      "SymbolRateKs": 3600,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10992.16,
+      "FrequencyMHz": 10992.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2525,7 +2501,7 @@
         },
         {
           "Name": "Rai Storia",
-          "Package": null,
+          "Package": "RAI",
           "Languages": [
             "ita"
           ],
@@ -2542,8 +2518,8 @@
           "IsFta": true
         },
         {
-          "Name": "Rai Scuola HD",
-          "Package": null,
+          "Name": "Italiana",
+          "Package": "RAI",
           "Languages": [
             "ita"
           ],
@@ -2573,7 +2549,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2582,7 +2558,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2591,7 +2567,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2600,7 +2576,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2609,7 +2585,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2618,7 +2594,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2627,7 +2603,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2636,7 +2612,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2645,7 +2621,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2654,7 +2630,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2663,7 +2639,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2672,41 +2648,41 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11013,
+      "FrequencyMHz": 11012.7,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -2972,7 +2948,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11033.7,
+      "FrequencyMHz": 11033.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3084,35 +3060,35 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Chaine 2",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Chaine 3",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Chaine 1",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Bahai Radio",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3121,7 +3097,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3130,7 +3106,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3139,7 +3115,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3148,7 +3124,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3157,13 +3133,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11039.5,
+      "FrequencyMHz": 11039.3,
       "Polarization": "H",
       "SymbolRateKs": 4938,
       "Fec": "3/4",
@@ -3172,7 +3148,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11045.5,
+      "FrequencyMHz": 11045.3,
       "Polarization": "H",
       "SymbolRateKs": 4938,
       "Fec": "3/4",
@@ -3181,7 +3157,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11051.5,
+      "FrequencyMHz": 11051.3,
       "Polarization": "H",
       "SymbolRateKs": 4938,
       "Fec": "3/4",
@@ -3201,7 +3177,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11058.9,
+      "FrequencyMHz": 11058.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -3210,25 +3186,25 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11061.7,
+      "FrequencyMHz": 11061.5,
       "Polarization": "V",
       "SymbolRateKs": 8022,
       "Fec": "25/36",
       "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11066.2,
+      "FrequencyMHz": 11066,
       "Polarization": "V",
       "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11067.9,
+      "FrequencyMHz": 11067.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -3237,7 +3213,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11070.7,
+      "FrequencyMHz": 11070.5,
       "Polarization": "V",
       "SymbolRateKs": 8022,
       "Fec": "25/36",
@@ -3246,7 +3222,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11087.1,
+      "FrequencyMHz": 11075.1,
       "Polarization": "V",
       "SymbolRateKs": 9875,
       "Fec": "3/4",
@@ -3255,8 +3231,17 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11088.8,
+      "FrequencyMHz": 11078,
       "Polarization": "V",
+      "SymbolRateKs": 4938,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11082.3,
+      "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -3264,222 +3249,34 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11095.9,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "2/3",
+      "FrequencyMHz": 11087,
+      "Polarization": "V",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "3\u002B HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "4\u002B HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "5\u002B HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 24 HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 25 HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "6\u002B HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TeleZ\u00FCri HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Acht HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ORF 1 HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ORF 2 HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RTL Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RTL 2 Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "VOX Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Sat 1 Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ProSieben Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ORF 3",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Servus TV HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ORF Sport\u002B HD",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Kabel 1 Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Super RTL Schweiz",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Das Erste",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "ZDF",
-          "Package": "KABELIO.CH",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "n-tv",
-          "Package": "KABELIO.CH",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
-      "FrequencyMHz": 11116.7,
+      "FrequencyMHz": 11091.3,
+      "Polarization": "H",
+      "SymbolRateKs": 7120,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11101.8,
+      "Polarization": "H",
+      "SymbolRateKs": 9600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11116.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3505,21 +3302,21 @@
           "IsFta": false
         },
         {
-          "Name": "Test1803",
+          "Name": "Eleven Sports 1 HD",
           "Package": "Polsat Box",
           "Languages": [
             "pol"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Test1804",
+          "Name": "Eleven Sports 2 HD",
           "Package": "Polsat Box",
           "Languages": [
             "pol"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -3532,12 +3329,12 @@
           "IsFta": false
         },
         {
-          "Name": "Test1808",
+          "Name": "Eleven Sports 3 HD",
           "Package": "Polsat Box",
           "Languages": [
             "pol"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -3552,7 +3349,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11137.5,
+      "FrequencyMHz": 11137.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3579,7 +3376,7 @@
         },
         {
           "Name": "Al Jazeera English HD",
-          "Package": "Globecast",
+          "Package": "Al Jazeera",
           "Languages": [
             "eng"
           ],
@@ -3603,8 +3400,8 @@
           "IsFta": true
         },
         {
-          "Name": "GNC",
-          "Package": null,
+          "Name": "Glorious TV",
+          "Package": "IPVideoTrans.com",
           "Languages": [
             "eng"
           ],
@@ -3612,16 +3409,54 @@
           "IsFta": true
         },
         {
-          "Name": "TBN Russia",
-          "Package": null,
-          "Languages": [],
+          "Name": "Eko-TV",
+          "Package": "Harmonic",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Milady Television",
+          "Package": "Harmonic",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Natali",
+          "Package": "Harmonic",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Provence",
+          "Package": "Harmonic",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Karavan TV",
+          "Package": "Harmonic",
+          "Languages": [
+            "ukr"
+          ],
           "Type": "TV",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11158.2,
+      "FrequencyMHz": 11158,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3968,7 +3803,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11179,
+      "FrequencyMHz": 11178.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -3995,7 +3830,7 @@
         },
         {
           "Name": "Al Karma",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ara"
           ],
@@ -4038,7 +3873,7 @@
         },
         {
           "Name": "Canale Italia",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
@@ -4047,14 +3882,14 @@
         },
         {
           "Name": "Canale Italia 2",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
         {
           "Name": "ART Invest",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
@@ -4063,7 +3898,7 @@
         },
         {
           "Name": "Telecupole",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
@@ -4072,7 +3907,7 @@
         },
         {
           "Name": "SoloCalcio",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
@@ -4085,25 +3920,25 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Margherita",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Cusano Campus",
-          "Package": null,
+          "Package": "Telespazio",
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4112,18 +3947,27 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11187.7,
+      "FrequencyMHz": 11187.5,
       "Polarization": "V",
       "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11194.9,
+      "Polarization": "V",
+      "SymbolRateKs": 8022,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -4136,102 +3980,74 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11204.2,
+      "FrequencyMHz": 11204,
       "Polarization": "V",
       "SymbolRateKs": 8022,
       "Fec": "25/36",
       "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11208.8,
+      "FrequencyMHz": 11208.5,
       "Polarization": "V",
-      "SymbolRateKs": 17647,
-      "Fec": "13/18",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11213,
-      "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11219.3,
+      "FrequencyMHz": 11213,
+      "Polarization": "V",
+      "SymbolRateKs": 8022,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11219.1,
       "Polarization": "H",
       "SymbolRateKs": 33000,
-      "Fec": "2/3",
+      "Fec": "3/5",
       "Standard": "DVB-S2X",
-      "Modulation": "16APSKStream",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "SERVICE IP/MAC NOTIFICATION",
           "Package": "MyIntProvider",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "SERVICE IP/MAC NOTIFICATION",
-          "Package": "MyIntProvider",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "dn1-sgp-BASIC",
-          "Package": "Telespazio",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "dn1-sgp-BASIC",
-          "Package": "Telespazio",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "dn1-sgb-HVS1",
-          "Package": "Telespazio",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "dn1-sgb-HVS1",
-          "Package": "Telespazio",
-          "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "dn2-sgp-BASIC",
           "Package": "MyServiceProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "dn2-sgp-HVS-1",
+          "Package": "MyServiceProvider",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11240,
+      "FrequencyMHz": 11251,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 4300,
       "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11257.7,
+      "FrequencyMHz": 11257.5,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4360,7 +4176,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11278.36,
+      "FrequencyMHz": 11278.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4387,6 +4203,24 @@
         },
         {
           "Name": "Canal\u002B Film HD Polska",
+          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Dokument HD",
+          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Seriale HD",
           "Package": "Orange PolskaPlatforma Canal\u002B",
           "Languages": [
             "pol"
@@ -4522,6 +4356,24 @@
           "IsFta": false
         },
         {
+          "Name": "CANAL\u002B DOKUMENT HD",
+          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CANAL\u002B SERIALE HD",
+          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "CANAL\u002B PREMIUM HD",
           "Package": "Orange PolskaPlatforma Canal\u002B",
           "Languages": [
@@ -4606,20 +4458,20 @@
           "Name": "DATA DSIW74",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11296,
+      "FrequencyMHz": 11295.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4631,15 +4483,6 @@
           "Package": "iKOMG",
           "Languages": [
             "aze"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Iran E Aryee",
-          "Package": "IKOMG",
-          "Languages": [
-            "far"
           ],
           "Type": "TV",
           "IsFta": true
@@ -4717,27 +4560,27 @@
           "Name": "R Radio",
           "Package": "iKOMG",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "New Life Radio",
           "Package": "iKOMG",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio2000",
           "Package": "iKOMG",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11316.8,
+      "FrequencyMHz": 11316.6,
       "Polarization": "V",
       "SymbolRateKs": 33000,
       "Fec": "2/3",
@@ -4745,23 +4588,23 @@
       "Modulation": "16APSK",
       "Channels": [
         {
-          "Name": "HVS-4 Pry DN1",
-          "Package": "MyServiceProvider",
+          "Name": "SERVICE IP/MAC NOTIFICATION",
+          "Package": "MyIntProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HVS-4 Bck DN2 (SGB - H5)",
           "Package": "EUMETSATServer2",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11334.4,
+      "FrequencyMHz": 11334.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4870,14 +4713,14 @@
     {
       "FrequencyMHz": 11355,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "1/2",
+      "SymbolRateKs": 34286,
+      "Fec": "32/45",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11372.7,
+      "FrequencyMHz": 11372.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5001,13 +4844,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11393.5,
+      "FrequencyMHz": 11393.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5136,7 +4979,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11411,
+      "FrequencyMHz": 11410.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5276,6 +5119,15 @@
           "IsFta": false
         },
         {
+          "Name": "Mezzo",
+          "Package": "Platforma Canal\u002B",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Hustler HD",
           "Package": "AustriasatNovaPlatforma Canal\u002BPolsat Box",
           "Languages": [
@@ -5294,6 +5146,15 @@
           "IsFta": false
         },
         {
+          "Name": "Private HD",
+          "Package": "AustriasatPlatforma Canal\u002BPolsat Box",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "Hustler HD SBB",
           "Package": "Total TV",
           "Languages": [
@@ -5305,6 +5166,15 @@
         {
           "Name": "Hustler HD Nova",
           "Package": "Nova",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Private HD SBB",
+          "Package": "Total TV",
           "Languages": [
             "eng"
           ],
@@ -5371,7 +5241,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5380,7 +5250,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5389,7 +5259,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5398,7 +5268,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5407,7 +5277,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5416,7 +5286,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5425,7 +5295,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5434,13 +5304,13 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 11431.9,
+      "FrequencyMHz": 11431.7,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -5611,7 +5481,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11449.5,
+      "FrequencyMHz": 11449.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5878,27 +5748,27 @@
           "Name": "Data",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Upload",
           "Package": "CANAL\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Faktura",
           "Package": "Platforma Canal\u002B",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 11470.2,
+      "FrequencyMHz": 11470.1,
       "Polarization": "V",
       "SymbolRateKs": 33000,
       "Fec": "2/3",
@@ -5906,23 +5776,23 @@
       "Modulation": "16APSK",
       "Channels": [
         {
-          "Name": "dn1-sgp-HVS-2",
-          "Package": "Telespazio",
+          "Name": "SERVICE IP/MAC NOTIFICATION",
+          "Package": "MyIntProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "dn2-sgp-HVS2 (SGP6)",
           "Package": "MyServiceProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11487.77,
+      "FrequencyMHz": 11487.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5977,7 +5847,7 @@
           "IsFta": false
         },
         {
-          "Name": "TVP 2",
+          "Name": "TVP 3",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
             "pol"
@@ -5991,15 +5861,6 @@
           "Languages": [
             "pol",
             "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "StudioMed TV HD",
-          "Package": "Platforma Canal\u002B",
-          "Languages": [
-            "pol"
           ],
           "Type": "TV",
           "IsFta": false
@@ -6053,6 +5914,15 @@
           "IsFta": false
         },
         {
+          "Name": "Motowizja TV HD",
+          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "TVS - TV Silesia",
           "Package": "CANAL\u002B",
           "Languages": [
@@ -6060,6 +5930,24 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "TVP ABC",
+          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TVP Historia",
+          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
         },
         {
           "Name": "Adventure HD",
@@ -6072,42 +5960,6 @@
         },
         {
           "Name": "Antena",
-          "Package": "Platforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Home TV Polska",
-          "Package": "Platforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Nuta Gold",
-          "Package": "CANAL\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Nuta TV",
-          "Package": "CANAL\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Power TV (Poland)",
           "Package": "Platforma Canal\u002B",
           "Languages": [
             "pol"
@@ -6148,7 +6000,7 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6157,20 +6009,20 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DATA",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11508.6,
+      "FrequencyMHz": 11508.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -6348,7 +6200,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11526.2,
+      "FrequencyMHz": 11526,
       "Polarization": "H",
       "SymbolRateKs": 33000,
       "Fec": "2/3",
@@ -6356,23 +6208,23 @@
       "Modulation": "16APSK",
       "Channels": [
         {
-          "Name": "dn1-sgb-HVS-3",
-          "Package": "Telespazio",
+          "Name": "SERVICE IP/MAC NOTIFICATION",
+          "Package": "MyIntProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "dn2-sgp-HVS-3",
           "Package": "MyServiceProvider",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11565.8,
+      "FrequencyMHz": 11565.6,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -6436,7 +6288,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11585,
+      "FrequencyMHz": 11584.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6509,25 +6361,25 @@
       ]
     },
     {
-      "FrequencyMHz": 11589.1,
+      "FrequencyMHz": 11590.5,
       "Polarization": "H",
-      "SymbolRateKs": 4937,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11595.1,
+      "FrequencyMHz": 11595,
       "Polarization": "H",
-      "SymbolRateKs": 4938,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11599.7,
+      "FrequencyMHz": 11599.4,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -6536,7 +6388,25 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11609.8,
+      "FrequencyMHz": 11604,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11608.2,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11609.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -6545,8 +6415,17 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11613.2,
+      "FrequencyMHz": 11613,
       "Polarization": "H",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11614.2,
+      "Polarization": "V",
       "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -6556,69 +6435,6 @@
     {
       "FrequencyMHz": 11617.6,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11618.8,
-      "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11623.2,
-      "Polarization": "V",
-      "SymbolRateKs": 9875,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11627.8,
-      "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11630.5,
-      "Polarization": "H",
-      "SymbolRateKs": 9875,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11635.3,
-      "Polarization": "V",
-      "SymbolRateKs": 9875,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11642.5,
-      "Polarization": "H",
-      "SymbolRateKs": 9875,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11647,
-      "Polarization": "H",
       "SymbolRateKs": 7120,
       "Fec": "2/3",
       "Standard": "DVB-S2",
@@ -6626,7 +6442,70 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11654.5,
+      "FrequencyMHz": 11618.8,
+      "Polarization": "V",
+      "SymbolRateKs": 8022,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11623.2,
+      "Polarization": "V",
+      "SymbolRateKs": 9600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11627.3,
+      "Polarization": "H",
+      "SymbolRateKs": 4938,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11627.6,
+      "Polarization": "V",
+      "SymbolRateKs": 8022,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11632.2,
+      "Polarization": "V",
+      "SymbolRateKs": 14401,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11633.3,
+      "Polarization": "H",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11635.1,
+      "Polarization": "V",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11642.3,
       "Polarization": "H",
       "SymbolRateKs": 9875,
       "Fec": "3/4",
@@ -6635,7 +6514,34 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11661.6,
+      "FrequencyMHz": 11646.8,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11651.3,
+      "Polarization": "H",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11654.3,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11661.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6643,7 +6549,7 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "TRM Network",
+          "Name": "TRM H24",
           "Package": "Telespazio",
           "Languages": [
             "ita"
@@ -6825,7 +6731,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6834,7 +6740,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6843,7 +6749,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6852,7 +6758,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6861,20 +6767,29 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OTA TV Sat",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11667.3,
+      "FrequencyMHz": 11664.9,
+      "Polarization": "H",
+      "SymbolRateKs": 3600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11667.2,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -6883,28 +6798,19 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11676.4,
+      "FrequencyMHz": 11671.7,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 15000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11681,
+      "FrequencyMHz": 11685.2,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11685.3,
-      "Polarization": "H",
-      "SymbolRateKs": 7200,
-      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6912,14 +6818,14 @@
     {
       "FrequencyMHz": 11689.8,
       "Polarization": "H",
-      "SymbolRateKs": 14400,
-      "Fec": "3/4",
+      "SymbolRateKs": 15000,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11694.4,
+      "FrequencyMHz": 11694,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -6928,7 +6834,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11727.6,
+      "FrequencyMHz": 11727.3,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -6993,7 +6899,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7002,7 +6908,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7011,7 +6917,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7020,7 +6926,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7029,14 +6935,14 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BBC Horn of Africa",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7045,7 +6951,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7054,7 +6960,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7063,14 +6969,14 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFI Francais",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7079,14 +6985,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFI Afrique",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7095,14 +7001,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFI RMC MO",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7111,20 +7017,20 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFI Erevan",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11746.8,
+      "FrequencyMHz": 11746.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -7209,13 +7115,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11766,
+      "FrequencyMHz": 11765.7,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -7302,7 +7208,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7311,7 +7217,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7320,13 +7226,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11785,
+      "FrequencyMHz": 11784.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -7371,13 +7277,6 @@
           "IsFta": true
         },
         {
-          "Name": "Bare Knuckles Fighting Championship",
-          "Package": "MuxIP",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "MVMT Movement of Culture",
           "Package": "MuxIP",
           "Languages": [],
@@ -7408,11 +7307,20 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "TV5 Monde Info",
+          "Package": "MuxIP",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11804.4,
+      "FrequencyMHz": 11804.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -7641,13 +7549,13 @@
           "Name": "Cobalt Data",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11823.5,
+      "FrequencyMHz": 11823,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -7771,7 +7679,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -7780,7 +7688,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -7789,7 +7697,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -7798,7 +7706,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -7807,83 +7715,83 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Novasports5HD",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "M1_TEST4",
+          "Name": "M1_SID325",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "M1_SID327",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Novasports5HD Cy",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Novasports3HD Cy",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "M1_SID332 Cy",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Novasports3HD",
           "Package": "NOVA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Cobalt Data",
           "Package": "Nova",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11842.6,
+      "FrequencyMHz": 11842.2,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -8017,20 +7925,20 @@
           "Name": "Fusion BGDL 7790",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11861.8,
+      "FrequencyMHz": 11861.4,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "2/3",
@@ -8265,7 +8173,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11881,
+      "FrequencyMHz": 11880.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -8313,97 +8221,97 @@
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Gestione Collegam. Telefonico",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Connessione internet Primafila",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FGDL_5800",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DL IKUSI EPG",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BGDL_5800",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "GFD Service",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BEM Service",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion BGDL 3690",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TMS Service",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "AdSmart Metadata",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BDL Service",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion FGDL",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11900.2,
+      "FrequencyMHz": 11900,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -8605,7 +8513,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11919.4,
+      "FrequencyMHz": 11919.2,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -8663,7 +8571,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8672,7 +8580,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8681,7 +8589,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8690,7 +8598,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8699,7 +8607,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8708,7 +8616,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8717,7 +8625,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -8726,13 +8634,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11938.6,
+      "FrequencyMHz": 11938.4,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -8927,20 +8835,20 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Cobalt Data",
           "Package": "Nova",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11957.7,
+      "FrequencyMHz": 11957.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -9027,49 +8935,49 @@
           "Name": "Sports Active 3",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PPV Bundle",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PPV Bundle2",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion BGDL 10991",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dl622",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dl621",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -9084,7 +8992,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11996,
+      "FrequencyMHz": 11995.9,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "5/6",
@@ -9134,27 +9042,27 @@
           "Name": "Fusion BGDL 11090",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dl641",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12015.3,
+      "FrequencyMHz": 12014.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -9309,13 +9217,13 @@
           "Name": "MTV Commercial",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12034.4,
+      "FrequencyMHz": 12034,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -9470,7 +9378,7 @@
           "Package": "Sky Italia",
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Documentari HD",
@@ -9585,49 +9493,49 @@
           "Name": "Fox News",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Info2",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion BGDL 11190",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DL IKUSI MI",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BGDL_6600",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fox Business",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -9642,7 +9550,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12072.8,
+      "FrequencyMHz": 12072.6,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -9778,14 +9686,14 @@
           "Name": "Fusion BGDL 4190",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -9817,7 +9725,7 @@
           "IsFta": true
         },
         {
-          "Name": "Al Jazeera Mubasher",
+          "Name": "Al Jazeera Live",
           "Package": "Telespazio",
           "Languages": [
             "ara"
@@ -9862,7 +9770,7 @@
           "Languages": [
             "por"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9871,21 +9779,21 @@
           "Languages": [
             "por"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Maria",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RDS",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9894,21 +9802,21 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ANNI 60",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R. Italia S.m.i.",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9917,7 +9825,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9926,14 +9834,14 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "DimSuono Soft  MI",
+          "Name": "DimSuono Soft MI",
           "Package": "Telespazio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9942,7 +9850,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -9951,13 +9859,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12130.4,
+      "FrequencyMHz": 12129.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -10105,13 +10013,13 @@
           "Name": "Cobalt Data",
           "Package": "Nova",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12149.5,
+      "FrequencyMHz": 12149.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -10188,7 +10096,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10197,7 +10105,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10206,7 +10114,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10215,7 +10123,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10224,7 +10132,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10233,7 +10141,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10242,7 +10150,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10251,7 +10159,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10260,7 +10168,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10269,7 +10177,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10278,16 +10186,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Radio Iglesias",
-          "Package": "M-Three satcom",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10296,7 +10195,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10305,7 +10204,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10314,7 +10213,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10323,7 +10222,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10332,7 +10231,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10341,13 +10240,13 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12168.7,
+      "FrequencyMHz": 12168.3,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -10548,7 +10447,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -10557,7 +10456,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10566,7 +10465,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -10575,7 +10474,7 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -10584,20 +10483,20 @@
           "Languages": [
             "gre"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Cobalt Data",
           "Package": "Nova",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12187.9,
+      "FrequencyMHz": 12187.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -10782,7 +10681,7 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -10791,7 +10690,7 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10800,7 +10699,7 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -10809,14 +10708,14 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "RMF MAXX",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -10825,259 +10724,259 @@
           "Languages": [
             "pol"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PR dla Zagranicy",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RMF FM",
           "Package": "Platforma Canal\u002BPolsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "RMF Classic",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jedynka - PR",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Tr\u00F3jka - PR",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "RMF MAXX",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Zlote Przeboje",
           "Package": "Radio ZET Gold",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PR dla Zagranicy",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D64-Testowy",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D61_Nagra",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D63_Nagra",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D64_4k_Lite",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D63",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D56G",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D47",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D30",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Strefa Abonenta",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "32056",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD5000",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Ap",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "32058",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "32055",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "32057",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ADB",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D56",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SCM",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD_2000_NF",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD3000_NF",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD5500s",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD7000",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD_6000_FS",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD_3000_FS",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD3000 NP",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "D62",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD 3000",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD2000",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -11085,15 +10984,6 @@
     {
       "FrequencyMHz": 12207,
       "Polarization": "H",
-      "SymbolRateKs": 29900,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12226.2,
-      "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -11103,17 +10993,26 @@
           "Name": "DVB-NIP-01",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "dvb-nip-02",
           "Package": "EUTELSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12226.1,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12245,
@@ -11125,7 +11024,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12264.5,
+      "FrequencyMHz": 12264.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -11358,20 +11257,20 @@
           "Name": "Consumer Cam",
           "Package": "Polsat Box",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Polsat Sport HD",
           "Package": "Cyfrowy Polsat S.A.",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12283.8,
+      "FrequencyMHz": 12283.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -11513,7 +11412,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12303,
+      "FrequencyMHz": 12302.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -11553,7 +11452,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11562,7 +11461,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11571,7 +11470,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11580,7 +11479,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11589,7 +11488,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11598,13 +11497,13 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12322,
+      "FrequencyMHz": 12321.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -11645,7 +11544,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11654,7 +11553,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -11663,13 +11562,13 @@
           "Languages": [
             "den"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12341.3,
+      "FrequencyMHz": 12340.9,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -11806,28 +11705,28 @@
           "Name": "Calcio Overlay HD",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion Bootloader",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion BGDL 4292",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -11842,7 +11741,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12379.7,
+      "FrequencyMHz": 12379.5,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -11873,28 +11772,19 @@
           "Name": "dvb-nip-vv",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12398.8,
+      "FrequencyMHz": 12398.4,
       "Polarization": "H",
       "SymbolRateKs": 29700,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
-        {
-          "Name": "Dubai TV HD",
-          "Package": "du",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
         {
           "Name": "Sudan TV",
           "Package": "ETISALAT",
@@ -11904,16 +11794,7 @@
         },
         {
           "Name": "Al Masriyah",
-          "Package": "du",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Jordan TV",
-          "Package": "DU",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
@@ -11922,7 +11803,7 @@
         },
         {
           "Name": "Libya Alwatnya",
-          "Package": "du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
@@ -11931,7 +11812,7 @@
         },
         {
           "Name": "KTV 1 HD",
-          "Package": "DU",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
@@ -11946,112 +11827,230 @@
           "IsFta": true
         },
         {
-          "Name": "Noor Dubai Radio",
+          "Name": "ESC R1",
           "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "ESC R1",
-          "Package": "Du",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ESC R2",
-          "Package": "Du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ESC R3",
-          "Package": "Du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Jordan R1",
-          "Package": "Du",
+          "Name": "Kuwait Radio 1",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Kuwait  Radio 1",
-          "Package": "du",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Holy Quran",
-          "Package": "du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Oman General Radio R1",
-          "Package": "du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Oman English Radio R2",
-          "Package": "Du",
+          "Package": "Etisalat",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Oman Shabab Radio R3",
-          "Package": "Du",
+          "Package": "Etisalat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OMAN HOLY QURAN",
-          "Package": "Du",
+          "Package": "Etisalat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12418,
+      "FrequencyMHz": 12417.6,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
+      "SymbolRateKs": 29900,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Prime Video Sportsbar",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Cinema Uno HD",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Cinema Uno",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Atlantic HD Italia",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Sport Business 2",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Cinema Stories",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "DAZN 1 HD",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Sport Italia",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Serie HD",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Investigation HD",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Sport Basket",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sky Sport Italia",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Supertennis HD",
+          "Package": "Sky Italia",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "IEPG Data",
+          "Package": "SkyItalia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Fusion BGDL 3990",
+          "Package": "SkyItalia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 12423.7,
@@ -12072,13 +12071,23 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12466,
+      "FrequencyMHz": 12465.8,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "Sky Voices",
+          "Package": "Sky Italia",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
         {
           "Name": "Disney Jr. Central Europe",
           "Package": "Sky Italia",
@@ -12093,7 +12102,7 @@
           "Package": "Sky Italia",
           "Languages": [],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Sky Crime Italia",
@@ -12106,8 +12115,8 @@
           "IsFta": false
         },
         {
-          "Name": "Fast \u0026 Furious Collection HD",
-          "Package": "Sky Italia",
+          "Name": "Guardie \u0026 Ladri Collection",
+          "Package": "SkyItalia",
           "Languages": [
             "ita",
             "vo"
@@ -12222,58 +12231,44 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Primafila Active",
-          "Package": "SkyItalia",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "Sky Primafila",
-          "Package": "SkyItalia",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
           "Name": "SDMS Service1",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SDMS Service2",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fusion BGDL 11690",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dl821",
           "Package": "SkyItalia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IEPG Data",
           "Package": "Sky Italia",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12475.6,
+      "FrequencyMHz": 12475.2,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -12381,13 +12376,13 @@
           "Name": "Radio Vaticana Europa",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12519.9,
+      "FrequencyMHz": 12519.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -12418,23 +12413,7 @@
           "IsFta": true
         },
         {
-          "Name": "Kentron TV",
-          "Package": "STN",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Angel TV",
-          "Package": "STN",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "BogBlagTV",
           "Package": "STN",
           "Languages": [
             "eng"
@@ -12461,15 +12440,6 @@
           "Package": "STN",
           "Languages": [
             "ita"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Somaliland National TV",
-          "Package": "STN",
-          "Languages": [
-            "som"
           ],
           "Type": "TV",
           "IsFta": true
@@ -12559,44 +12529,31 @@
       ]
     },
     {
-      "FrequencyMHz": 12538.8,
+      "FrequencyMHz": 12525.4,
       "Polarization": "H",
-      "SymbolRateKs": 34000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
-      "Channels": [
-        {
-          "Name": "MDS 7",
-          "Package": "Globecast",
-          "Languages": [
-            "vo",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "MDS 8",
-          "Package": "Globecast",
-          "Languages": [
-            "vo",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "OCN",
-          "Package": "Globecast",
-          "Languages": [
-            "vo",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        }
-      ]
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12534.4,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12538.9,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12543.6,
@@ -12608,16 +12565,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12552.6,
+      "FrequencyMHz": 12550.9,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12558.3,
+      "FrequencyMHz": 12558.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -12679,7 +12636,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12577.4,
+      "FrequencyMHz": 12577,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -12688,7 +12645,25 @@
       "Channels": [
         {
           "Name": "Al Jazeera HD",
-          "Package": "EUTELSAT",
+          "Package": "Arqiva",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Jazeera Now HD",
+          "Package": "Al Jazeera",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Jazeera Live HD",
+          "Package": "Al Jazeera",
           "Languages": [
             "ara"
           ],
@@ -12735,29 +12710,20 @@
           "Languages": [
             "arm"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Eutelsat Data 1",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12583.1,
-      "Polarization": "V",
-      "SymbolRateKs": 8500,
-      "Fec": "11/15",
-      "Standard": "DVB-S2",
-      "Modulation": "16APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12592.1,
+      "FrequencyMHz": 12582.7,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -12766,9 +12732,27 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12596.7,
+      "FrequencyMHz": 12587.4,
       "Polarization": "V",
-      "SymbolRateKs": 9800,
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12591.9,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12596.4,
+      "Polarization": "V",
+      "SymbolRateKs": 9700,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -12777,16 +12761,16 @@
     {
       "FrequencyMHz": 12600.76,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "SymbolRateKs": 8500,
+      "Fec": "7/9",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12608.7,
+      "FrequencyMHz": 12608.4,
       "Polarization": "V",
-      "SymbolRateKs": 9800,
+      "SymbolRateKs": 9700,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -13334,7 +13318,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13343,7 +13327,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13352,7 +13336,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13361,7 +13345,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13370,7 +13354,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13379,7 +13363,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13388,7 +13372,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13397,7 +13381,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13406,7 +13390,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13415,7 +13399,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13424,7 +13408,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13433,7 +13417,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13442,7 +13426,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13451,7 +13435,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13460,7 +13444,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13469,7 +13453,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13478,7 +13462,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13487,7 +13471,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13496,7 +13480,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13505,7 +13489,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13514,7 +13498,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13523,7 +13507,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13532,7 +13516,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13541,7 +13525,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13550,7 +13534,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13559,7 +13543,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13568,7 +13552,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13577,7 +13561,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13586,7 +13570,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13595,7 +13579,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13604,7 +13588,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13613,7 +13597,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13622,7 +13606,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13631,7 +13615,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13640,7 +13624,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13649,7 +13633,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13658,7 +13642,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13667,7 +13651,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13676,7 +13660,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13685,7 +13669,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13694,7 +13678,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13703,7 +13687,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13712,7 +13696,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13721,7 +13705,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13730,7 +13714,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13739,7 +13723,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13748,7 +13732,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13757,7 +13741,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13766,7 +13750,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13775,7 +13759,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13784,7 +13768,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13793,7 +13777,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13802,7 +13786,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13811,7 +13795,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13820,7 +13804,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13829,7 +13813,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13838,7 +13822,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13847,7 +13831,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13856,7 +13840,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -13865,7 +13849,7 @@
           "Languages": [
             "bul"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -14292,10 +14276,10 @@
       ]
     },
     {
-      "FrequencyMHz": 12673,
+      "FrequencyMHz": 12666.5,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -14446,7 +14430,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12679,
+      "FrequencyMHz": 12678.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -14455,7 +14439,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12688,
+      "FrequencyMHz": 12687.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -14464,16 +14448,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12692,
+      "FrequencyMHz": 12692.3,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
+      "SymbolRateKs": 30000,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12706,
+      "FrequencyMHz": 12696.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -14482,10 +14466,28 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12708.3,
+      "FrequencyMHz": 12701.3,
+      "Polarization": "H",
+      "SymbolRateKs": 15000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12705.8,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12713,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -14836,12 +14838,30 @@
       ]
     },
     {
-      "FrequencyMHz": 12729,
+      "FrequencyMHz": 12728.8,
       "Polarization": "H",
-      "SymbolRateKs": 27499,
+      "SymbolRateKs": 27500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12737.5,
+      "Polarization": "V",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12745,
+      "Polarization": "V",
+      "SymbolRateKs": 8022,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
       "Channels": []
     }
   ]

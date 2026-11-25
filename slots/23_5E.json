@@ -2,6 +2,15 @@
   "SlotKey": "23.5E",
   "Transponders": [
     {
+      "FrequencyMHz": 11306.2,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11402.8,
       "Polarization": "H",
       "SymbolRateKs": 500,
@@ -16,7 +25,7 @@
       "SymbolRateKs": 30608,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -25,7 +34,7 @@
       "SymbolRateKs": 5714,
       "Fec": "2/5",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -34,7 +43,16 @@
       "SymbolRateKs": 34285,
       "Fec": "1/4",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11594.7,
+      "Polarization": "V",
+      "SymbolRateKs": 34285,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -47,7 +65,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11739,
+      "FrequencyMHz": 11739.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -138,7 +156,7 @@
         },
         {
           "Name": "Auto Motor Sport",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "ger",
             "bul",
@@ -168,7 +186,7 @@
         },
         {
           "Name": "Vixen HD",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng"
           ],
@@ -177,7 +195,7 @@
         },
         {
           "Name": "Hir TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -186,7 +204,7 @@
         },
         {
           "Name": "M1 - Magyar TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -195,7 +213,7 @@
         },
         {
           "Name": "Magyar TV 2",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -204,7 +222,7 @@
         },
         {
           "Name": "M4 Sport",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -213,7 +231,7 @@
         },
         {
           "Name": "RTL Hungary",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -223,7 +241,7 @@
         },
         {
           "Name": "TV 2 Hungary",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -233,7 +251,7 @@
         },
         {
           "Name": "Fightbox",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng"
           ],
@@ -242,19 +260,10 @@
         },
         {
           "Name": "4! Story Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Mezzo",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
-          "Languages": [
-            "fra"
           ],
           "Type": "TV",
           "IsFta": false
@@ -265,7 +274,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -274,7 +283,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -283,7 +292,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -292,7 +301,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -301,7 +310,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -310,7 +319,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -319,7 +328,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -328,7 +337,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -339,7 +348,7 @@
       "SymbolRateKs": 31429,
       "Fec": "2/3",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -348,7 +357,7 @@
       "SymbolRateKs": 31428,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -357,7 +366,7 @@
       "SymbolRateKs": 31429,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -366,7 +375,7 @@
       "SymbolRateKs": 31428,
       "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -375,11 +384,11 @@
       "SymbolRateKs": 31429,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11856,
+      "FrequencyMHz": 11856.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -487,7 +496,7 @@
         },
         {
           "Name": "Nautical HD",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng",
             "rus",
@@ -500,7 +509,7 @@
         },
         {
           "Name": "Penthouse Gold",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng"
           ],
@@ -509,7 +518,7 @@
         },
         {
           "Name": "Penthouse Reality TV",
-          "Package": "SkyLink",
+          "Package": "Canal DigitaalTV Vlaanderen",
           "Languages": [
             "eng"
           ],
@@ -518,7 +527,7 @@
         },
         {
           "Name": "Penthouse Gold CZ",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng"
           ],
@@ -527,7 +536,7 @@
         },
         {
           "Name": "Penthouse Reality TV CZ",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng"
           ],
@@ -536,7 +545,7 @@
         },
         {
           "Name": "Duna World",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -545,7 +554,7 @@
         },
         {
           "Name": "M4 Sport",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -554,7 +563,7 @@
         },
         {
           "Name": "Film \u002B",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -564,7 +573,7 @@
         },
         {
           "Name": "Duna TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -573,7 +582,7 @@
         },
         {
           "Name": "Cool TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -601,7 +610,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11914.5,
+      "FrequencyMHz": 11914.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -760,7 +769,7 @@
         },
         {
           "Name": "M1 - Magyar TV",
-          "Package": "M:Sat TVSkyLink",
+          "Package": "M:Sat TVCanal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -818,7 +827,7 @@
           "Languages": [
             "ser"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -827,7 +836,7 @@
           "Languages": [
             "ser"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -836,7 +845,7 @@
           "Languages": [
             "ser"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -845,7 +854,7 @@
           "Languages": [
             "ser"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -854,13 +863,13 @@
           "Languages": [
             "ser"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11934,
+      "FrequencyMHz": 11934.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -869,7 +878,7 @@
       "Channels": [
         {
           "Name": "Prima Max HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -878,7 +887,7 @@
         },
         {
           "Name": "Nova Sport 3 HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -887,7 +896,7 @@
         },
         {
           "Name": "Nova Sport 4 HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -896,7 +905,7 @@
         },
         {
           "Name": "Prima Zoom HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -905,7 +914,7 @@
         },
         {
           "Name": "Filmbox\u002B One Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -914,7 +923,7 @@
         },
         {
           "Name": "CS Film",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -923,7 +932,7 @@
         },
         {
           "Name": "CS Horror",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -932,7 +941,7 @@
         },
         {
           "Name": "Prima Krimi HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -941,7 +950,7 @@
         },
         {
           "Name": "Prima Star",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -950,7 +959,7 @@
         },
         {
           "Name": "Prima Show",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -959,7 +968,7 @@
         },
         {
           "Name": "Prima Love",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -968,7 +977,7 @@
         },
         {
           "Name": "Senzi TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -977,7 +986,7 @@
         },
         {
           "Name": "Filmbox\u002B One Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -986,7 +995,7 @@
         },
         {
           "Name": "Viasat True Crime HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -996,7 +1005,7 @@
         },
         {
           "Name": "Cartoon Network Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -1006,7 +1015,7 @@
         },
         {
           "Name": "Spektrum Home",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1015,7 +1024,7 @@
         },
         {
           "Name": "Film \u002B Czechia \u0026 Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1024,7 +1033,7 @@
         },
         {
           "Name": "AMC Central Europe HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1033,7 +1042,7 @@
         },
         {
           "Name": "Disney Channel Hungary \u0026 Czechia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1044,7 +1053,7 @@
         },
         {
           "Name": "TV Paprika",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1053,7 +1062,7 @@
         },
         {
           "Name": "CNN Prima News HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1062,7 +1071,7 @@
         },
         {
           "Name": "Epic Drama HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1072,7 +1081,7 @@
         },
         {
           "Name": "JOJ Svet CZ",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "slk"
@@ -1092,7 +1101,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11973,
+      "FrequencyMHz": 11973.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -1101,7 +1110,7 @@
       "Channels": [
         {
           "Name": "Nova Sport 2 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1110,7 +1119,7 @@
         },
         {
           "Name": "Galaxy 4",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -1119,7 +1128,7 @@
         },
         {
           "Name": "Markiza International",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1128,7 +1137,7 @@
         },
         {
           "Name": "Nova Krimi",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1137,7 +1146,7 @@
         },
         {
           "Name": "Nova Fun HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1146,7 +1155,7 @@
         },
         {
           "Name": "Nova Lady",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1155,7 +1164,7 @@
         },
         {
           "Name": "Kanal 1 Xtra",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1164,7 +1173,7 @@
         },
         {
           "Name": "Prima COOL Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1173,7 +1182,7 @@
         },
         {
           "Name": "Prima Love HD Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1182,7 +1191,7 @@
         },
         {
           "Name": "AMC Eastern Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1191,7 +1200,7 @@
         },
         {
           "Name": "Nova Sport 5 HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1200,7 +1209,7 @@
         },
         {
           "Name": "Super TV 2",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -1209,7 +1218,7 @@
         },
         {
           "Name": "Markiza HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1218,7 +1227,7 @@
         },
         {
           "Name": "Doma HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1227,7 +1236,7 @@
         },
         {
           "Name": "Canal\u002B Sport Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1236,7 +1245,7 @@
         },
         {
           "Name": "Canal\u002B Sport Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1245,7 +1254,7 @@
         },
         {
           "Name": "Canal\u002B Action",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1258,21 +1267,21 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OTA SMIT HW6",
           "Package": "M7 Group",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OTA SMIT HW8",
           "Package": "M7 Group",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1287,7 +1296,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12012,
+      "FrequencyMHz": 12012.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -1296,7 +1305,7 @@
       "Channels": [
         {
           "Name": "Kanal 1 Sport Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1305,7 +1314,7 @@
         },
         {
           "Name": "Lala TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "slk"
@@ -1315,7 +1324,7 @@
         },
         {
           "Name": "Markiza Klasik",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1324,7 +1333,7 @@
         },
         {
           "Name": "Cinemax HD Eastern Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1335,14 +1344,14 @@
         },
         {
           "Name": "Film Europe HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Filmbox\u002B Emotion Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1351,7 +1360,7 @@
         },
         {
           "Name": "Viasat Explore",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1361,7 +1370,7 @@
         },
         {
           "Name": "Sport 1 HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "slk"
@@ -1371,7 +1380,7 @@
         },
         {
           "Name": "Filmbox\u002B Comedy Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1380,7 +1389,7 @@
         },
         {
           "Name": "Jim Jam",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1391,7 +1400,7 @@
         },
         {
           "Name": "Canal\u002B Sport 2 HD Slovakia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1400,7 +1409,7 @@
         },
         {
           "Name": "Retro Music Television",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "cze"
           ],
@@ -1409,7 +1418,7 @@
         },
         {
           "Name": "Jednotka HD",
-          "Package": "SkyLinkVolna Telka",
+          "Package": "Canal\u002B CzechiaSlovakiaVolna Telka",
           "Languages": [
             "slk"
           ],
@@ -1418,7 +1427,7 @@
         },
         {
           "Name": "Dvojka HD",
-          "Package": "SkyLinkVolna Telka",
+          "Package": "Canal\u002B CzechiaSlovakiaVolna Telka",
           "Languages": [
             "slk"
           ],
@@ -1436,7 +1445,7 @@
         },
         {
           "Name": "RTVS Sport HD",
-          "Package": "SkyLinkVolna Telka",
+          "Package": "Canal\u002B CzechiaSlovakiaVolna Telka",
           "Languages": [
             "slk"
           ],
@@ -1446,7 +1455,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12031.5,
+      "FrequencyMHz": 12031.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "9/10",
@@ -1468,14 +1477,14 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "A2C-RMT",
           "Package": "ABBS",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1490,7 +1499,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12070.5,
+      "FrequencyMHz": 12070.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1499,7 +1508,7 @@
       "Channels": [
         {
           "Name": "Sport 1 SK HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "slk"
@@ -1508,8 +1517,17 @@
           "IsFta": false
         },
         {
+          "Name": "Canal\u002B Czech \u0026 Slovakia",
+          "Package": "Canal\u002B CzechiaSlovakia",
+          "Languages": [
+            "cze"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "CS Mystery",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1518,7 +1536,7 @@
         },
         {
           "Name": "Slager Original",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1527,7 +1545,7 @@
         },
         {
           "Name": "JOJ Krimi HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1536,7 +1554,7 @@
         },
         {
           "Name": "JOJ Family",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1545,7 +1563,7 @@
         },
         {
           "Name": "JOJ Cinema HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1554,7 +1572,7 @@
         },
         {
           "Name": "CS History",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1563,7 +1581,7 @@
         },
         {
           "Name": "Seznam.cz HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1574,27 +1592,20 @@
           "Name": "M7 Zenterio",
           "Package": "M7 Group",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "EPG Nagra",
-          "Package": "M7 Group",
-          "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "OTA CAM803",
           "Package": "M7 Group",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12090,
+      "FrequencyMHz": 12090.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -1603,7 +1614,7 @@
       "Channels": [
         {
           "Name": "National Geographic HD East Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1616,7 +1627,7 @@
         },
         {
           "Name": "Nat Geo HD CZ",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -1626,7 +1637,7 @@
         },
         {
           "Name": "NatGeo Wild HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng",
             "cze",
@@ -1640,7 +1651,7 @@
         },
         {
           "Name": "National Geographic Wild HD CZ",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng",
             "cze"
@@ -1650,7 +1661,7 @@
         },
         {
           "Name": "National Geographic Wild HD DUT",
-          "Package": "SkyLink",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng",
             "ned"
@@ -1660,7 +1671,7 @@
         },
         {
           "Name": "HBO HD Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1669,7 +1680,7 @@
         },
         {
           "Name": "Prima Krimi Slovakia HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1687,7 +1698,7 @@
         },
         {
           "Name": "Slagr Premium HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1696,7 +1707,7 @@
         },
         {
           "Name": "Cartoonito Central \u0026 East Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -1706,7 +1717,7 @@
         },
         {
           "Name": "JOJ Sport 2 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -1724,7 +1735,7 @@
         },
         {
           "Name": "Love Nature HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "eng",
             "cze",
@@ -1735,7 +1746,7 @@
         },
         {
           "Name": "Spektrum HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1745,7 +1756,7 @@
         },
         {
           "Name": "The Golf Channel",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1754,7 +1765,7 @@
         },
         {
           "Name": "Nova Sport 6 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1763,7 +1774,7 @@
         },
         {
           "Name": "Fishing and Hunting HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1773,7 +1784,7 @@
         },
         {
           "Name": "AXN Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1782,7 +1793,7 @@
         },
         {
           "Name": "Sport 2 HD Czechia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "slk"
@@ -1792,7 +1803,7 @@
         },
         {
           "Name": "FEM3",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -1801,7 +1812,7 @@
         },
         {
           "Name": "Love Nature HD INT",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng",
             "cze",
@@ -1817,7 +1828,7 @@
         },
         {
           "Name": "Love Nature HD BNL",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng",
             "ned"
@@ -1827,7 +1838,7 @@
         },
         {
           "Name": "TV Barrandov",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1836,7 +1847,7 @@
         },
         {
           "Name": "Kino Barrandov",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1845,7 +1856,7 @@
         },
         {
           "Name": "Barrandov Krimi",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1864,7 +1875,7 @@
       "Channels": [
         {
           "Name": "Viasat History HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1874,7 +1885,7 @@
         },
         {
           "Name": "Viasat Nature HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1884,7 +1895,7 @@
         },
         {
           "Name": "Film\u002B HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1893,7 +1904,7 @@
         },
         {
           "Name": "HBO 2 HD Hungary \u0026 Romania",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1904,7 +1915,7 @@
         },
         {
           "Name": "HBO 3 HD Central Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1915,7 +1926,7 @@
         },
         {
           "Name": "Filmbox\u002B Hits Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1924,7 +1935,7 @@
         },
         {
           "Name": "Cinemax 2 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -1935,24 +1946,33 @@
         },
         {
           "Name": "Film Europe\u002B HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "4! Story TV",
-          "Package": "SkyLink",
+          "Name": "Test3",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Filmbox\u002B Love \u0026 Crime Czech",
+          "Package": "Canal\u002B CzechiaSlovakia",
+          "Languages": [
+            "cze"
           ],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Filmbox\u002B Love \u0026 Crime Czech",
-          "Package": "SkyLink",
+          "Name": "CANAL\u002B Drama Czechia \u0026 Slovakia",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -1961,7 +1981,7 @@
         },
         {
           "Name": "Minimax Czechia",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "hun"
@@ -1971,7 +1991,7 @@
         },
         {
           "Name": "Leo TV  22h-6h CET",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "cze"
           ],
@@ -1979,17 +1999,8 @@
           "IsFta": false
         },
         {
-          "Name": "TV8.SK",
-          "Package": "M7 Group",
-          "Languages": [
-            "slk"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "History HD Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng",
@@ -2000,7 +2011,7 @@
         },
         {
           "Name": "AXN Black Central Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -2010,7 +2021,7 @@
         },
         {
           "Name": "AXN White Central Europe",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze",
             "eng"
@@ -2020,7 +2031,7 @@
         },
         {
           "Name": "Prima Sport Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -2030,7 +2041,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12129,
+      "FrequencyMHz": 12129.1,
       "Polarization": "V",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -2192,12 +2203,12 @@
         },
         {
           "Name": "Man-X",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "ned"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Play Fictie",
@@ -2228,7 +2239,7 @@
         },
         {
           "Name": "Muzsika TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -2237,7 +2248,7 @@
         },
         {
           "Name": "Slager TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -2246,7 +2257,7 @@
         },
         {
           "Name": "RTL Gold",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -2255,7 +2266,7 @@
         },
         {
           "Name": "TV2 Sef",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -2264,7 +2275,7 @@
         },
         {
           "Name": "Nova Sport 5 HD (SK)",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -2273,7 +2284,7 @@
         },
         {
           "Name": "DocuBox",
-          "Package": "Canal DigitaalSkyLinkTV Vlaanderen",
+          "Package": "Canal DigitaalCanal\u002B CzechiaSlovakiaTV Vlaanderen",
           "Languages": [
             "eng"
           ],
@@ -2290,12 +2301,21 @@
           "IsFta": true
         },
         {
+          "Name": "RTL Gold",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "MNM",
           "Package": "AustriasatCanal DigitaalTV Vlaanderen",
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2304,7 +2324,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2313,7 +2333,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2322,13 +2342,13 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12148.5,
+      "FrequencyMHz": 12148.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -2362,15 +2382,6 @@
         },
         {
           "Name": "Test 4",
-          "Package": null,
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Test 5",
           "Package": null,
           "Languages": [
             "ukr"
@@ -2480,7 +2491,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12168,
+      "FrequencyMHz": 12168.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2520,41 +2531,41 @@
           "Name": "RTL Radio Letzebuerg",
           "Package": "SES ASTRA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio 100.7 Letzebuerg",
           "Package": "SES ASTRA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "1.BuMux",
           "Package": "Media Broadcast",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "2.BuMux",
           "Package": "Media Broadcast",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SES_LCN2",
           "Package": "SES ASTRA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12187.5,
+      "FrequencyMHz": 12187.6,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -2689,7 +2700,7 @@
         },
         {
           "Name": "RTL Harom",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -2699,7 +2710,7 @@
         },
         {
           "Name": "RTL Ketto",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -2709,7 +2720,7 @@
         },
         {
           "Name": "Sorozat \u002B",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun",
             "eng"
@@ -2728,7 +2739,7 @@
         },
         {
           "Name": "4! Story TV",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -2745,12 +2756,21 @@
           "IsFta": false
         },
         {
+          "Name": "Canal\u002B Crime Czechia \u0026 Slovakia",
+          "Package": "Canal\u002B CzechiaSlovakia",
+          "Languages": [
+            "cze"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "BNR Nieuwsradio",
           "Package": "Canal DigitaalTV Vlaanderen",
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2759,7 +2779,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2768,7 +2788,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2777,7 +2797,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2786,7 +2806,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2795,7 +2815,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2804,7 +2824,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2813,7 +2833,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2822,7 +2842,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2831,7 +2851,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2840,7 +2860,7 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2849,13 +2869,13 @@
           "Languages": [
             "ned"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12246,
+      "FrequencyMHz": 12246.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -2872,9 +2892,11 @@
           "IsFta": false
         },
         {
-          "Name": "Pink Romance",
+          "Name": "Nova S",
           "Package": "M:Sat TV",
-          "Languages": [],
+          "Languages": [
+            "ser"
+          ],
           "Type": "TV",
           "IsFta": false
         },
@@ -2972,7 +2994,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sci Fi Serbia",
+          "Name": "N1 Serbia",
           "Package": "M:Sat TV",
           "Languages": [
             "ser"
@@ -3062,10 +3084,10 @@
           "IsFta": false
         },
         {
-          "Name": "Fashion TV",
+          "Name": "N1 BiH",
           "Package": "M:Sat TV",
           "Languages": [
-            "eng"
+            "bos"
           ],
           "Type": "TV",
           "IsFta": false
@@ -3176,7 +3198,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12265.5,
+      "FrequencyMHz": 12265.6,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -3185,7 +3207,7 @@
       "Channels": [
         {
           "Name": "Nova HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3194,7 +3216,7 @@
         },
         {
           "Name": "Prima Televize HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3203,7 +3225,7 @@
         },
         {
           "Name": "Nova Sport HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3212,7 +3234,7 @@
         },
         {
           "Name": "Nova Action HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3221,7 +3243,7 @@
         },
         {
           "Name": "Nova Cinema HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3230,7 +3252,7 @@
         },
         {
           "Name": "Prima COOL HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3239,7 +3261,7 @@
         },
         {
           "Name": "Dajto HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3248,7 +3270,7 @@
         },
         {
           "Name": "J@J HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3257,7 +3279,7 @@
         },
         {
           "Name": "J@J PLUS HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3266,7 +3288,7 @@
         },
         {
           "Name": "Jojko",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3275,7 +3297,7 @@
         },
         {
           "Name": "Nova International",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3284,7 +3306,7 @@
         },
         {
           "Name": "Slager Muzica",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3293,7 +3315,7 @@
         },
         {
           "Name": "JOJ Sport HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3302,7 +3324,7 @@
         },
         {
           "Name": "Markiza Krimi HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3311,7 +3333,7 @@
         },
         {
           "Name": "JOJ 24 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3321,7 +3343,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12285,
+      "FrequencyMHz": 12285.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -3379,6 +3401,15 @@
           "IsFta": true
         },
         {
+          "Name": "We-Ukraine",
+          "Package": "WE-UKRAINE",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "ICTV",
           "Package": null,
           "Languages": [
@@ -3411,7 +3442,7 @@
           "Languages": [
             "ukr"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3420,7 +3451,7 @@
           "Languages": [
             "ukr"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3429,21 +3460,21 @@
           "Languages": [
             "ukr"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RadioTochka",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Voice",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3452,7 +3483,7 @@
           "Languages": [
             "ukr"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3461,27 +3492,27 @@
           "Languages": [
             "ukr"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MX",
           "Package": "SES",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Service 801",
           "Package": "SES",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12304.5,
+      "FrequencyMHz": 12304.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -3785,7 +3816,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12343.5,
+      "FrequencyMHz": 12343.6,
       "Polarization": "H",
       "SymbolRateKs": 29900,
       "Fec": "3/4",
@@ -3794,7 +3825,7 @@
       "Channels": [
         {
           "Name": "CT 1 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3803,7 +3834,7 @@
         },
         {
           "Name": "CT 2 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3812,7 +3843,7 @@
         },
         {
           "Name": "CT 24 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3821,7 +3852,7 @@
         },
         {
           "Name": "CT Sport HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3830,7 +3861,7 @@
         },
         {
           "Name": "CT :D/art HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3839,7 +3870,7 @@
         },
         {
           "Name": "CT 1 SM HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3848,7 +3879,7 @@
         },
         {
           "Name": "CT 1 JM HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3857,7 +3888,7 @@
         },
         {
           "Name": "Prima TV Slovakia HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3866,7 +3897,7 @@
         },
         {
           "Name": "CT 1 SVC HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3875,7 +3906,7 @@
         },
         {
           "Name": "Canal\u002B Sport 2 Czech",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3884,7 +3915,7 @@
         },
         {
           "Name": "CT 1 JZC HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "cze"
           ],
@@ -3902,7 +3933,7 @@
         },
         {
           "Name": "JOJ Svet HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "slk"
           ],
@@ -3910,17 +3941,8 @@
           "IsFta": false
         },
         {
-          "Name": "4! Story TV",
-          "Package": "M:Sat TVSkyLink",
-          "Languages": [
-            "hun"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "M5 HD",
-          "Package": "SkyLink",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -3928,10 +3950,10 @@
           "IsFta": false
         },
         {
-          "Name": "4! Story TV",
-          "Package": "M:Sat TVSkyLink",
+          "Name": "Canal\u002B Classics Czechia \u0026 Slovakia",
+          "Package": "Canal\u002B CzechiaSlovakia",
           "Languages": [
-            "hun"
+            "cze"
           ],
           "Type": "TV",
           "IsFta": false
@@ -3942,7 +3964,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3951,7 +3973,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3960,7 +3982,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3969,7 +3991,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3978,7 +4000,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3987,7 +4009,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3996,7 +4018,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4005,7 +4027,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4014,7 +4036,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4023,7 +4045,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4032,7 +4054,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4041,7 +4063,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4050,7 +4072,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4059,7 +4081,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4068,7 +4090,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4077,7 +4099,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4086,7 +4108,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4095,7 +4117,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4104,7 +4126,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4113,7 +4135,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4122,7 +4144,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4131,7 +4153,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4140,13 +4162,13 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12363,
+      "FrequencyMHz": 12363.1,
       "Polarization": "V",
       "SymbolRateKs": 29500,
       "Fec": "3/4",
@@ -4155,7 +4177,7 @@
       "Channels": [
         {
           "Name": "TA3 HD",
-          "Package": "SkyLinkVolna Telka",
+          "Package": "Canal\u002B CzechiaSlovakiaVolna Telka",
           "Languages": [
             "slk"
           ],
@@ -4205,7 +4227,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4214,7 +4236,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4223,7 +4245,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4232,7 +4254,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4241,7 +4263,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4250,7 +4272,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4259,7 +4281,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4268,7 +4290,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4277,7 +4299,7 @@
           "Languages": [
             "hun"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4286,7 +4308,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4295,7 +4317,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4304,7 +4326,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4313,7 +4335,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4322,7 +4344,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4331,7 +4353,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4340,7 +4362,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4349,7 +4371,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4358,7 +4380,7 @@
           "Languages": [
             "ger"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4367,7 +4389,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4376,7 +4398,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4385,7 +4407,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4394,7 +4416,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4403,7 +4425,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4412,7 +4434,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4421,7 +4443,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4430,7 +4452,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4439,7 +4461,7 @@
           "Languages": [
             "cze"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4448,7 +4470,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4457,7 +4479,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4466,7 +4488,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4475,7 +4497,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4484,7 +4506,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4493,7 +4515,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4502,7 +4524,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4511,7 +4533,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4520,7 +4542,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4529,7 +4551,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4538,7 +4560,7 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4547,21 +4569,21 @@
           "Languages": [
             "slk"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "European Radio for Belarus",
           "Package": "SES",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RDS SAT",
           "Package": "Towercom",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4576,7 +4598,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12402,
+      "FrequencyMHz": 12402.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -4888,7 +4910,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12421.5,
+      "FrequencyMHz": 12421.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5227,7 +5249,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12441,
+      "FrequencyMHz": 12441.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5268,7 +5290,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Ona",
@@ -5351,9 +5373,11 @@
           "IsFta": false
         },
         {
-          "Name": "Eko Vizija",
+          "Name": "Insajder TV",
           "Package": "M:Sat TV",
-          "Languages": [],
+          "Languages": [
+            "ser"
+          ],
           "Type": "TV",
           "IsFta": false
         },
@@ -5577,13 +5601,13 @@
           "Languages": [
             "bos"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12460.5,
+      "FrequencyMHz": 12460.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5878,7 +5902,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12480,
+      "FrequencyMHz": 12480.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5894,7 +5918,7 @@
         },
         {
           "Name": "Magyar TV 2",
-          "Package": "M:Sat TVSkyLink",
+          "Package": "M:Sat TVCanal\u002B CzechiaSlovakia",
           "Languages": [
             "hun"
           ],
@@ -6188,7 +6212,7 @@
       "SymbolRateKs": 34285,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -6205,8 +6229,8 @@
       "Polarization": "V",
       "SymbolRateKs": 13917,
       "Fec": "3/4",
-      "Standard": "DVB-S2PLS:",
-      "Modulation": "QPSKStream",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -6305,7 +6329,7 @@
       "SymbolRateKs": 34286,
       "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -6359,7 +6383,7 @@
       "SymbolRateKs": 1500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -6368,7 +6392,7 @@
       "SymbolRateKs": 1500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -6453,15 +6477,6 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12692.5,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 12693.1,
       "Polarization": "H",
       "SymbolRateKs": 2222,
@@ -6519,9 +6534,9 @@
       "FrequencyMHz": 12725.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "8/9",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

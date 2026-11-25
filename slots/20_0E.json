@@ -2,7 +2,7 @@
   "SlotKey": "20.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 3747,
+      "FrequencyMHz": 3725,
       "Polarization": "L",
       "SymbolRateKs": 4270,
       "Fec": "3/4",
@@ -54,7 +54,7 @@
           "Name": "EBRU-FM",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -66,80 +66,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "HITRADIO CI",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO CONGO BRAZZA",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO GABON",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO TOGO",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "AZAWAN MA",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO BURKINA",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO MAROC",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "HITRADIO NIGER_TCHAD",
-          "Package": "HITRADIO GROUP",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 3884,
@@ -234,7 +161,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -243,35 +170,35 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ERI R3",
           "Package": "Cyprus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ERI R4",
           "Package": "Cyprus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Coran Radio",
           "Package": "Cyprus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Mauritania Radio",
           "Package": "Cyprus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -280,13 +207,13 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3934,
+      "FrequencyMHz": 3894,
       "Polarization": "L",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -361,14 +288,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Al Bayan Radio",
           "Package": "JMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -377,7 +304,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -386,7 +313,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -395,7 +322,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -404,7 +331,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -413,7 +340,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -422,7 +349,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -431,7 +358,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -440,7 +367,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -449,7 +376,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -458,7 +385,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -467,7 +394,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -476,10 +403,28 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 3933.9,
+      "Polarization": "L",
+      "SymbolRateKs": 34286,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3975.4,
+      "Polarization": "L",
+      "SymbolRateKs": 31200,
+      "Fec": "31/45",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 4069,
@@ -499,6 +444,133 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 4077.5,
+      "Polarization": "L",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "HITRADIO CI",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HITRADIO CONGO BRAZZA",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HITRADIO GABON",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HITRADIO TOGO",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "AZAWAN MA",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HITRADIO MAROC",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HITRADIO NIGER_TCHAD",
+          "Package": "HITRADIO GROUP",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4098.6,
+      "Polarization": "R",
+      "SymbolRateKs": 2500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4107.3,
+      "Polarization": "L",
+      "SymbolRateKs": 10666,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4126.1,
+      "Polarization": "R",
+      "SymbolRateKs": 34286,
+      "Fec": "3/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4135.9,
+      "Polarization": "L",
+      "SymbolRateKs": 34285,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4187.6,
+      "Polarization": "L",
+      "SymbolRateKs": 5000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4191,
+      "Polarization": "L",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 4193,

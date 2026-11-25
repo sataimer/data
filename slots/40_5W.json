@@ -85,18 +85,18 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3830,
+      "FrequencyMHz": 3829,
       "Polarization": "R",
       "SymbolRateKs": 6666,
       "Fec": "2/3",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Rede Genesis",
@@ -138,7 +138,7 @@
           "Name": "SB-FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3858,
+      "FrequencyMHz": 3857.5,
       "Polarization": "R",
       "SymbolRateKs": 5714,
       "Fec": "3/4",
@@ -337,7 +337,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3875,
+      "FrequencyMHz": 3874.5,
       "Polarization": "L",
       "SymbolRateKs": 8330,
       "Fec": "3/4",
@@ -433,7 +433,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3891,
+      "FrequencyMHz": 3890.3,
       "Polarization": "L",
       "SymbolRateKs": 3000,
       "Fec": "5/6",
@@ -507,7 +507,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3909,
+      "FrequencyMHz": 3909.5,
       "Polarization": "L",
       "SymbolRateKs": 2456,
       "Fec": "3/4",
@@ -535,7 +535,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3923,
+      "FrequencyMHz": 3922.5,
       "Polarization": "L",
       "SymbolRateKs": 7000,
       "Fec": "3/4",
@@ -575,7 +575,7 @@
           "Name": "PDG Service",
           "Package": "Ericsson",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -654,7 +654,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3961,
+      "FrequencyMHz": 3961.1,
       "Polarization": "R",
       "SymbolRateKs": 4332,
       "Fec": "2/3",
@@ -682,11 +682,11 @@
       ]
     },
     {
-      "FrequencyMHz": 3962,
+      "FrequencyMHz": 3961.5,
       "Polarization": "L",
       "SymbolRateKs": 5715,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -728,16 +728,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3974,
-      "Polarization": "R",
-      "SymbolRateKs": 1920,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3979,
+      "FrequencyMHz": 3978.5,
       "Polarization": "L",
       "SymbolRateKs": 23300,
       "Fec": "5/6",
@@ -792,11 +783,11 @@
       ]
     },
     {
-      "FrequencyMHz": 4000,
+      "FrequencyMHz": 3999.5,
       "Polarization": "L",
       "SymbolRateKs": 5453,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -829,11 +820,20 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4012,
+      "FrequencyMHz": 4006.2,
+      "Polarization": "R",
+      "SymbolRateKs": 6000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4011.2,
       "Polarization": "L",
       "SymbolRateKs": 9830,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -881,14 +881,14 @@
           "Name": "RADIO NACIONAL",
           "Package": "RTVC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "RADIONICA",
           "Package": "RTVC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
@@ -898,7 +898,7 @@
       "Polarization": "R",
       "SymbolRateKs": 6700,
       "Fec": "5/6",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -907,7 +907,7 @@
       "Polarization": "R",
       "SymbolRateKs": 6700,
       "Fec": "5/6",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -1013,14 +1013,14 @@
           "Name": "RADIO NACIONAL",
           "Package": "RTVC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADIONICA",
           "Package": "RTVC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1029,7 +1029,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1039,7 +1039,7 @@
             "esp",
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1048,7 +1048,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1057,7 +1057,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1066,7 +1066,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1075,7 +1075,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1084,7 +1084,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1093,7 +1093,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1102,14 +1102,14 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADIO NACIONAL OCASIONAL",
           "Package": "RADIO NACIONAL",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1118,7 +1118,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1127,7 +1127,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1136,7 +1136,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1145,7 +1145,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1154,7 +1154,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1163,7 +1163,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1172,7 +1172,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1181,13 +1181,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4029,
+      "FrequencyMHz": 4027.5,
       "Polarization": "R",
       "SymbolRateKs": 8000,
       "Fec": "3/4",
@@ -1245,7 +1245,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1271,356 +1271,356 @@
           "Name": "Cocktail lounge",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Opera Plus",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Chill Lounge",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jazz Masters",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Rock Alternative",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Northing But 90s",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Hard Rock",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Soho 70s",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Everything 80s",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Silk (Love Song)",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Latino Tropical",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Solo Para Peques",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Total Hits Brasil",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Rock Anthem",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jammin",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Hit List",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dancefloor Fillers",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Classic R N B And Soul",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Popcom",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jazz Latino",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Eventos",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Brazilian Pop",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Samba and Pagode",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Brazil Rock",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "New Age",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Rock en Espanol",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Regional Mexican",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dance Clubbin",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Mariachi Forever",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Big Band",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Swinging Standards",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tango",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Around the World",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Classic Masters",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Total Hits Italy",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jukebox Oldies",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dancehall Sessions",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "The Americans",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Latin Launge",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "The Blues",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Pop Classics",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Pop Adult",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Reggaeton",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Indie Classics",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Salsa and Merengue",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dance Classics",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Latin Pop",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Euro Hits",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Easy Listening",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Romance Latino",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4042,
+      "FrequencyMHz": 4041.7,
       "Polarization": "L",
       "SymbolRateKs": 2570,
       "Fec": "7/8",
@@ -1639,7 +1639,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4046,
+      "FrequencyMHz": 4045.2,
       "Polarization": "R",
       "SymbolRateKs": 1920,
       "Fec": "2/3",
@@ -1678,7 +1678,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4054,
+      "FrequencyMHz": 4053.6,
       "Polarization": "L",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -1737,7 +1737,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4061,
+      "FrequencyMHz": 4060.4,
       "Polarization": "L",
       "SymbolRateKs": 4285,
       "Fec": "3/4",
@@ -1765,20 +1765,29 @@
       ]
     },
     {
-      "FrequencyMHz": 4061,
+      "FrequencyMHz": 4060.4,
       "Polarization": "R",
-      "SymbolRateKs": 20000,
-      "Fec": "5/6",
+      "SymbolRateKs": 4286,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 4065,
+      "Polarization": "R",
+      "SymbolRateKs": 8330,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4065.6,
       "Polarization": "L",
       "SymbolRateKs": 5453,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -1798,7 +1807,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4071,
+      "FrequencyMHz": 4070.5,
       "Polarization": "L",
       "SymbolRateKs": 3300,
       "Fec": "5/6",
@@ -1817,7 +1826,16 @@
       ]
     },
     {
-      "FrequencyMHz": 4086,
+      "FrequencyMHz": 4071.2,
+      "Polarization": "R",
+      "SymbolRateKs": 2083,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4085.5,
       "Polarization": "L",
       "SymbolRateKs": 15000,
       "Fec": "2/3",
@@ -1875,85 +1893,76 @@
           "Languages": [
             "por"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP BOLIVIA",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP ARGENTINA",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP PERU",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP CHILE",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP PARAGUAI",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD ESP URUGUAI",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RD RTR PARA",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "CUETONE",
           "Package": "NOVO TEMPO",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4086,
-      "Polarization": "R",
-      "SymbolRateKs": 1680,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4095,
+      "FrequencyMHz": 4094.5,
       "Polarization": "R",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -2100,11 +2109,11 @@
       ]
     },
     {
-      "FrequencyMHz": 4099,
+      "FrequencyMHz": 4097.5,
       "Polarization": "L",
       "SymbolRateKs": 5453,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -2126,11 +2135,11 @@
       ]
     },
     {
-      "FrequencyMHz": 4104,
+      "FrequencyMHz": 4103.5,
       "Polarization": "L",
       "SymbolRateKs": 5453,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -2153,17 +2162,17 @@
           "Name": "TELEANTIOQUIA RADIO",
           "Package": "TELEANTIOQUIA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 4111,
+      "FrequencyMHz": 4109.5,
       "Polarization": "L",
       "SymbolRateKs": 5453,
       "Fec": "2/3",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -2218,17 +2227,8 @@
       "Polarization": "L",
       "SymbolRateKs": 3750,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4130,
-      "Polarization": "R",
-      "SymbolRateKs": 3844,
-      "Fec": "7/8",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -2236,17 +2236,123 @@
       "Polarization": "L",
       "SymbolRateKs": 4280,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 4132,
+      "FrequencyMHz": 4131.9,
       "Polarization": "R",
-      "SymbolRateKs": 22500,
+      "SymbolRateKs": 22505,
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4134.5,
+      "Polarization": "L",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "USA Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SU Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dreamworks Brasil",
+          "Package": null,
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "E! Brasil",
+          "Package": "Amagi",
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Universal Premiere Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Universal Reality Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UC Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Liga 1 Max",
+          "Package": null,
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Liga 1 Basico",
+          "Package": null,
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4134.5,
+      "Polarization": "R",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "BBC One London",
@@ -2365,14 +2471,14 @@
           "Name": "28",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "02 BFBS Radio 2",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2381,220 +2487,123 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "01 BFBS UK",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "29 (Contribution)",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "05 BFBS Navy",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "19 BFBS Beats",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "03 BFBS Gurkha",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "20 BFBS Edge",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "21 BFBS Rewind",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "11 BFBS Canada",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "23 BFBS Samishran",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "13 BFBS Falklands",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "24 Falklands Radio",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "27 World Service",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "09 BFBS Belize",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "8728 Quadrille Data",
           "Package": "BFBS",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 4135,
-      "Polarization": "L",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "USA Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "SU Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Dreamworks Brasil",
-          "Package": null,
-          "Languages": [
-            "por"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "E! Brasil",
-          "Package": "Amagi",
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Universal Premiere Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Universal Reality Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "UC Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Liga 1 Max",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Liga 1 Basico",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
         }
       ]
     },
     {
       "FrequencyMHz": 4161,
       "Polarization": "L",
-      "SymbolRateKs": 7500,
-      "Fec": "2/3",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 4177,
+      "FrequencyMHz": 4176.5,
       "Polarization": "L",
       "SymbolRateKs": 5416,
-      "Fec": "3/4",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -2651,11 +2660,20 @@
       ]
     },
     {
-      "FrequencyMHz": 4183,
+      "FrequencyMHz": 4177,
+      "Polarization": "R",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4182.7,
       "Polarization": "L",
       "SymbolRateKs": 5000,
       "Fec": "3/4",
-      "Standard": "DVB-S2T2-MI,",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -2679,16 +2697,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4185,
-      "Polarization": "R",
-      "SymbolRateKs": 9180,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4191,
+      "FrequencyMHz": 4190.1,
       "Polarization": "L",
       "SymbolRateKs": 7333,
       "Fec": "2/3",

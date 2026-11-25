@@ -46,6 +46,13 @@
       "Modulation": "QPSK",
       "Channels": [
         {
+          "Name": "ViewMedia Promo",
+          "Package": "ViewMedia",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Alatawla Cinema",
           "Package": "ViewMedia",
           "Languages": [
@@ -110,15 +117,6 @@
           "IsFta": true
         },
         {
-          "Name": "Saher Allayaly",
-          "Package": "ViewMedia",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Libya Ahrar HD  Not permanent",
           "Package": "ViewMedia",
           "Languages": [
@@ -144,15 +142,6 @@
           "IsFta": true
         },
         {
-          "Name": "OSM Health",
-          "Package": "ViewMedia",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Alatawla Hekayat",
           "Package": "ViewMedia",
           "Languages": [],
@@ -161,15 +150,6 @@
         },
         {
           "Name": "Al Basira",
-          "Package": "ViewMedia",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "OSM Wasit",
           "Package": "ViewMedia",
           "Languages": [
             "ara"
@@ -277,7 +257,7 @@
       ]
     },
     {
-      "FrequencyMHz": 10834.2,
+      "FrequencyMHz": 10834.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -322,80 +302,98 @@
           "IsFta": true
         },
         {
+          "Name": "Alkass Nine HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alkass Ten HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Sout Alkhaleej 2",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej 3",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej 4",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej Europe",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar R Quran",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Oryx Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar QBS Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Urdu",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar R Quran 2",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Hola Qatar",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -410,7 +408,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10872.6,
+      "FrequencyMHz": 10872.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -444,6 +442,16 @@
         },
         {
           "Name": "Tunisia 1 HD",
+          "Package": null,
+          "Languages": [
+            "ara",
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Salam",
           "Package": null,
           "Languages": [
             "ara"
@@ -514,7 +522,7 @@
       ]
     },
     {
-      "FrequencyMHz": 10891.7,
+      "FrequencyMHz": 10891.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -531,9 +539,11 @@
           "IsFta": true
         },
         {
-          "Name": "Al Nojaba TV",
+          "Name": "NTV Iraq",
           "Package": null,
-          "Languages": [],
+          "Languages": [
+            "ara"
+          ],
           "Type": "TV",
           "IsFta": true
         },
@@ -542,6 +552,13 @@
           "Package": null,
           "Languages": [],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alsharqiya TV HD",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -554,7 +571,7 @@
           "IsFta": true
         },
         {
-          "Name": "Al Ayam TV",
+          "Name": "Dijla",
           "Package": null,
           "Languages": [
             "ara"
@@ -564,15 +581,6 @@
         },
         {
           "Name": "Al Rabiaa Iraq",
-          "Package": null,
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Dijlah HD",
           "Package": null,
           "Languages": [
             "ara"
@@ -602,29 +610,20 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Vatican Radio",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Hawa Dijlah Radio",
-          "Package": null,
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10921.9,
+      "FrequencyMHz": 10922,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -860,14 +859,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Oujda",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -876,7 +875,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -885,91 +884,91 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Inter",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Amazigh",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Med VI",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Agadir",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Al-Houceima",
           "Package": "snrt-alhoceima",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tetouan",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Meknes",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tanger",
           "Package": "Snrt",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fes",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Marrakech",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Laayoune",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Casablanca",
           "Package": "SNRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -978,14 +977,14 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Azawan Maroc",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -994,7 +993,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1032,6 +1031,13 @@
             "eng"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Test",
+          "Package": "MBC",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1078,11 +1084,39 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "Test 1",
+          "Package": "MBC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Test 2",
+          "Package": "MBC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Test 3",
+          "Package": "MBC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Test 4",
+          "Package": "MBC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11227.4,
+      "FrequencyMHz": 11227.3,
       "Polarization": "V",
       "SymbolRateKs": 41667,
       "Fec": "3/4",
@@ -1093,20 +1127,27 @@
           "Name": "Int",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SB Demo",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Majjane",
+          "Package": "EUTELSAT",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11257.5,
+      "FrequencyMHz": 11257.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -1157,13 +1198,6 @@
           "IsFta": true
         },
         {
-          "Name": "Al Shabab TV",
-          "Package": "PlayBox Neo Suite",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Alkofiya",
           "Package": null,
           "Languages": [
@@ -1185,20 +1219,20 @@
           "Name": "Alrabaa SD Radio",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Basma Radio",
           "Package": "BasmaRadio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11276.7,
+      "FrequencyMHz": 11276.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -1267,39 +1301,11 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "Asharq News Channel",
-          "Package": "DU",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Asharq Documentary",
-          "Package": "DU",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Asharq Discovery",
-          "Package": "DU",
-          "Languages": [
-            "ara",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11295.9,
+      "FrequencyMHz": 11295.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1334,6 +1340,15 @@
           "IsFta": true
         },
         {
+          "Name": "TV5 Monde Chefs",
+          "Package": "MuxIP",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Sports First",
           "Package": "MuxIP",
           "Languages": [],
@@ -1360,11 +1375,38 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Red Bull TV",
+          "Package": "MuxIP",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV5 Monde Info",
+          "Package": "MuxIP",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV5 Monde Voyage",
+          "Package": "MuxIP",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11315.3,
+      "FrequencyMHz": 11315,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -1422,7 +1464,7 @@
           "IsFta": true
         },
         {
-          "Name": "Al Nahrain TV",
+          "Name": "Dijlah HD",
           "Package": "DU",
           "Languages": [
             "ara"
@@ -1431,21 +1473,12 @@
           "IsFta": true
         },
         {
-          "Name": "TEST_CB",
-          "Package": "DU",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
           "Name": "SUMER FM",
           "Package": "DU",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1454,7 +1487,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1471,22 +1504,6 @@
           "Name": "Aden Almustakilla",
           "Package": null,
           "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "FR HD",
-          "Package": "SABA World",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Al Taleaa TV",
-          "Package": null,
-          "Languages": [
-            "ara"
-          ],
           "Type": "TV",
           "IsFta": true
         }
@@ -1644,28 +1661,30 @@
           "Name": "Radio Samar Sudan",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Salam",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TWR Arabic \u0625\u0630\u0627\u0639\u0629 \u062D\u0648\u0644 \u0627\u0644\u0639\u0627\u0644\u0645",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio 21 September",
           "Package": "Eutelsat",
-          "Languages": [],
-          "Type": "Radio",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1674,20 +1693,20 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "praisefm Global",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11372.6,
+      "FrequencyMHz": 11372.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -1720,33 +1739,8 @@
           "IsFta": true
         },
         {
-          "Name": "Shehab TV HD",
-          "Package": null,
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Lualua TV",
           "Package": null,
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Dijlah Zaman HD",
-          "Package": null,
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "AL Mawqef",
-          "Package": "Service Provider",
           "Languages": [
             "ara"
           ],
@@ -1773,7 +1767,7 @@
         },
         {
           "Name": "Angel TV",
-          "Package": null,
+          "Package": "Harris",
           "Languages": [
             "eng"
           ],
@@ -1786,20 +1780,20 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MEDI1RADIO AFRIQUE",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11391.8,
+      "FrequencyMHz": 11391.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -1878,13 +1872,13 @@
           "Name": "AL BACHAEER RADIO",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11411,
+      "FrequencyMHz": 11410.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1972,90 +1966,90 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Emarat FM",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Star FM",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio 1",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio 2",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kadak",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Calssic",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ADM R1",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ADM R2",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ADM R3",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ADM R4",
           "Package": "ADMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11430.2,
+      "FrequencyMHz": 11430.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "7/8",
@@ -2068,13 +2062,6 @@
           "Languages": [
             "ara"
           ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Zaytoona",
-          "Package": null,
-          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
@@ -2125,14 +2112,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Eutelsat Data 1",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2219,6 +2206,13 @@
           "IsFta": true
         },
         {
+          "Name": "Forsa TV",
+          "Package": null,
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Prime TV Arabic",
           "Package": null,
           "Languages": [
@@ -2258,14 +2252,14 @@
           "Name": "ARTA Radio",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Arta FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2274,18 +2268,18 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11475,
+      "FrequencyMHz": 11470.9,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 29950,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Al Aoula Inter HD",
@@ -2395,16 +2389,26 @@
           "IsFta": true
         },
         {
+          "Name": "AL24 News International",
+          "Package": "TDA",
+          "Languages": [
+            "eng",
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Eutelsat Data 1",
           "Package": "Eutelsat",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11514,
+      "FrequencyMHz": 11513.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2495,12 +2499,12 @@
       ]
     },
     {
-      "FrequencyMHz": 11559,
+      "FrequencyMHz": 11553.9,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 29949,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Al Hadath",
@@ -2721,20 +2725,20 @@
           "Name": "TCHAD Radio",
           "Package": "Encoder",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ALHOUDA",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11641.1,
+      "FrequencyMHz": 11641.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2851,13 +2855,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11658,
+      "FrequencyMHz": 11657.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2960,27 +2964,27 @@
           "Name": "R Tunisie Nationale",
           "Package": "ONT TUNISIA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R Tunisie internationale",
           "Package": "ONT TUNISIA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R Tunisie Culture",
           "Package": "ONT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11679.5,
+      "FrequencyMHz": 11679.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -3076,7 +3080,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3085,7 +3089,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3094,7 +3098,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3103,7 +3107,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3112,7 +3116,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3121,7 +3125,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3130,7 +3134,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3139,7 +3143,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3148,7 +3152,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3157,13 +3161,31 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11727.6,
+      "FrequencyMHz": 11695.9,
+      "Polarization": "V",
+      "SymbolRateKs": 1200,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11696.4,
+      "Polarization": "V",
+      "SymbolRateKs": 1200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11727.3,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -3325,7 +3347,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11746.7,
+      "FrequencyMHz": 11746.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3433,7 +3455,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11766.2,
+      "FrequencyMHz": 11765.84,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3442,7 +3464,7 @@
       "Channels": [
         {
           "Name": "Al Kahera Wal Nas",
-          "Package": null,
+          "Package": "NILESAT",
           "Languages": [
             "ara"
           ],
@@ -3451,7 +3473,7 @@
         },
         {
           "Name": "Al Oula",
-          "Package": null,
+          "Package": "NILESAT",
           "Languages": [
             "ara"
           ],
@@ -3496,7 +3518,7 @@
         },
         {
           "Name": "Azhari TV",
-          "Package": null,
+          "Package": "NILESAT",
           "Languages": [
             "ara"
           ],
@@ -3505,7 +3527,7 @@
         },
         {
           "Name": "BBC News",
-          "Package": null,
+          "Package": "NILESAT",
           "Languages": [
             "eng"
           ],
@@ -3514,7 +3536,7 @@
         },
         {
           "Name": "Libya Al Watan",
-          "Package": null,
+          "Package": "NILESAT",
           "Languages": [
             "ara"
           ],
@@ -3536,7 +3558,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3545,7 +3567,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3554,7 +3576,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3563,7 +3585,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3572,7 +3594,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3581,7 +3603,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3590,7 +3612,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3599,7 +3621,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3608,7 +3630,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3617,7 +3639,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3626,7 +3648,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3635,7 +3657,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3644,7 +3666,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3653,7 +3675,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3662,7 +3684,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3671,7 +3693,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3680,13 +3702,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11785.3,
+      "FrequencyMHz": 11784.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3804,7 +3826,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11804.4,
+      "FrequencyMHz": 11804,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -3821,7 +3843,7 @@
           "IsFta": true
         },
         {
-          "Name": "Nilesat PROMO26",
+          "Name": "Test",
           "Package": "NILESAT",
           "Languages": [
             "eng"
@@ -3868,7 +3890,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11823.4,
+      "FrequencyMHz": 11823.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3978,7 +4000,7 @@
           "Name": "Test",
           "Package": "NILESAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3987,13 +4009,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11843.3,
+      "FrequencyMHz": 11842.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4105,7 +4127,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4114,7 +4136,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4123,7 +4145,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4132,7 +4154,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4141,14 +4163,14 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "BBC Horn of Africa",
           "Package": "NILESAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4157,7 +4179,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4166,7 +4188,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4175,7 +4197,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4184,7 +4206,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4193,13 +4215,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11862.3,
+      "FrequencyMHz": 11861.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4252,7 +4274,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11881,
+      "FrequencyMHz": 11880.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -4314,7 +4336,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11900.3,
+      "FrequencyMHz": 11899.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4452,7 +4474,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4461,7 +4483,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4470,7 +4492,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4479,20 +4501,20 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test",
           "Package": "NILESAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11919,
+      "FrequencyMHz": 11919.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4633,7 +4655,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4642,7 +4664,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4651,13 +4673,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11958.3,
+      "FrequencyMHz": 11957.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4666,7 +4688,7 @@
       "Channels": [
         {
           "Name": "Amen Jordan TV",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -4675,14 +4697,14 @@
         },
         {
           "Name": "Oyoun AlWatan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
         {
           "Name": "Hadramout Channel",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -4691,7 +4713,7 @@
         },
         {
           "Name": "Amman TV",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -4700,7 +4722,7 @@
         },
         {
           "Name": "Alistiqama",
-          "Package": null,
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -4725,7 +4747,7 @@
         },
         {
           "Name": "Jordan HD",
-          "Package": null,
+          "Package": "JMC",
           "Languages": [
             "eng"
           ],
@@ -4734,7 +4756,7 @@
         },
         {
           "Name": "Almamlaka TV",
-          "Package": "none",
+          "Package": "JMC",
           "Languages": [],
           "Type": "TV",
           "IsFta": true
@@ -4750,11 +4772,11 @@
         },
         {
           "Name": "Quran Kareem Jordan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4763,124 +4785,133 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Rotana Tarab Jordan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Rotana Radio Jordan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Fann Jordan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Yaqeen Jordan",
-          "Package": "Service Provider",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem Ajloun",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio AL Wasat",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem Al-Balqa",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Quran Kareem Jarash",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem Aqaba",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem maan",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Aghwar Shamaliah",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Tafilah Radio",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem irbid",
-          "Package": "Harmonic",
+          "Package": null,
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quran Kareem Mafrak",
-          "Package": "Harmonic",
+          "Package": null,
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4889,13 +4920,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11977,
+      "FrequencyMHz": 11976.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5011,7 +5042,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12015.3,
+      "FrequencyMHz": 12015,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5138,7 +5169,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12034.3,
+      "FrequencyMHz": 12034.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5146,7 +5177,7 @@
       "Modulation": "QPSK",
       "Channels": [
         {
-          "Name": "Taqwa Rawhaniat",
+          "Name": "Alburhan Roukia TV",
           "Package": null,
           "Languages": [
             "ara"
@@ -5165,7 +5196,7 @@
         },
         {
           "Name": "Beity TV",
-          "Package": "Nilesat",
+          "Package": null,
           "Languages": [
             "eng"
           ],
@@ -5174,7 +5205,7 @@
         },
         {
           "Name": "Cima",
-          "Package": null,
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -5190,7 +5221,7 @@
         },
         {
           "Name": "Syria 2 HD",
-          "Package": null,
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -5199,7 +5230,7 @@
         },
         {
           "Name": "North Africa TV",
-          "Package": "NATV",
+          "Package": null,
           "Languages": [
             "ara"
           ],
@@ -5238,7 +5269,7 @@
         },
         {
           "Name": "Alsouriya TV",
-          "Package": null,
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
@@ -5246,27 +5277,36 @@
           "IsFta": true
         },
         {
-          "Name": "Jordan Radio",
-          "Package": "Harmonic",
+          "Name": "Quran Kareem Jordan",
+          "Package": null,
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Jordan Radio",
+          "Package": "JMC",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Quraan Kareem ALkarak",
-          "Package": "Harmonic",
+          "Package": "JMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12054.3,
+      "FrequencyMHz": 12053.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5396,7 +5436,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5405,7 +5445,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5414,7 +5454,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5423,13 +5463,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12073,
+      "FrequencyMHz": 12072.6,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5532,7 +5572,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12092.3,
+      "FrequencyMHz": 12092.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5608,7 +5648,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -5622,17 +5662,8 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "History Channel HD Middle-East",
-          "Package": "Orbit Showtime Network",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "OSN Showcase Classics",
-          "Package": "Harmonic",
+          "Name": "OSN Movies Premiere HD",
+          "Package": "OSN",
           "Languages": [
             "eng",
             "ara"
@@ -5641,10 +5672,125 @@
           "IsFta": false
         },
         {
-          "Name": "Nickelodeon Arabia",
-          "Package": "Harmonic",
+          "Name": "OSN Movies Action",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Documentary",
+          "Package": "OSN",
           "Languages": [
             "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Showcase Classics",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN One",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN TV Movies Hollywood",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Crime",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Showcase Classics",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Yahala Bil Arabi",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Comedy HD",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN TV Mezze",
+          "Package": null,
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "ShowMovies Family",
+          "Package": null,
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Spare 315",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Yahala",
+          "Package": null,
+          "Languages": [
             "ara"
           ],
           "Type": "TV",
@@ -5652,7 +5798,7 @@
         },
         {
           "Name": "OSN TV iqiyi",
-          "Package": "Harmonic",
+          "Package": null,
           "Languages": [
             "chi"
           ],
@@ -5660,118 +5806,34 @@
           "IsFta": false
         },
         {
-          "Name": "Discovery Channel HD Middle-East \u0026 Africa",
-          "Package": "Harmonic",
+          "Name": "OSN",
+          "Package": null,
           "Languages": [
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
-          "Name": "OSN Movies Family",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
+          "Name": "HUMAX PLUS WIFI HEVC",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
-          "Name": "OSN Movies Horror",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
+          "Name": "PDL KAON LITE OTA",
+          "Package": "OSN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
-          "Name": "ID Xtra HD MEA",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "OSN Movies Comedy HD",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Nick Jr HD Arabia",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Nick Toons HD Middle-East",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "OSN TV Pop up",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng",
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Al Yawm",
-          "Package": "Harmonic",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Al Safwa",
-          "Package": "Harmonic",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Cinema 1",
-          "Package": "Harmonic",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Cinema 2",
-          "Package": "Harmonic",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
+          "Name": "Humax PVR - Live OTA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -5834,7 +5896,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5843,7 +5905,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5852,7 +5914,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5861,7 +5923,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5870,7 +5932,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5879,13 +5941,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12149.3,
+      "FrequencyMHz": 12148.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5995,96 +6057,304 @@
           "Name": "Holy Quran Radio",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Saudi Radio 1",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Saudi Radio 2",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "European Radio",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Nedaa El Islam",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Ekhbaria",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Mowajahat",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Bengali",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "French",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Pishto",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Houna alazm",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Khozama",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12168,
+      "FrequencyMHz": 12168.4,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Discovery Channel HD Middle-East \u0026 Africa",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Turcorama",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TLC HD",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "CNN International HD",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Animal Planet HD",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TCM MENA",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cartoon Network Arabic HD",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Discovery Travel and Adventure",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Discovery Family",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Fatafeat",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Food Network",
+          "Package": "Harmonic",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Bloomberg Originals",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Moonbug Kids",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Blippi Friends",
+          "Package": null,
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "HGTV",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Bloomberg Europe",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TFC Middle-East",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "GMA Pinoy TV",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "GMA News TV",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "GMA Life TV",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Myx",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "MOR Global Radio",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "NON ASIC ZAPPER LIVE",
+          "Package": "OSN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 12188,
@@ -6096,7 +6366,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12207.3,
+      "FrequencyMHz": 12206.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6216,13 +6486,13 @@
           "Name": "Test",
           "Package": "NILESAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12226.3,
+      "FrequencyMHz": 12225.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6325,13 +6595,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12245.4,
+      "FrequencyMHz": 12245.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6453,7 +6723,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12285,
+      "FrequencyMHz": 12283.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6462,7 +6732,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12303.3,
+      "FrequencyMHz": 12302.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6526,7 +6796,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12322.3,
+      "FrequencyMHz": 12321.9,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -6593,7 +6863,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6602,7 +6872,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -6617,7 +6887,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12360.4,
+      "FrequencyMHz": 12360.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -6690,25 +6960,357 @@
       ]
     },
     {
-      "FrequencyMHz": 12379.6,
+      "FrequencyMHz": 12379.4,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "MCM Top",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RFM TV",
+          "Package": "OSN",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Nickelodeon Arabia",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Motorvision",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "OSN Series \u002B2 HD",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Series Channel HD",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Fann",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "ID Xtra HD MEA",
+          "Package": "OSN",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Music Now",
+          "Package": "OSN",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Nick Jr HD Arabia",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Nick Toons HD Middle-East",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cartoonito",
+          "Package": "OSN",
+          "Languages": [
+            "eng",
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Al Yawm",
+          "Package": "Harmonic",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Al Safwa",
+          "Package": "Harmonic",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cinema 1",
+          "Package": "Harmonic",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cinema 2",
+          "Package": "Harmonic",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Kapatid TV5",
+          "Package": null,
+          "Languages": [
+            "tag"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TeleRadyo",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cinema One",
+          "Package": null,
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cinemo",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "ANC",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Tarabiyat",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Khalijat",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Monawat",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Skyworth",
+          "Package": "OSN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Humax Retail OTA",
+          "Package": "OSN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12399,
+      "FrequencyMHz": 12398.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Eutelsat 1",
+          "Package": "EUTELSAT",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Eutelsat 2",
+          "Package": "EUTELSAT",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Eutelsat 3",
+          "Package": "EUTELSAT",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Eutelsat 4",
+          "Package": "EUTELSAT",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Mergab",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Libya Hasad TV",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Kafel TV",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Libya Alkarama",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Ana Dejlah",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "AmharaSat TV",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "EI Jumhuria TV",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al-Shahed TV HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12418,
+      "FrequencyMHz": 12417.7,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -6782,14 +7384,14 @@
           "Name": "Dubai Radio",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Noor Dubai Radio",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -6804,10 +7406,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12467,
+      "FrequencyMHz": 12467.3,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []

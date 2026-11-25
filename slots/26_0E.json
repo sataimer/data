@@ -2,24 +2,6 @@
   "SlotKey": "26.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 3843,
-      "Polarization": "L",
-      "SymbolRateKs": 20000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4085,
-      "Polarization": "L",
-      "SymbolRateKs": 3330,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 4100,
       "Polarization": "L",
       "SymbolRateKs": 20000,
@@ -213,7 +195,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -253,6 +235,15 @@
       ]
     },
     {
+      "FrequencyMHz": 10497,
+      "Polarization": "H",
+      "SymbolRateKs": 333,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10498,
       "Polarization": "H",
       "SymbolRateKs": 499,
@@ -276,6 +267,24 @@
       "Fec": "8/9",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10500,
+      "Polarization": "H",
+      "SymbolRateKs": 333,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10599.4,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -379,14 +388,14 @@
           "Name": "Sout Al Rayyan",
           "Package": "EshailSat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Al Islam",
           "Package": "EshailSat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -421,7 +430,7 @@
         },
         {
           "Name": "Alkass Seven HD",
-          "Package": "AL KASS",
+          "Package": "Al Dawri Al Kass",
           "Languages": [
             "ara",
             "eng"
@@ -437,7 +446,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
@@ -493,12 +502,30 @@
           "IsFta": true
         },
         {
+          "Name": "Alkass Nine HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alkass Ten HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Sout Alkhaleej 2",
           "Package": "QMC",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -507,7 +534,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -516,7 +543,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -525,7 +552,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -534,7 +561,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -543,7 +570,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -552,7 +579,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -561,7 +588,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -570,7 +597,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -579,7 +606,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -588,7 +615,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -674,9 +701,12 @@
         {
           "Name": "beIN Sports Xtra 3",
           "Package": "beIN SPORTS",
-          "Languages": [],
+          "Languages": [
+            "ara",
+            "eng"
+          ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "beIN Sports Max 1 HD",
@@ -699,9 +729,12 @@
         {
           "Name": "beIN Sports Xtra 9",
           "Package": "beIN",
-          "Languages": [],
+          "Languages": [
+            "ara",
+            "eng"
+          ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "beIN Sports Xtra 4",
@@ -809,9 +842,12 @@
         {
           "Name": "beIN Sports Xtra 8",
           "Package": "beIN",
-          "Languages": [],
+          "Languages": [
+            "ara",
+            "eng"
+          ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         }
       ]
     },
@@ -970,7 +1006,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -979,7 +1015,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -988,7 +1024,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -997,7 +1033,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1012,35 +1048,71 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11010,
+      "FrequencyMHz": 11005.2,
       "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "SymbolRateKs": 16361,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11015,
+      "FrequencyMHz": 11023.2,
       "Polarization": "H",
-      "SymbolRateKs": 555,
+      "SymbolRateKs": 22999,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11018,
-      "Polarization": "H",
-      "SymbolRateKs": 3330,
-      "Fec": "3/4",
+      "FrequencyMHz": 11065.1,
+      "Polarization": "V",
+      "SymbolRateKs": 31428,
+      "Fec": "4/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11130.8,
+      "Polarization": "V",
+      "SymbolRateKs": 8600,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11133.6,
+      "Polarization": "V",
+      "SymbolRateKs": 4400,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11141.8,
+      "Polarization": "V",
+      "SymbolRateKs": 8800,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11144.5,
+      "Polarization": "V",
+      "SymbolRateKs": 4400,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 11270,
-      "Polarization": "H",
+      "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
       "Standard": "DVB-S",
@@ -1048,7 +1120,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11310,
+      "FrequencyMHz": 11309.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1197,21 +1269,12 @@
           "IsFta": true
         },
         {
-          "Name": "Sama Jordan",
-          "Package": "EshailSat",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Chaine1",
           "Package": "EshailSat",
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1220,7 +1283,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1229,7 +1292,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1238,7 +1301,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1247,13 +1310,13 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11350,
+      "FrequencyMHz": 11349.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1553,11 +1616,30 @@
     {
       "FrequencyMHz": 11430,
       "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Alikhbariya.sy",
+          "Package": "EshailSat",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alsouriya TV",
+          "Package": "EshailSat",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 11430,
@@ -1636,25 +1718,34 @@
       ]
     },
     {
-      "FrequencyMHz": 11471,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "1/2",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11472,
+      "FrequencyMHz": 11476,
       "Polarization": "V",
-      "SymbolRateKs": 4166,
-      "Fec": "8/9",
+      "SymbolRateKs": 8890,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11525,
+      "FrequencyMHz": 11485,
+      "Polarization": "V",
+      "SymbolRateKs": 5000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11510.3,
+      "Polarization": "V",
+      "SymbolRateKs": 6502,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11524.5,
       "Polarization": "V",
       "SymbolRateKs": 4166,
       "Fec": "2/3",
@@ -1682,16 +1773,16 @@
       ]
     },
     {
-      "FrequencyMHz": 11727.5,
+      "FrequencyMHz": 11720.5,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "SymbolRateKs": 31428,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11747,
+      "FrequencyMHz": 11747.6,
       "Polarization": "V",
       "SymbolRateKs": 27495,
       "Fec": "3/4",
@@ -1747,14 +1838,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "MDLBEAST Radio",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1769,7 +1860,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11785,
+      "FrequencyMHz": 11786,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1851,7 +1942,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11804,
+      "FrequencyMHz": 11805.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1918,7 +2009,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11843,
+      "FrequencyMHz": 11842.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -1940,11 +2031,20 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Sudan TV",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11862,
+      "FrequencyMHz": 11861.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1993,7 +2093,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2002,83 +2102,83 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "AlAin Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Fujairah Adhan",
           "Package": "du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Ajman Adhan",
           "Package": "du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "UAQ Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RAK Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Gayathi Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Liwa Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sila Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Dubai Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sharjah  Adhan",
           "Package": "Du",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11881,
+      "FrequencyMHz": 11881.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -2299,7 +2399,7 @@
           "IsFta": true
         },
         {
-          "Name": "RADIO NAMA SISTAN VA BALOOCHESTAN",
+          "Name": "RADIO NAMA SISTAN VA BALOOCHEST",
           "Package": "IRIB",
           "Languages": [
             "far"
@@ -2322,7 +2422,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2331,7 +2431,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2340,7 +2440,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2349,7 +2449,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2358,7 +2458,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2367,7 +2467,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2376,7 +2476,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2385,7 +2485,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2394,7 +2494,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2403,7 +2503,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2412,7 +2512,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2421,7 +2521,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2430,7 +2530,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2439,7 +2539,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2448,7 +2548,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2457,7 +2557,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2466,7 +2566,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2475,7 +2575,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2484,7 +2584,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2493,7 +2593,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2502,14 +2602,14 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADIO-ABADAN",
           "Package": "IRIB",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2518,7 +2618,7 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2527,13 +2627,22 @@
           "Languages": [
             "far"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11919,
+      "FrequencyMHz": 11900.9,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11920.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2542,7 +2651,7 @@
       "Channels": [
         {
           "Name": "Asharq News Channel HD",
-          "Package": "DU",
+          "Package": "Asharq Bloomberg",
           "Languages": [
             "ara"
           ],
@@ -2551,7 +2660,7 @@
         },
         {
           "Name": "Asharq Documentary",
-          "Package": "DU",
+          "Package": "Asharq Bloomberg",
           "Languages": [
             "ara"
           ],
@@ -2560,7 +2669,7 @@
         },
         {
           "Name": "Asharq Discovery",
-          "Package": "DU",
+          "Package": "Asharq Bloomberg",
           "Languages": [
             "ara",
             "eng"
@@ -2570,7 +2679,7 @@
         },
         {
           "Name": "Al Thaqafiah HD",
-          "Package": null,
+          "Package": "Asharq Bloomberg",
           "Languages": [
             "eng"
           ],
@@ -2610,13 +2719,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11938,
+      "FrequencyMHz": 11939.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -2693,7 +2802,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2702,27 +2811,27 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ERI R3",
           "Package": "JMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ERI R4",
           "Package": "JMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11958,
+      "FrequencyMHz": 11958.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2758,15 +2867,6 @@
         },
         {
           "Name": "Palestine News HD",
-          "Package": "PALSAT",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Palestine EDU",
           "Package": "PALSAT",
           "Languages": [
             "ara"
@@ -2864,7 +2964,7 @@
           "Name": "Voice of Palestine",
           "Package": "PALSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2873,13 +2973,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11976.82,
+      "FrequencyMHz": 11976.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2888,7 +2988,7 @@
       "Channels": [
         {
           "Name": "MTV Lebanon HD",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "eng"
           ],
@@ -2897,7 +2997,7 @@
         },
         {
           "Name": "One HD Channel",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "ara"
           ],
@@ -2906,7 +3006,7 @@
         },
         {
           "Name": "LBCI International HD",
-          "Package": null,
+          "Package": "Du",
           "Languages": [
             "ara"
           ],
@@ -2915,7 +3015,7 @@
         },
         {
           "Name": "Al Jadeed HD",
-          "Package": null,
+          "Package": "Du",
           "Languages": [
             "ara"
           ],
@@ -2924,7 +3024,7 @@
         },
         {
           "Name": "Red TV HD",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "ara"
           ],
@@ -2933,7 +3033,7 @@
         },
         {
           "Name": "OTV Lebanon",
-          "Package": null,
+          "Package": "Du",
           "Languages": [
             "ara"
           ],
@@ -2942,7 +3042,7 @@
         },
         {
           "Name": "NBN",
-          "Package": null,
+          "Package": "Du",
           "Languages": [
             "ara"
           ],
@@ -2951,7 +3051,7 @@
         },
         {
           "Name": "Arabica TV",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "ara"
           ],
@@ -2960,7 +3060,7 @@
         },
         {
           "Name": "Aghani TV",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "ara"
           ],
@@ -2969,7 +3069,7 @@
         },
         {
           "Name": "T\u00E9l\u00E9 Liban",
-          "Package": null,
+          "Package": "DU",
           "Languages": [
             "ara"
           ],
@@ -3074,7 +3174,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3083,7 +3183,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3092,7 +3192,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3101,7 +3201,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3110,38 +3210,151 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RMC Doualia",
           "Package": "GLOBECAST",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12015,
+      "FrequencyMHz": 12016.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
-      "Fec": "5/6",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "test.1",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "test.2",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 1",
+          "Package": "Asharq Bloomberg",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12034,
+      "FrequencyMHz": 12035.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "StarzPlay Sports 1",
+          "Package": "Hellas Sat",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Sports 2",
+          "Package": "Hellas SAT",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Sports 3",
+          "Package": "Hellas Sat",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Cricket",
+          "Package": "Hellas SAT",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Series",
+          "Package": "Hellas SAT",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Comedy",
+          "Package": "Hellas Sat",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay Action",
+          "Package": "Hellas Sat",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "StarzPlay-Movies",
+          "Package": "Hellas Sat",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12041.5,
+      "Polarization": "H",
+      "SymbolRateKs": 1500,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12054,
+      "FrequencyMHz": 12054.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3228,88 +3441,7 @@
           "IsFta": true
         },
         {
-          "Name": "Amman FM",
-          "Package": "JMC",
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Jordan Radio Foreign",
-          "Package": "jmc",
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "DJIBOUTI R1",
-          "Package": "JMC",
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "DJIBOUTI R2",
-          "Package": "JMC",
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "DJIBOUTI R3",
-          "Package": "JMC",
-          "Languages": [],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 12073,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Tivi5Monde HD",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TV5 Monde Orient HD",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "France 24 HD (en Francais)",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "France 24 HD (in English)",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "France 24 HD (in Arabic)",
+          "Name": "Jordan Sport HD",
           "Package": null,
           "Languages": [
             "ara"
@@ -3318,8 +3450,116 @@
           "IsFta": true
         },
         {
-          "Name": "BBC News",
+          "Name": "Amman FM",
+          "Package": "JMC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Jordan Radio Foreign",
+          "Package": "jmc",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "DJIBOUTI R1",
+          "Package": "JMC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "DJIBOUTI R2",
+          "Package": "JMC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "DJIBOUTI R3",
+          "Package": "JMC",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Jordan Radio",
           "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Quran Kareem Jordan",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12072.7,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Tivi5Monde HD",
+          "Package": "GlobeCast",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV5 Monde Orient HD",
+          "Package": "TV5Monde",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "France 24 HD (en Francais)",
+          "Package": "France M\u00E9dias Monde",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "France 24 HD (in English)",
+          "Package": "France M\u00E9dias Monde",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "France 24 HD (in Arabic)",
+          "Package": "France M\u00E9dias Monde",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "BBC News",
+          "Package": "Globecast",
           "Languages": [
             "eng"
           ],
@@ -3328,7 +3568,7 @@
         },
         {
           "Name": "TRT World HD",
-          "Package": null,
+          "Package": "Globecast",
           "Languages": [
             "eng"
           ],
@@ -3337,7 +3577,7 @@
         },
         {
           "Name": "TRT Arabi HD",
-          "Package": null,
+          "Package": "Globecast",
           "Languages": [
             "eng"
           ],
@@ -3355,22 +3595,22 @@
         },
         {
           "Name": "MCD - Monte Carlo Doualiya",
-          "Package": null,
+          "Package": "Globecast",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RFI - Radio France Internationale",
-          "Package": null,
+          "Package": "Globecast",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12092,
+      "FrequencyMHz": 12092.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3398,7 +3638,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12111,
+      "FrequencyMHz": 12111.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3422,20 +3662,11 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "MTV Lebanon HD",
-          "Package": "DU",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12130,
+      "FrequencyMHz": 12131.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -3517,7 +3748,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3526,13 +3757,13 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12149,
+      "FrequencyMHz": 12150.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3642,92 +3873,90 @@
           "Name": "Holly Quran",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Riyad Radio",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Jedda Radio",
           "Package": "SBA",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Radio",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Eurpean Radio",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Nedaa El Islam",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Ekhbaria",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Mowajhat",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "French",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Pishto",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Bangali",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Hona AlAzim",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "khozama",
           "Package": "SBA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12168.5,
+      "FrequencyMHz": 12169.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3772,80 +4001,98 @@
           "IsFta": true
         },
         {
+          "Name": "Alkass Nine HD",
+          "Package": "QMC",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alkass Ten HD",
+          "Package": "QMC",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Sout Alkhaleej 2",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej 3",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej 4",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sout Alkhaleej Europe",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar R Quran",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Oryx Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar QBS Radio",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar Urdu",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Qatar R Quran 2",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Hola Qatar",
           "Package": "QMC",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -3860,7 +4107,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12207,
+      "FrequencyMHz": 12207.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3869,7 +4116,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12226,
+      "FrequencyMHz": 12227.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -3919,55 +4166,55 @@
           "Name": "Bahrain Radio Arabic 102.3 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Bahrain FM 93.3 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Bahrain English 96.5 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Arab Classical 96.9 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Arabian Gulf 99.5 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Holy Quran 106.1 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Traditional Music 95.0 FM",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12245,
+      "FrequencyMHz": 12246.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4006,7 +4253,7 @@
         },
         {
           "Name": "Alkass Four HD",
-          "Package": "Al Dawri Al Kass",
+          "Package": "Alkass sports channels",
           "Languages": [
             "ara",
             "eng"
@@ -4016,11 +4263,11 @@
         },
         {
           "Name": "Alkass Radio 01",
-          "Package": "Al Kass",
+          "Package": "Al Dawri Al Kass",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4068,13 +4315,6 @@
           "IsFta": true
         },
         {
-          "Name": "Cape TV",
-          "Package": null,
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "NAB TV",
           "Package": null,
           "Languages": [],
@@ -4103,6 +4343,13 @@
           "Languages": [
             "eng"
           ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Islamic Library TV",
+          "Package": null,
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
@@ -4153,11 +4400,18 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Anigye TV",
+          "Package": "Syrendis",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12284,
+      "FrequencyMHz": 12283.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4495,13 +4749,22 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12341,
+      "FrequencyMHz": 12324.9,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12342.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4580,7 +4843,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12360,
+      "FrequencyMHz": 12361.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4635,7 +4898,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12380,
+      "FrequencyMHz": 12380.5,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4762,7 +5025,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12399,
+      "FrequencyMHz": 12399.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4889,7 +5152,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12437,
+      "FrequencyMHz": 12438.1,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5078,12 +5341,12 @@
       ]
     },
     {
-      "FrequencyMHz": 12456,
+      "FrequencyMHz": 12457.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Oman TV",
@@ -5131,21 +5394,21 @@
           "IsFta": true
         },
         {
-          "Name": "Oman General Radio",
+          "Name": "General Radio",
           "Package": "Oman TV",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Oman Holy Quran Radio",
+          "Name": "Holy Quran Radio",
           "Package": "Oman TV",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5154,34 +5417,34 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Oman Shabab Radio",
+          "Name": "Shabab Radio",
           "Package": "Oman TV",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Oman Classic Radio",
+          "Name": "Classic Radio",
           "Package": "Oman TV",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Oman English Radio",
+          "Name": "English Radio",
           "Package": "Oman TV",
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5190,13 +5453,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12475.2,
+      "FrequencyMHz": 12476.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5382,34 +5645,13 @@
           "Name": "Data",
           "Package": "OLA",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "Almajd OTA 09",
-          "Package": "OLA",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "Almajd OTA 11",
-          "Package": "OLA",
-          "Languages": [],
-          "Type": "Data",
-          "IsFta": true
-        },
-        {
-          "Name": "Almajd OTA 13",
-          "Package": "OLA",
-          "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12523,
+      "FrequencyMHz": 12523.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -5463,76 +5705,76 @@
           "Name": "Kuwait Main Program",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Second Program",
-          "Package": "Kuwait Radio 2",
+          "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Holy Quran",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Easy",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait FM",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Super Station",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Old Arabic",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Dar Al-Ethaa",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Dana",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Kuwait Al-Thikr Al-Hakeem",
           "Package": "Kuwait Radio",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12523,
+      "FrequencyMHz": 12523.9,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -5611,7 +5853,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5620,7 +5862,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5629,16 +5871,16 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "CHAINE 3",
+          "Name": "RADI0_CHAINE 3",
           "Package": "TDA",
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5647,7 +5889,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5656,7 +5898,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5665,7 +5907,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5674,7 +5916,7 @@
           "Languages": [
             "ita"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5683,7 +5925,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5692,7 +5934,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5701,7 +5943,7 @@
           "Languages": [
             "fra"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5710,7 +5952,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5719,7 +5961,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5728,7 +5970,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5737,7 +5979,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5746,7 +5988,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5755,7 +5997,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5764,14 +6006,14 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Souf",
           "Package": "TDA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5780,7 +6022,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5789,7 +6031,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5798,7 +6040,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5807,7 +6049,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5816,7 +6058,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5825,7 +6067,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5834,7 +6076,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5843,7 +6085,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5852,7 +6094,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5861,7 +6103,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5870,7 +6112,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5879,7 +6121,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5888,7 +6130,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5897,7 +6139,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5906,7 +6148,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5915,7 +6157,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5924,7 +6166,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5933,7 +6175,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5942,7 +6184,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5951,7 +6193,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5960,7 +6202,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5969,7 +6211,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5978,7 +6220,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5987,7 +6229,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5996,7 +6238,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6005,7 +6247,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6014,7 +6256,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6023,7 +6265,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6032,7 +6274,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6041,7 +6283,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6050,7 +6292,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6059,7 +6301,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6068,7 +6310,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6077,7 +6319,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6086,7 +6328,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6095,7 +6337,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6104,7 +6346,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6113,7 +6355,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6122,13 +6364,22 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12563,
+      "FrequencyMHz": 12559.9,
+      "Polarization": "H",
+      "SymbolRateKs": 13000,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12563.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6378,7 +6629,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6387,7 +6638,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6396,7 +6647,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6405,7 +6656,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6414,7 +6665,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6423,7 +6674,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6432,7 +6683,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6441,7 +6692,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6450,7 +6701,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6459,7 +6710,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6468,7 +6719,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6477,7 +6728,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6486,7 +6737,7 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6495,69 +6746,151 @@
           "Languages": [
             "ara"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 15",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 16",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 17",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 18",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 19",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 20",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Test Radio 21",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SIS TDM",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12643,
+      "FrequencyMHz": 12577.9,
+      "Polarization": "H",
+      "SymbolRateKs": 3330,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "2020",
+          "Package": "2",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12592.4,
+      "Polarization": "H",
+      "SymbolRateKs": 3046,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12607.9,
+      "Polarization": "V",
+      "SymbolRateKs": 26000,
+      "Fec": "2/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12610.6,
+      "Polarization": "H",
+      "SymbolRateKs": 6067,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12613.3,
+      "Polarization": "H",
+      "SymbolRateKs": 5001,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12627.4,
+      "Polarization": "V",
+      "SymbolRateKs": 3500,
+      "Fec": "7/8",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12628.9,
+      "Polarization": "V",
+      "SymbolRateKs": 3500,
+      "Fec": "7/8",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12631.6,
+      "Polarization": "V",
+      "SymbolRateKs": 3500,
+      "Fec": "7/8",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12643.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -6669,38 +7002,101 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R-Tunisie Internationale",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R-Tunisie Culture",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "R-Tunisie Nationale",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Panorama",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12649.6,
+      "Polarization": "V",
+      "SymbolRateKs": 1500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12650.7,
+      "Polarization": "V",
+      "SymbolRateKs": 1500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12656.9,
+      "Polarization": "V",
+      "SymbolRateKs": 10000,
+      "Fec": "5/9",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12666.5,
+      "Polarization": "H",
+      "SymbolRateKs": 2509,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12667.5,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12671.7,
+      "Polarization": "H",
+      "SymbolRateKs": 9790,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12677.3,
+      "Polarization": "H",
+      "SymbolRateKs": 10000,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12683,
@@ -6709,6 +7105,60 @@
       "Fec": "3/4",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12688,
+      "Polarization": "H",
+      "SymbolRateKs": 2869,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12694.9,
+      "Polarization": "H",
+      "SymbolRateKs": 3016,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12709.9,
+      "Polarization": "V",
+      "SymbolRateKs": 5600,
+      "Fec": "9/10",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12714.2,
+      "Polarization": "V",
+      "SymbolRateKs": 2000,
+      "Fec": "9/10",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12727.7,
+      "Polarization": "V",
+      "SymbolRateKs": 11999,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12736.3,
+      "Polarization": "V",
+      "SymbolRateKs": 3800,
+      "Fec": "5/9",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
       "Channels": []
     }
   ]

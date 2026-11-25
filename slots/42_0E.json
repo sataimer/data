@@ -20,25 +20,25 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10958,
+      "FrequencyMHz": 10959.5,
       "Polarization": "V",
-      "SymbolRateKs": 6250,
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10962,
+      "Polarization": "V",
+      "SymbolRateKs": 2500,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 10964.3,
-      "Polarization": "H",
-      "SymbolRateKs": 22000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10965.6,
+      "FrequencyMHz": 10965.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -65,16 +65,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10974,
-      "Polarization": "V",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10974.6,
+      "FrequencyMHz": 10974.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -148,10 +139,10 @@
     {
       "FrequencyMHz": 11012,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
+      "SymbolRateKs": 34284,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -173,9 +164,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11040.6,
+      "FrequencyMHz": 11040,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 5000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11043,
+      "Polarization": "V",
+      "SymbolRateKs": 4400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -184,71 +184,34 @@
     {
       "FrequencyMHz": 11046.6,
       "Polarization": "H",
-      "SymbolRateKs": 2726,
-      "Fec": "7/8",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "Star TV",
-          "Package": null,
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "NTV Turkey",
-          "Package": null,
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "NTV RADYO",
-          "Package": "DOGUS",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "KRAL POP",
-          "Package": "DOGUS",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "KRAL FM",
-          "Package": "DOGUS",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 11053.3,
-      "Polarization": "H",
-      "SymbolRateKs": 8000,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 2680,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11054,
+      "FrequencyMHz": 11052,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
+      "SymbolRateKs": 4100,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11053,
+      "Polarization": "H",
+      "SymbolRateKs": 3333,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11059,
+      "Polarization": "V",
+      "SymbolRateKs": 4400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -264,19 +227,28 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11069,
+      "FrequencyMHz": 11066,
       "Polarization": "H",
-      "SymbolRateKs": 2500,
+      "SymbolRateKs": 3333,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11067.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11069,
-      "Polarization": "V",
-      "SymbolRateKs": 4100,
-      "Fec": "5/6",
+      "FrequencyMHz": 11070,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -342,6 +314,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11112,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -417,15 +398,6 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11139.1,
-      "Polarization": "V",
-      "SymbolRateKs": 27500,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11193,
       "Polarization": "H",
       "SymbolRateKs": 7500,
@@ -444,7 +416,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11225,
+      "FrequencyMHz": 11225.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -506,31 +478,31 @@
           "IsFta": true
         },
         {
+          "Name": "Meltem TV",
+          "Package": "TURKSAT",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "TVNET RADYO",
           "Package": "TURKSAT",
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 11226,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 11265,
@@ -678,24 +650,33 @@
           "Name": "test_i1",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "test_i2",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "test_i3",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11305,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11305,
@@ -1062,21 +1043,21 @@
           "IsFta": false
         },
         {
-          "Name": "TRT 1 HD",
-          "Package": "Digit\u00FCrk",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "CGTN Documentary HD",
           "Package": "Digit\u00FCrk",
           "Languages": [
             "eng"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "\u015E\u00D6M\u0130NE KEYF\u0130",
+          "Package": "Digital Platform",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1141,7 +1122,7 @@
         },
         {
           "Name": "National Geographic HD Turkey",
-          "Package": "Digit\u00FCrk",
+          "Package": "D-Smart",
           "Languages": [
             "tur",
             "vo"
@@ -1161,7 +1142,7 @@
         },
         {
           "Name": "National Geographic Wild HD Polska",
-          "Package": "Digit\u00FCrk",
+          "Package": "D-Smart",
           "Languages": [
             "tur",
             "vo"
@@ -1192,106 +1173,97 @@
           "Name": "test_i4",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "DT9505R",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PID_86",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HM9504R",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HD3501",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IRDETO-T3",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sagem4KSSU",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "HM9506HD Replacement",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IRDETO-T2",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DVBSSU test 1",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DT9502R",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DT 9103",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DVBSSU_9104",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
       "FrequencyMHz": 11385,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11385.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1422,39 +1394,30 @@
           "IsFta": false
         },
         {
-          "Name": "TRT Spor HD",
-          "Package": "Digit\u00FCrk",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "IRDETO-T",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "DVBSSU 403",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SSU_TSAT_4",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11425,
+      "FrequencyMHz": 11425.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1612,7 +1575,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1621,14 +1584,14 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1670,9 +1633,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11496.5,
+      "FrequencyMHz": 11496,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 6000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1684,16 +1647,7 @@
       "SymbolRateKs": 1515,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11503.5,
-      "Polarization": "V",
-      "SymbolRateKs": 2720,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -1734,7 +1688,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11515.8,
+      "FrequencyMHz": 11515.7,
       "Polarization": "V",
       "SymbolRateKs": 8000,
       "Fec": "5/6",
@@ -1782,7 +1736,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11522.2,
+      "FrequencyMHz": 11522.1,
       "Polarization": "V",
       "SymbolRateKs": 1800,
       "Fec": "3/4",
@@ -1795,7 +1749,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1804,7 +1758,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1813,7 +1767,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1822,7 +1776,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1831,7 +1785,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1840,7 +1794,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1849,7 +1803,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1858,7 +1812,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1867,7 +1821,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1876,24 +1830,33 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ANK_RAD 1.KANAL",
           "Package": "TRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ANK_RAD 2.KANAL",
           "Package": "TRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11523.6,
+      "Polarization": "V",
+      "SymbolRateKs": 400,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11523.9,
@@ -1907,7 +1870,7 @@
           "Name": "TRT ANTALYA1",
           "Package": "TRT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1916,7 +1879,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1935,7 +1898,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1944,7 +1907,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1953,7 +1916,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1972,7 +1935,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1981,7 +1944,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2000,7 +1963,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2009,7 +1972,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2028,7 +1991,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2037,13 +2000,13 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11557.6,
+      "FrequencyMHz": 11557.5,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -2056,7 +2019,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2065,7 +2028,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2074,7 +2037,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2083,7 +2046,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2109,8 +2072,8 @@
     {
       "FrequencyMHz": 11595.1,
       "Polarization": "V",
-      "SymbolRateKs": 4400,
-      "Fec": "3/4",
+      "SymbolRateKs": 4100,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -2125,7 +2088,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11607.1,
+      "FrequencyMHz": 11607.2,
       "Polarization": "V",
       "SymbolRateKs": 4600,
       "Fec": "3/4",
@@ -2143,7 +2106,43 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11677,
+      "FrequencyMHz": 11646.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11655.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11663,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11666.8,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11674,
       "Polarization": "V",
       "SymbolRateKs": 10000,
       "Fec": "3/4",
@@ -2152,7 +2151,34 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11727.6,
+      "FrequencyMHz": 11678.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11687.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11690,
+      "Polarization": "V",
+      "SymbolRateKs": 2500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11727.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2321,6 +2347,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "RTVi Middle-East",
+          "Package": "TURKSAT",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
@@ -2329,6 +2364,15 @@
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11760.7,
+      "Polarization": "H",
+      "SymbolRateKs": 16514,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -2353,7 +2397,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11789,
+      "FrequencyMHz": 11789.3,
       "Polarization": "H",
       "SymbolRateKs": 20000,
       "Fec": "3/4",
@@ -2472,7 +2516,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11795,
+      "FrequencyMHz": 11794.3,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -2539,63 +2583,22 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11808,
+      "FrequencyMHz": 11807.5,
       "Polarization": "H",
       "SymbolRateKs": 10000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Nat Geo Wild HD Turkey",
-          "Package": null,
-          "Languages": [
-            "tur",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "National Geographic HD Turkey",
-          "Package": null,
-          "Languages": [
-            "tur",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "FX HD Turkey",
-          "Package": null,
-          "Languages": [
-            "tur",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Disney Junior Turkey",
-          "Package": null,
-          "Languages": [
-            "tur",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
-      "FrequencyMHz": 11821.4,
+      "FrequencyMHz": 11821.5,
       "Polarization": "V",
       "SymbolRateKs": 952,
       "Fec": "2/3",
@@ -2613,7 +2616,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11825.4,
+      "FrequencyMHz": 11822.1,
+      "Polarization": "V",
+      "SymbolRateKs": 952,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11825.5,
       "Polarization": "V",
       "SymbolRateKs": 4444,
       "Fec": "2/3",
@@ -2633,7 +2645,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11833.4,
+      "FrequencyMHz": 11833.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "2/3",
@@ -2670,7 +2682,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11844.8,
+      "FrequencyMHz": 11845,
       "Polarization": "V",
       "SymbolRateKs": 10833,
       "Fec": "2/3",
@@ -2734,7 +2746,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11853,
+      "FrequencyMHz": 11853.3,
       "Polarization": "H",
       "SymbolRateKs": 25000,
       "Fec": "3/4",
@@ -2771,7 +2783,16 @@
       ]
     },
     {
-      "FrequencyMHz": 11861.9,
+      "FrequencyMHz": 11862,
+      "Polarization": "H",
+      "SymbolRateKs": 16666,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11862,
       "Polarization": "V",
       "SymbolRateKs": 16666,
       "Fec": "2/3",
@@ -2811,7 +2832,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2820,7 +2841,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2829,7 +2850,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2838,7 +2859,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2853,7 +2874,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11886,
+      "FrequencyMHz": 11886.8,
       "Polarization": "V",
       "SymbolRateKs": 10833,
       "Fec": "2/3",
@@ -2875,13 +2896,13 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 11901,
+      "FrequencyMHz": 11901.3,
       "Polarization": "V",
       "SymbolRateKs": 12500,
       "Fec": "2/3",
@@ -2985,7 +3006,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2994,7 +3015,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3003,7 +3024,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3012,7 +3033,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3021,7 +3042,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3030,7 +3051,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3039,7 +3060,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3048,7 +3069,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3057,7 +3078,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3066,7 +3087,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3075,7 +3096,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3084,7 +3105,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3093,7 +3114,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3102,7 +3123,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -3111,7 +3132,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3120,7 +3141,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3129,7 +3150,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3138,7 +3159,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3147,15 +3168,15 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11977,
+      "FrequencyMHz": 11977.2,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 27499,
       "Fec": "5/6",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
@@ -3166,7 +3187,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3175,7 +3196,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3184,7 +3205,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3193,7 +3214,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3202,7 +3223,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3211,7 +3232,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3220,20 +3241,20 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "iKANALDTrigger",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11996.1,
+      "FrequencyMHz": 11996.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3433,20 +3454,20 @@
           "Name": "RIBAT FM",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12015,
+      "FrequencyMHz": 12015.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3525,7 +3546,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3534,7 +3555,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3543,7 +3564,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3552,13 +3573,13 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 12034.2,
+      "FrequencyMHz": 12034.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3603,15 +3624,6 @@
           "IsFta": true
         },
         {
-          "Name": "ASFTV",
-          "Package": "DEMIROREN MEDYA",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Anadolu Dernek TV",
           "Package": "DEMIROREN MEDYA",
           "Languages": [
@@ -3636,7 +3648,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3645,7 +3657,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3654,7 +3666,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3663,7 +3675,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3672,7 +3684,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3681,7 +3693,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3690,7 +3702,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -3705,7 +3717,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12072.8,
+      "FrequencyMHz": 12073,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3862,13 +3874,13 @@
           "Name": "SSU TEST3",
           "Package": "Digit\u00FCrk",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12092,
+      "FrequencyMHz": 12092.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4001,7 +4013,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4010,7 +4022,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4019,7 +4031,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4028,7 +4040,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4037,7 +4049,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4046,7 +4058,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4055,7 +4067,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4064,13 +4076,13 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 12111.2,
+      "FrequencyMHz": 12111.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4151,24 +4163,6 @@
           "IsFta": true
         },
         {
-          "Name": "Neo Haber",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Al Ekhbaria",
-          "Package": "TURKSAT",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "SZC",
           "Package": "TURKSAT",
           "Languages": [
@@ -4192,14 +4186,14 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4214,7 +4208,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12149.5,
+      "FrequencyMHz": 12149.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4317,7 +4311,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4326,7 +4320,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4335,7 +4329,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4344,35 +4338,35 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "ERKAM RADYO",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "AKRA FM",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TINT",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS TEST",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4387,7 +4381,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12188,
+      "FrequencyMHz": 12188.3,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -4963,97 +4957,97 @@
           "Name": "EPG DU Targeting112",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 2 (SD 306)",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 4 (HD)",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU QAM",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 6",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 7",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 8",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 9",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 10",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 12",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 13",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 14",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EPG DU 15",
           "Package": "DEMIROREN MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12207,
+      "FrequencyMHz": 12207.3,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5062,7 +5056,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12226.3,
+      "FrequencyMHz": 12226.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5158,13 +5152,13 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12245.4,
+      "FrequencyMHz": 12245.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
@@ -5325,7 +5319,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12264.6,
+      "FrequencyMHz": 12264.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5561,14 +5555,14 @@
           "Name": "POWER FM",
           "Package": "GUC TELEKOM MEDYA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "POWERTURK FM",
           "Package": "GUC TELEKOM MEDYA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5577,14 +5571,14 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADYO FENOMEN",
           "Package": "GUC TELEKOM MEDYA",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5593,7 +5587,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5602,7 +5596,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5611,7 +5605,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5620,21 +5614,21 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PRD 2",
           "Package": "GUC TELEKOM MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "PRD 4",
           "Package": "GUC TELEKOM MEDYA",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -5676,7 +5670,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12344.6,
+      "FrequencyMHz": 12344.8,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -5729,19 +5723,10 @@
           "IsFta": true
         },
         {
-          "Name": "HT Spor",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -5765,7 +5750,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12379.6,
+      "FrequencyMHz": 12379,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -5804,7 +5789,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12379.6,
+      "FrequencyMHz": 12379.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5862,7 +5847,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5871,7 +5856,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5880,7 +5865,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5889,7 +5874,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5898,7 +5883,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5907,7 +5892,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5916,7 +5901,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5925,7 +5910,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5934,7 +5919,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5943,21 +5928,21 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SAHIL GUVENLIK RADYO",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -6019,20 +6004,20 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12422.6,
+      "FrequencyMHz": 12422.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6153,7 +6138,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6162,29 +6147,29 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIOSPUTNIK",
-          "Package": "TURKSAT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12457.6,
+      "FrequencyMHz": 12457.8,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12457.8,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -6309,15 +6294,6 @@
           "IsFta": true
         },
         {
-          "Name": "On4 TV",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Luys TV",
           "Package": "TURKSAT",
           "Languages": [
@@ -6350,7 +6326,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6359,7 +6335,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6368,7 +6344,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6377,7 +6353,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6386,26 +6362,17 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 12458,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 12521,
@@ -6426,7 +6393,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12543.1,
+      "FrequencyMHz": 12543.2,
       "Polarization": "V",
       "SymbolRateKs": 68571,
       "Fec": "3/5",
@@ -6446,8 +6413,8 @@
     {
       "FrequencyMHz": 12570.8,
       "Polarization": "H",
-      "SymbolRateKs": 3300,
-      "Fec": "5/6",
+      "SymbolRateKs": 2480,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6462,12 +6429,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12577.5,
+      "FrequencyMHz": 12576.3,
       "Polarization": "H",
-      "SymbolRateKs": 2500,
+      "SymbolRateKs": 5000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12577.8,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -6480,7 +6456,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12623.1,
+      "FrequencyMHz": 12623.2,
       "Polarization": "V",
       "SymbolRateKs": 68571,
       "Fec": "1/2",
@@ -6489,7 +6465,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12685,
+      "FrequencyMHz": 12685.2,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6511,20 +6487,20 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12685,
+      "FrequencyMHz": 12685.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -6537,7 +6513,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6546,38 +6522,29 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIOSPUTNIK",
-          "Package": "TURKSAT",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "TKGS DATA",
           "Package": "TURKSAT",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12728.9,
+      "FrequencyMHz": 12729.2,
       "Polarization": "H",
-      "SymbolRateKs": 28000,
+      "SymbolRateKs": 34286,
       "Fec": "1/2",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12729,
+      "FrequencyMHz": 12729.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -6590,7 +6557,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6599,7 +6566,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6608,7 +6575,7 @@
           "Languages": [
             "tur"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]

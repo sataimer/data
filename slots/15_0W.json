@@ -5,9 +5,9 @@
       "FrequencyMHz": 10962.3,
       "Polarization": "V",
       "SymbolRateKs": 8572,
-      "Fec": "25/36",
+      "Fec": "3/4",
       "Standard": "DVB-S2X",
-      "Modulation": "16APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -16,7 +16,7 @@
       "SymbolRateKs": 3600,
       "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -25,7 +25,7 @@
       "SymbolRateKs": 3600,
       "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -196,7 +196,7 @@
             "eng"
           ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "BBC Three HD",
@@ -241,7 +241,7 @@
             "eng"
           ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Legend Xtra",
@@ -250,7 +250,7 @@
             "eng"
           ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "UTV HD",
@@ -259,7 +259,7 @@
             "eng"
           ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "TBN UK",
@@ -271,7 +271,7 @@
           "IsFta": false
         },
         {
-          "Name": "5 Select",
+          "Name": "5 Drama (UK)",
           "Package": "Channel 5 Broadcasting Ltd",
           "Languages": [
             "eng"
@@ -285,8 +285,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC R5SX",
@@ -294,8 +294,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC 6 Music",
@@ -303,8 +303,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Radio 4 Ex",
@@ -312,8 +312,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC 1 Xtra",
@@ -321,8 +321,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Asian Net.",
@@ -330,8 +330,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC World Sv.",
@@ -339,8 +339,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Radio 1",
@@ -348,8 +348,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Radio 2",
@@ -357,8 +357,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Radio 3",
@@ -366,8 +366,8 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Radio 4",
@@ -375,106 +375,106 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "SIPSI In-band configurations",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Fat CSI",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Red Button",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Alba",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Scotland",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Scotland",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio N Gael",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Ulster",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Foyle",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Wales",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Cymru",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "Radio Cymru 2",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "BBC Scotland HD",
           "Package": "BBC",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         },
         {
           "Name": "S4C HD",
           "Package": "S4C",
           "Languages": [],
-          "Type": "Data",
-          "IsFta": true
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
     },
@@ -614,16 +614,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11292.8,
+      "FrequencyMHz": 11292.9,
       "Polarization": "H",
       "SymbolRateKs": 52381,
-      "Fec": "5/11",
+      "Fec": "1/4",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11341.5,
+      "FrequencyMHz": 11341.6,
       "Polarization": "V",
       "SymbolRateKs": 20167,
       "Fec": "3/4",
@@ -638,25 +638,68 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "REUTERS WNE",
+          "Package": "OpenMux IP Gateway",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11431.8,
+      "FrequencyMHz": 11355.4,
       "Polarization": "V",
-      "SymbolRateKs": 29900,
-      "Fec": "3/4",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11457.4,
+      "FrequencyMHz": 11355.9,
       "Polarization": "V",
-      "SymbolRateKs": 1100,
-      "Fec": "3/4",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11356.6,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11378.2,
+      "Polarization": "V",
+      "SymbolRateKs": 4000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11417.1,
+      "Polarization": "V",
+      "SymbolRateKs": 44999,
+      "Fec": "5/11",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11454.4,
+      "Polarization": "V",
+      "SymbolRateKs": 724,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -665,11 +708,38 @@
       "SymbolRateKs": 1100,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSKStream",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11460,
+      "FrequencyMHz": 11457.4,
+      "Polarization": "V",
+      "SymbolRateKs": 1100,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11459.7,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11460.2,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11460.6,
       "Polarization": "V",
       "SymbolRateKs": 1000,
       "Fec": "2/3",
@@ -723,7 +793,34 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11506.8,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11507.4,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11507.6,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11508,
       "Polarization": "V",
       "SymbolRateKs": 1000,
       "Fec": "3/4",
@@ -782,7 +879,7 @@
       "SymbolRateKs": 1715,
       "Fec": "None",
       "Standard": "DVB-S2X",
-      "Modulation": "AUTOStream",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -795,12 +892,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11563,
+      "FrequencyMHz": 11563.1,
       "Polarization": "H",
       "SymbolRateKs": 2400,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -854,7 +951,7 @@
       "SymbolRateKs": 5000,
       "Fec": "2/5",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -881,7 +978,7 @@
       "SymbolRateKs": 1900,
       "Fec": "5/11",
       "Standard": "DVB-S2",
-      "Modulation": "QPSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -969,9 +1066,63 @@
       "FrequencyMHz": 12535,
       "Polarization": "V",
       "SymbolRateKs": 51427,
-      "Fec": "None",
+      "Fec": "7/9",
       "Standard": "DVB-S2X",
-      "Modulation": "AUTO",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12541.4,
+      "Polarization": "H",
+      "SymbolRateKs": 1536,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12542.5,
+      "Polarization": "H",
+      "SymbolRateKs": 640,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12542.9,
+      "Polarization": "H",
+      "SymbolRateKs": 640,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12543.3,
+      "Polarization": "H",
+      "SymbolRateKs": 640,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12543.7,
+      "Polarization": "H",
+      "SymbolRateKs": 640,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12544.1,
+      "Polarization": "H",
+      "SymbolRateKs": 640,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -987,9 +1138,9 @@
       "FrequencyMHz": 12597,
       "Polarization": "V",
       "SymbolRateKs": 45000,
-      "Fec": "3/4",
+      "Fec": "4/5",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "ITV 4",
@@ -1035,16 +1186,16 @@
       "SymbolRateKs": 4250,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12621.2,
+      "FrequencyMHz": 12623.4,
       "Polarization": "H",
-      "SymbolRateKs": 4250,
-      "Fec": "3/4",
+      "SymbolRateKs": 1000,
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1128,7 +1279,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12666.6,
+      "FrequencyMHz": 12652,
+      "Polarization": "V",
+      "SymbolRateKs": 12000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12666.5,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1185,7 +1345,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "BBC News",
@@ -1247,8 +1407,8 @@
           "IsFta": false
         },
         {
-          "Name": "TV Asia",
-          "Package": "Anuvu",
+          "Name": "Colors",
+          "Package": null,
           "Languages": [],
           "Type": "TV",
           "IsFta": false
@@ -1403,6 +1563,15 @@
           "IsFta": false
         },
         {
+          "Name": "RTP International",
+          "Package": "Anuvu",
+          "Languages": [
+            "por"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Hunan TV",
           "Package": "Anuvu",
           "Languages": [
@@ -1469,21 +1638,30 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12682,
+      "FrequencyMHz": 12681.7,
       "Polarization": "V",
       "SymbolRateKs": 2572,
       "Fec": "8/9",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12684.7,
+      "FrequencyMHz": 12684.4,
       "Polarization": "V",
       "SymbolRateKs": 2572,
       "Fec": "8/9",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12690,
+      "Polarization": "V",
+      "SymbolRateKs": 161,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -1511,15 +1689,6 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12720.8,
-      "Polarization": "H",
-      "SymbolRateKs": 51420,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "16APSKStream",
       "Channels": []
     },
     {

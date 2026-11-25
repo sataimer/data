@@ -555,7 +555,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3808,
+      "FrequencyMHz": 3808.3,
       "Polarization": "V",
       "SymbolRateKs": 15000,
       "Fec": "3/4",
@@ -846,12 +846,12 @@
       ]
     },
     {
-      "FrequencyMHz": 3850,
+      "FrequencyMHz": 3850.3,
       "Polarization": "V",
       "SymbolRateKs": 14400,
-      "Fec": "8/9",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Colors Marathi HD",
@@ -939,7 +939,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3869,
+      "FrequencyMHz": 3868.3,
       "Polarization": "H",
       "SymbolRateKs": 14454,
       "Fec": "3/4",
@@ -1026,7 +1026,16 @@
       ]
     },
     {
-      "FrequencyMHz": 3886,
+      "FrequencyMHz": 3868.4,
+      "Polarization": "V",
+      "SymbolRateKs": 14401,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3886.7,
       "Polarization": "V",
       "SymbolRateKs": 1954,
       "Fec": "5/6",
@@ -1046,22 +1055,22 @@
           "Name": "WRN English to Africa and Asia",
           "Package": "RRSat",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3893,
+      "FrequencyMHz": 3892.6,
       "Polarization": "V",
-      "SymbolRateKs": 2500,
-      "Fec": "5/6",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 3900,
+      "FrequencyMHz": 3900.3,
       "Polarization": "H",
       "SymbolRateKs": 22222,
       "Fec": "5/6",
@@ -1070,14 +1079,14 @@
       "Channels": [
         {
           "Name": "SAB TV",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Sony Pix",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [
             "eng",
             "tam",
@@ -1096,14 +1105,14 @@
         },
         {
           "Name": "Sony Six",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Sony Pal",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
@@ -1116,6 +1125,29 @@
           "IsFta": false
         },
         {
+          "Name": "SONY WAH",
+          "Package": "SONY",
+          "Languages": [
+            "hin",
+            "guj"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY!",
+          "Package": null,
+          "Languages": [
+            "hin",
+            "tam",
+            "tel",
+            "vo",
+            "ben"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "Sony Aath MPEG 4",
           "Package": null,
           "Languages": [],
@@ -1123,8 +1155,17 @@
           "IsFta": false
         },
         {
+          "Name": "MAX1",
+          "Package": "SONY",
+          "Languages": [
+            "hin"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "Sony Max Asia",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [
             "hin",
             "tam",
@@ -1135,21 +1176,21 @@
         },
         {
           "Name": "Sony Max 2 India",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "SET India",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "MAX Tamil",
-          "Package": null,
+          "Name": "SONY MAX Tamil",
+          "Package": "SONY",
           "Languages": [
             "tam",
             "tel",
@@ -1159,8 +1200,8 @@
           "IsFta": false
         },
         {
-          "Name": "PIX India Tamil",
-          "Package": null,
+          "Name": "SONY PIX  Tamil",
+          "Package": "SONY",
           "Languages": [
             "tam"
           ],
@@ -1168,8 +1209,8 @@
           "IsFta": false
         },
         {
-          "Name": "PIX India Telugu",
-          "Package": null,
+          "Name": "SONY PIX  Telugu",
+          "Package": "SONY",
           "Languages": [
             "tel"
           ],
@@ -1177,8 +1218,8 @@
           "IsFta": false
         },
         {
-          "Name": "MAX HINDI",
-          "Package": null,
+          "Name": "SONY MAX Hindi",
+          "Package": "SONY",
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
@@ -1193,8 +1234,8 @@
           "IsFta": false
         },
         {
-          "Name": "MAX Telugu",
-          "Package": null,
+          "Name": "SONY MAX Telugu",
+          "Package": "SONY",
           "Languages": [
             "tel",
             "tam",
@@ -1204,16 +1245,88 @@
           "IsFta": false
         },
         {
-          "Name": "SIX SD Malayalam",
+          "Name": "YAY HGMK",
+          "Package": null,
+          "Languages": [
+            "hin",
+            "vo"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SONY SPORTS TEN 5 Malayalam",
+          "Package": "SONY",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SONY SPORTS TEN 5 Bangali",
+          "Package": "SONY",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Telugu",
+          "Package": null,
+          "Languages": [
+            "tel"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Kannada",
           "Package": null,
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "SIX SD Bengali",
+          "Name": "YAY Bangla",
+          "Package": null,
+          "Languages": [
+            "ben"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Odia",
+          "Package": null,
+          "Languages": [
+            "vo",
+            "mal"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Tamil",
+          "Package": null,
+          "Languages": [
+            "tam",
+            "tel",
+            "mal"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Marathi",
           "Package": null,
           "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "YAY Malayalam",
+          "Package": null,
+          "Languages": [
+            "mal"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
@@ -1228,17 +1341,26 @@
           "Name": "CH 8 Kolkata PIDs",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "Program 65534",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 3901.6,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 3914,
@@ -1260,7 +1382,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3922,
+      "FrequencyMHz": 3922.8,
       "Polarization": "V",
       "SymbolRateKs": 7000,
       "Fec": "5/6",
@@ -1286,10 +1408,10 @@
       ]
     },
     {
-      "FrequencyMHz": 3930,
+      "FrequencyMHz": 3930.3,
       "Polarization": "H",
       "SymbolRateKs": 25000,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -1366,7 +1488,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3936,
+      "FrequencyMHz": 3936.3,
       "Polarization": "V",
       "SymbolRateKs": 14200,
       "Fec": "3/4",
@@ -1466,7 +1588,146 @@
       ]
     },
     {
-      "FrequencyMHz": 3974,
+      "FrequencyMHz": 3974.3,
+      "Polarization": "H",
+      "SymbolRateKs": 22500,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Times Now",
+          "Package": "TIMES NETWORK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZOOM",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ET Now",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Movies Now",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MN\u002B",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Romedy Now",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mirror Now",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TIMES NOW WORLD",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MNX HD",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Movies Now HD",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TIMES NOW CITY",
+          "Package": "TIMES NETWORK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MNX SD",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ET Now Swadesh",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TIMES NOW NAVBHARAT HD",
+          "Package": "TIMES NETWORK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TIMES NOW NAVBHARAT",
+          "Package": "TIMES NETWORK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 3974.3,
       "Polarization": "V",
       "SymbolRateKs": 22500,
       "Fec": "3/4",
@@ -1528,154 +1789,6 @@
       ]
     },
     {
-      "FrequencyMHz": 3975,
-      "Polarization": "H",
-      "SymbolRateKs": 22500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Times Now",
-          "Package": "TIMES NETWORK",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ZOOM",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ET Now",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Movies Now",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "MN\u002B",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Romedy Now",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Mirror Now",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TIMES NOW WORLD",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "MNX HD",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Movies Now HD",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TIMES NOW CITY",
-          "Package": "TIMES NETWORK",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "MNX SD",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ET Now Swadesh",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "TIMES NOW NAVBHARAT HD",
-          "Package": "TIMES NETWORK",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "TIMES NOW NAVBHARAT",
-          "Package": "TIMES NETWORK",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 3994,
-      "Polarization": "H",
-      "SymbolRateKs": 4000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 3996,
       "Polarization": "V",
       "SymbolRateKs": 6666,
@@ -1685,44 +1798,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4000,
-      "Polarization": "H",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "And TV HD",
-          "Package": "ZEE NETWORK",
-          "Languages": [
-            "hin"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Zee Classic",
-          "Package": "ZEEL",
-          "Languages": [
-            "hin"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Zee Keralam HD",
-          "Package": "ZEEL",
-          "Languages": [
-            "mal"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 4003,
+      "FrequencyMHz": 4003.9,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -1770,6 +1846,63 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4004.3,
+      "Polarization": "H",
+      "SymbolRateKs": 22500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "And TV HD",
+          "Package": "ZEE NETWORK",
+          "Languages": [
+            "hin"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Zee Zest HD",
+          "Package": "ZEE NETWORK",
+          "Languages": [
+            "eng",
+            "hin"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Zee Classic",
+          "Package": "ZEEL",
+          "Languages": [
+            "hin"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Zee Keralam HD",
+          "Package": "ZEEL",
+          "Languages": [
+            "mal"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Zee Zest",
+          "Package": "ZEE NETWORK",
+          "Languages": [
+            "eng",
+            "hin"
+          ],
+          "Type": "TV",
+          "IsFta": false
         }
       ]
     },
@@ -1924,7 +2057,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4034,
+      "FrequencyMHz": 4034.3,
       "Polarization": "H",
       "SymbolRateKs": 20500,
       "Fec": "5/6",
@@ -1988,7 +2121,7 @@
         },
         {
           "Name": "Colors Tamil HD",
-          "Package": "NW18",
+          "Package": "JIO",
           "Languages": [
             "tam"
           ],
@@ -2016,7 +2149,7 @@
         },
         {
           "Name": "Colors Cineplex HD",
-          "Package": "NW18",
+          "Package": "JIO",
           "Languages": [
             "hin"
           ],
@@ -2093,7 +2226,7 @@
         },
         {
           "Name": "Colors HD",
-          "Package": "NW18",
+          "Package": "JIO",
           "Languages": [
             "hin"
           ],
@@ -2111,7 +2244,7 @@
         },
         {
           "Name": "Colors Cineplex HD",
-          "Package": "NW18",
+          "Package": "JIO",
           "Languages": [
             "hin"
           ],
@@ -2154,7 +2287,7 @@
         },
         {
           "Name": "Colors Tamil HD",
-          "Package": "NW18",
+          "Package": "JIO",
           "Languages": [
             "tam"
           ],
@@ -2196,12 +2329,12 @@
       ]
     },
     {
-      "FrequencyMHz": 4034,
+      "FrequencyMHz": 4034.3,
       "Polarization": "V",
       "SymbolRateKs": 21600,
-      "Fec": "5/6",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Sonic Nickelodeon",
@@ -2264,6 +2397,18 @@
           "Name": "Star Sports 2 Tamil",
           "Package": "JIO",
           "Languages": [
+            "tam"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Star Sports 2 HD",
+          "Package": "JIO",
+          "Languages": [
+            "eng",
+            "hin",
+            "mal",
             "tam"
           ],
           "Type": "Unknown",
@@ -2385,13 +2530,49 @@
       ]
     },
     {
-      "FrequencyMHz": 4055,
+      "FrequencyMHz": 4055.3,
       "Polarization": "V",
-      "SymbolRateKs": 4400,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "ABP NEWS",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ABP GANGA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ABP NADU",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ABP DESAM",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ABP SANJHA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 4060,
@@ -2403,7 +2584,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4064,
+      "FrequencyMHz": 4064.3,
       "Polarization": "H",
       "SymbolRateKs": 19850,
       "Fec": "7/8",
@@ -2466,7 +2647,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2475,20 +2656,160 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-01",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "voa radio afghanistan",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "voa radio korean",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-04",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-05",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "voa radio persian",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-07",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-08",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "voa radio mandarin",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-10",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "rfe/rl-radio farda",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "rfe/rl-radio afghan",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-13",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-14",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-15",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-16",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-17",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-18",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-19",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "usagm-20",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "EWTN Radio Eurobird",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4064,
+      "FrequencyMHz": 4064.9,
       "Polarization": "V",
       "SymbolRateKs": 4400,
       "Fec": "3/4",
@@ -2514,62 +2835,38 @@
       ]
     },
     {
-      "FrequencyMHz": 4070.5,
+      "FrequencyMHz": 4070.8,
       "Polarization": "V",
-      "SymbolRateKs": 2500,
+      "SymbolRateKs": 5000,
       "Fec": "2/3",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Hope Channel",
-          "Package": "MX1",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
+          "Name": "ABP ANANDA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Hope Channel India",
-          "Package": "MX1",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
+          "Name": "ABP MAJHA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Morning Star Radio",
-          "Package": "MX1",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Voice Of Hope",
-          "Package": "MX1",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Radio",
-          "IsFta": true
-        },
-        {
-          "Name": "Maranatha",
-          "Package": "MX1",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Radio",
+          "Name": "ABP ASMITA",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4076,
+      "FrequencyMHz": 4076.5,
       "Polarization": "V",
       "SymbolRateKs": 3906,
       "Fec": "5/6",
@@ -2599,286 +2896,286 @@
           "Name": "IS10-1M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-2M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-3M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-4M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-5M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-6M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-7M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-8M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-9M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-10M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-11M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-12M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-13M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-14M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-15M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-16M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-17M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-19M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-20M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-21M",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-1S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-2S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-3S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-4S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-5S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-6S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-7S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-8S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-9S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-10S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-11S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-12S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-13S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-14S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-15S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-16S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-17S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-18S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-19S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "IS10-20S",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4090,
+      "FrequencyMHz": 4089.8,
       "Polarization": "H",
       "SymbolRateKs": 14368,
       "Fec": "3/4",
@@ -2987,12 +3284,12 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4092,
+      "FrequencyMHz": 4092.3,
       "Polarization": "V",
       "SymbolRateKs": 10700,
       "Fec": "3/4",
@@ -3036,7 +3333,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4102,
+      "FrequencyMHz": 4103.3,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -3082,12 +3379,12 @@
       ]
     },
     {
-      "FrequencyMHz": 4103,
+      "FrequencyMHz": 4104.4,
       "Polarization": "H",
-      "SymbolRateKs": 5720,
-      "Fec": "3/4",
+      "SymbolRateKs": 8330,
+      "Fec": "11/15",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "16APSK",
       "Channels": [
         {
           "Name": "CNN News18",
@@ -3119,7 +3416,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4115,
+      "FrequencyMHz": 4115.3,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -3154,7 +3451,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4117,
+      "FrequencyMHz": 4116.3,
       "Polarization": "V",
       "SymbolRateKs": 8800,
       "Fec": "5/6",
@@ -3254,12 +3551,12 @@
       ]
     },
     {
-      "FrequencyMHz": 4128,
+      "FrequencyMHz": 4128.8,
       "Polarization": "H",
       "SymbolRateKs": 14890,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "NHK World HD",
@@ -3285,7 +3582,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3294,7 +3591,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3303,13 +3600,13 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 4130,
+      "FrequencyMHz": 4130.3,
       "Polarization": "V",
       "SymbolRateKs": 12500,
       "Fec": "3/4",
@@ -3382,7 +3679,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4150,
+      "FrequencyMHz": 4149.8,
       "Polarization": "H",
       "SymbolRateKs": 14400,
       "Fec": "3/4",
@@ -3435,7 +3732,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4155,
+      "FrequencyMHz": 4154.3,
       "Polarization": "V",
       "SymbolRateKs": 22500,
       "Fec": "3/4",
@@ -3508,7 +3805,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4163,
+      "FrequencyMHz": 4163.3,
       "Polarization": "H",
       "SymbolRateKs": 7500,
       "Fec": "5/6",
@@ -3563,21 +3860,21 @@
       ]
     },
     {
-      "FrequencyMHz": 4182,
+      "FrequencyMHz": 4184.3,
       "Polarization": "H",
-      "SymbolRateKs": 16296,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 22500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 4184,
+      "FrequencyMHz": 4184.4,
       "Polarization": "V",
       "SymbolRateKs": 21600,
-      "Fec": "8/9",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Sahana News",
@@ -3728,21 +4025,111 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11014,
+      "FrequencyMHz": 10955.8,
       "Polarization": "V",
-      "SymbolRateKs": 3750,
+      "SymbolRateKs": 3792,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10963.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10967.9,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11055,
+      "FrequencyMHz": 10972,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
+      "Fec": "2/3",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10975.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
+      "Fec": "5/6",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10988.6,
+      "Polarization": "V",
+      "SymbolRateKs": 2250,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10990,
       "Polarization": "H",
-      "SymbolRateKs": 4760,
+      "SymbolRateKs": 68500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10991,
+      "Polarization": "V",
+      "SymbolRateKs": 2251,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10993.5,
+      "Polarization": "V",
+      "SymbolRateKs": 2250,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11010.2,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11014.2,
+      "Polarization": "V",
+      "SymbolRateKs": 3792,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11051,
+      "Polarization": "H",
+      "SymbolRateKs": 28000,
+      "Fec": "5/9",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -3752,6 +4139,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11081.6,
+      "Polarization": "V",
+      "SymbolRateKs": 17316,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -3773,12 +4169,201 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11521,
+      "FrequencyMHz": 11100.9,
+      "Polarization": "H",
+      "SymbolRateKs": 6338,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11115.9,
+      "Polarization": "H",
+      "SymbolRateKs": 3750,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11123.6,
+      "Polarization": "H",
+      "SymbolRateKs": 3750,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11127.8,
+      "Polarization": "H",
+      "SymbolRateKs": 3750,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11128.1,
       "Polarization": "V",
-      "SymbolRateKs": 9922,
-      "Fec": "4/5",
+      "SymbolRateKs": 22750,
+      "Fec": "8/9",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11131.5,
+      "Polarization": "H",
+      "SymbolRateKs": 3462,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11135.2,
+      "Polarization": "H",
+      "SymbolRateKs": 3462,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11138.6,
+      "Polarization": "H",
+      "SymbolRateKs": 3461,
+      "Fec": "5/9",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11461.4,
+      "Polarization": "V",
+      "SymbolRateKs": 9073,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11463,
+      "Polarization": "H",
+      "SymbolRateKs": 10580,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11474.7,
+      "Polarization": "H",
+      "SymbolRateKs": 6337,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11485.9,
+      "Polarization": "V",
+      "SymbolRateKs": 5050,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11486.1,
+      "Polarization": "H",
+      "SymbolRateKs": 5050,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11491.1,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11491.6,
+      "Polarization": "V",
+      "SymbolRateKs": 1000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11510,
+      "Polarization": "V",
+      "SymbolRateKs": 2250,
+      "Fec": "2/3",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11512.4,
+      "Polarization": "V",
+      "SymbolRateKs": 2250,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11521.9,
+      "Polarization": "H",
+      "SymbolRateKs": 5433,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11523.1,
+      "Polarization": "V",
+      "SymbolRateKs": 4188,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11523.6,
+      "Polarization": "V",
+      "SymbolRateKs": 4188,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11529.4,
+      "Polarization": "H",
+      "SymbolRateKs": 3888,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11529.6,
+      "Polarization": "V",
+      "SymbolRateKs": 3888,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -3791,7 +4376,79 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12522,
+      "FrequencyMHz": 11569.4,
+      "Polarization": "V",
+      "SymbolRateKs": 4433,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11580.1,
+      "Polarization": "H",
+      "SymbolRateKs": 8285,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11583.3,
+      "Polarization": "V",
+      "SymbolRateKs": 2498,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11597.3,
+      "Polarization": "H",
+      "SymbolRateKs": 8285,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11620,
+      "Polarization": "V",
+      "SymbolRateKs": 7658,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11646,
+      "Polarization": "V",
+      "SymbolRateKs": 8375,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11659.2,
+      "Polarization": "V",
+      "SymbolRateKs": 4954,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11674,
+      "Polarization": "H",
+      "SymbolRateKs": 11550,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12522.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -3940,14 +4597,14 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Maranatha",
           "Package": "Hope Channel",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3956,27 +4613,27 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Novo Tempo",
           "Package": "Hope Channel",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "AWR SID Radio",
           "Package": "Hope Channel",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12522,
+      "FrequencyMHz": 12522.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4021,7 +4678,7 @@
         },
         {
           "Name": "Angel TV",
-          "Package": "STN PLC",
+          "Package": "iKO Media",
           "Languages": [
             "eng"
           ],
@@ -4043,31 +4700,40 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12543,
+      "FrequencyMHz": 12545.4,
       "Polarization": "V",
-      "SymbolRateKs": 1600,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
+      "SymbolRateKs": 3143,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12545.9,
+      "Polarization": "V",
+      "SymbolRateKs": 3143,
+      "Fec": "4/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12559.5,
+      "Polarization": "V",
+      "SymbolRateKs": 9546,
+      "Fec": "26/45",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12561,
-      "Polarization": "V",
-      "SymbolRateKs": 7800,
-      "Fec": "2/3",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12562,
+      "FrequencyMHz": 12562.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "5/6",
@@ -4244,9 +4910,11 @@
           "IsFta": true
         },
         {
-          "Name": "New Vision TV",
+          "Name": "APTIM TV",
           "Package": "ViewMedia",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "TV",
           "IsFta": true
         },
@@ -4308,36 +4976,193 @@
       ]
     },
     {
-      "FrequencyMHz": 12574,
+      "FrequencyMHz": 12570,
       "Polarization": "V",
-      "SymbolRateKs": 9700,
-      "Fec": "2/3",
-      "Standard": "DVB-S",
+      "SymbolRateKs": 9197,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12602,
+      "FrequencyMHz": 12591.4,
+      "Polarization": "H",
+      "SymbolRateKs": 1833,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12591.9,
+      "Polarization": "H",
+      "SymbolRateKs": 1833,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12597.6,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12602.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "5/6",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "NTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "CROWN",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Zodak",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Parli",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2835",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2840",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2845",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BTV 1",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "DmdTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "nrtv",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "OneZ",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Ytv",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
-      "FrequencyMHz": 12627,
+      "FrequencyMHz": 12606.6,
       "Polarization": "H",
-      "SymbolRateKs": 1250,
-      "Fec": "1/2",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12634,
+      "FrequencyMHz": 12615.7,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12626.7,
+      "Polarization": "H",
+      "SymbolRateKs": 4546,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12634.2,
       "Polarization": "V",
-      "SymbolRateKs": 16166,
+      "SymbolRateKs": 16170,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
@@ -4413,7 +5238,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12639,
+      "FrequencyMHz": 12639.4,
       "Polarization": "H",
       "SymbolRateKs": 7780,
       "Fec": "1/2",
@@ -4441,12 +5266,12 @@
       ]
     },
     {
-      "FrequencyMHz": 12640,
+      "FrequencyMHz": 12651.2,
       "Polarization": "V",
-      "SymbolRateKs": 5000,
-      "Fec": "5/6",
+      "SymbolRateKs": 4167,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -4478,7 +5303,16 @@
       ]
     },
     {
-      "FrequencyMHz": 12682,
+      "FrequencyMHz": 12657.5,
+      "Polarization": "H",
+      "SymbolRateKs": 5238,
+      "Fec": "29/45",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12682.2,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -4498,15 +5332,6 @@
           "Name": "GFN Soccer",
           "Package": "ViewMedia",
           "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "ViewMedia Promo",
-          "Package": "ViewMedia",
-          "Languages": [
-            "eng"
-          ],
           "Type": "TV",
           "IsFta": true
         },
@@ -4555,13 +5380,13 @@
           "Name": "Biafra Radio",
           "Package": "ViewMedia",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 12682,
+      "FrequencyMHz": 12682.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -4570,11 +5395,219 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12722,
+      "FrequencyMHz": 12722.2,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "KBNTV",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mibaw",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Prime",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "3Ktv",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2930",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2935",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2940",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MBC 2",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZANIS",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Desrt",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "GABZ",
+          "Package": "MCA",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Duma",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TimFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "HotFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SunFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Yaron",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UCR",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Power",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Rock",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Kos",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZodFM",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Phnix",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2997",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZNBC1",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ZNBC4",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "F2996",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12722.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
-      "Standard": "DVB-S",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": [
         {
@@ -4662,7 +5695,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4671,7 +5704,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4680,7 +5713,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4689,26 +5722,17 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Sentech",
           "Package": null,
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 12724.2,
-      "Polarization": "H",
-      "SymbolRateKs": 4100,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
     }
   ]
 }

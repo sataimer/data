@@ -20,7 +20,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10845,
+      "FrequencyMHz": 10844.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -285,7 +285,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -294,7 +294,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -303,7 +303,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -312,7 +312,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -321,7 +321,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -330,7 +330,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -339,7 +339,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -348,7 +348,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -357,7 +357,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -366,7 +366,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -375,7 +375,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -384,7 +384,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -393,7 +393,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -402,7 +402,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -411,7 +411,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -420,7 +420,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -429,7 +429,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -438,7 +438,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -447,7 +447,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -456,7 +456,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -465,31 +465,31 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "SMiT",
           "Package": "NTV\u002B Vostok",
           "Languages": [],
-          "Type": "Data",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 10885,
+      "FrequencyMHz": 10884.8,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
+      "SymbolRateKs": 32727,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
-      "FrequencyMHz": 10925,
+      "FrequencyMHz": 10924.8,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 27499,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -569,6 +569,15 @@
       ]
     },
     {
+      "FrequencyMHz": 10924.8,
+      "Polarization": "V",
+      "SymbolRateKs": 34284,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10976,
       "Polarization": "H",
       "SymbolRateKs": 27500,
@@ -596,12 +605,21 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11101.2,
+      "Polarization": "V",
+      "SymbolRateKs": 2500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11105,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSKStream",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -614,6 +632,96 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11159.4,
+      "Polarization": "V",
+      "SymbolRateKs": 2000,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11173.6,
+      "Polarization": "V",
+      "SymbolRateKs": 2960,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11181.8,
+      "Polarization": "V",
+      "SymbolRateKs": 4000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11204.7,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11218.8,
+      "Polarization": "H",
+      "SymbolRateKs": 12500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11224.8,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11232.8,
+      "Polarization": "H",
+      "SymbolRateKs": 9999,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11245.4,
+      "Polarization": "V",
+      "SymbolRateKs": 2000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11257.5,
+      "Polarization": "V",
+      "SymbolRateKs": 5000,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11257.8,
+      "Polarization": "H",
+      "SymbolRateKs": 20000,
+      "Fec": "4/5",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11265,
       "Polarization": "V",
       "SymbolRateKs": 30000,
@@ -623,7 +731,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11276.3,
+      "FrequencyMHz": 11275.8,
       "Polarization": "V",
       "SymbolRateKs": 10858,
       "Fec": "1/2",
@@ -640,19 +748,28 @@
           "IsFta": true
         },
         {
+          "Name": "Fon Music",
+          "Package": "GAZPROM_SS",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Dorozhnoe",
           "Package": "GAZPROM_SS",
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "RADIO SHANSON\u002B0",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -661,7 +778,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -670,7 +787,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -679,7 +796,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -688,70 +805,70 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "KazakFM",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Pervoe Radio Kubani",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio 7 Tyumen",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Vera Tyumen",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Tavriya Kherson",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Love_Tyumen",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Zvezda \u002B0",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Vera",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio KP-Novorossiya",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -760,22 +877,67 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11345,
+      "FrequencyMHz": 11288.6,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
+      "SymbolRateKs": 3001,
       "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11345.3,
+      "FrequencyMHz": 11306,
+      "Polarization": "H",
+      "SymbolRateKs": 1394,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11307.4,
+      "Polarization": "V",
+      "SymbolRateKs": 5500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11313.8,
+      "Polarization": "V",
+      "SymbolRateKs": 5000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11321.2,
+      "Polarization": "V",
+      "SymbolRateKs": 3000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11343.8,
+      "Polarization": "V",
+      "SymbolRateKs": 32000,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11344.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1078,12 +1240,12 @@
       ]
     },
     {
-      "FrequencyMHz": 11385.6,
+      "FrequencyMHz": 11384.8,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "Solntse  \u002B2h",
@@ -1124,7 +1286,7 @@
             "rus"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "STS Love  \u002B2h",
@@ -1142,7 +1304,7 @@
             "rus"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Telekanal Che!  \u002B2h",
@@ -1151,7 +1313,7 @@
             "rus"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Rline.tv",
@@ -1168,7 +1330,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1177,7 +1339,7 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1186,20 +1348,20 @@
           "Languages": [
             "rus"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "FWcontrol",
           "Package": "GAZPROM_SS",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 11425.3,
+      "FrequencyMHz": 11424.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1498,6 +1660,105 @@
       ]
     },
     {
+      "FrequencyMHz": 11424.8,
+      "Polarization": "V",
+      "SymbolRateKs": 37000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11479.2,
+      "Polarization": "V",
+      "SymbolRateKs": 543,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11479.7,
+      "Polarization": "V",
+      "SymbolRateKs": 543,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11496.3,
+      "Polarization": "H",
+      "SymbolRateKs": 1818,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11504.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3030,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11524.8,
+      "Polarization": "V",
+      "SymbolRateKs": 5715,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11606,
+      "Polarization": "H",
+      "SymbolRateKs": 19047,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11629.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11652.8,
+      "Polarization": "H",
+      "SymbolRateKs": 576,
+      "Fec": "7/8",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12302.9,
+      "Polarization": "V",
+      "SymbolRateKs": 27501,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12341.3,
+      "Polarization": "V",
+      "SymbolRateKs": 27999,
+      "Fec": "9/10",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12506,
       "Polarization": "V",
       "SymbolRateKs": 1000,
@@ -1516,16 +1777,25 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12620,
+      "FrequencyMHz": 12572.9,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
+      "SymbolRateKs": 300,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12700.6,
+      "FrequencyMHz": 12573.6,
+      "Polarization": "H",
+      "SymbolRateKs": 300,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12620,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1533,10 +1803,92 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Blue Hustler",
+          "Name": "\u041C\u0410\u0422\u0427! \u0424\u0423\u0422\u0411\u041E\u041B 2 HD",
           "Package": "NTV\u002B Vostok",
           "Languages": [
-            "eng"
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041C\u0410\u0422\u0427! HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u0414\u043E\u043C \u041A\u0438\u043D\u043E \u041F\u0440\u0435\u043C\u0438\u0443\u043C HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041C\u0410\u0422\u0427! \u0424\u0423\u0422\u0411\u041E\u041B 1 HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041A\u0418\u041D\u041E\u041F\u0420\u0415\u041C\u042C\u0415\u0420\u0410 HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041C\u0410\u0422\u0427 \u041F\u0420\u0415\u041C\u042C\u0415\u0420 HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041C\u0410\u0422\u0427! \u0424\u0423\u0422\u0411\u041E\u041B 3 HD",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "\u0422\u041E\u0427\u041A\u0410.\u0420\u0424",
+          "Package": "NTV\u002B Vostok",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 12700,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Soblazn",
+          "Package": "HTB\u002B",
+          "Languages": [
+            "rus"
           ],
           "Type": "TV",
           "IsFta": false
@@ -1733,15 +2085,6 @@
         },
         {
           "Name": "Mir 24",
-          "Package": "NTV\u002B Vostok",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Mir Basketbola",
           "Package": "NTV\u002B Vostok",
           "Languages": [
             "rus"

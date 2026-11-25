@@ -209,7 +209,16 @@
       ]
     },
     {
-      "FrequencyMHz": 3833,
+      "FrequencyMHz": 3829.5,
+      "Polarization": "H",
+      "SymbolRateKs": 3200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3832.7,
       "Polarization": "H",
       "SymbolRateKs": 2035,
       "Fec": "3/4",
@@ -237,7 +246,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3845,
+      "FrequencyMHz": 3845.5,
       "Polarization": "H",
       "SymbolRateKs": 8800,
       "Fec": "3/4",
@@ -390,7 +399,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -399,7 +408,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -408,7 +417,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -417,16 +426,96 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3885.3,
+      "FrequencyMHz": 3879.5,
+      "Polarization": "H",
+      "SymbolRateKs": 2000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "AJK TV",
+          "Package": "PTV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 3881,
+      "Polarization": "V",
+      "SymbolRateKs": 16856,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Geo News",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Geo Entertainment",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Geo Kahani",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Geo Super",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Geo Tez",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Geo ME",
+          "Package": "GEO TV",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 3882.3,
+      "Polarization": "H",
+      "SymbolRateKs": 2080,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3885,
       "Polarization": "H",
       "SymbolRateKs": 2500,
-      "Fec": "5/11",
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -442,12 +531,21 @@
       ]
     },
     {
-      "FrequencyMHz": 3892.3,
+      "FrequencyMHz": 3888.3,
       "Polarization": "H",
-      "SymbolRateKs": 3333,
+      "SymbolRateKs": 2917,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3892,
+      "Polarization": "H",
+      "SymbolRateKs": 3300,
       "Fec": "3/5",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "PTV National",
@@ -457,11 +555,45 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "PTVK-FEED",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
     },
     {
-      "FrequencyMHz": 3932,
+      "FrequencyMHz": 3897,
+      "Polarization": "V",
+      "SymbolRateKs": 16855,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3918,
+      "Polarization": "H",
+      "SymbolRateKs": 16100,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3922,
+      "Polarization": "V",
+      "SymbolRateKs": 13333,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3931.5,
       "Polarization": "H",
       "SymbolRateKs": 4000,
       "Fec": "3/5",
@@ -478,6 +610,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 3956.5,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 3968,
@@ -499,7 +640,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3975.3,
+      "FrequencyMHz": 3975,
       "Polarization": "H",
       "SymbolRateKs": 9600,
       "Fec": "3/4",
@@ -601,7 +742,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3999.3,
+      "FrequencyMHz": 3999,
       "Polarization": "H",
       "SymbolRateKs": 6400,
       "Fec": "3/5",
@@ -672,7 +813,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4021.3,
+      "FrequencyMHz": 4019.8,
       "Polarization": "H",
       "SymbolRateKs": 6800,
       "Fec": "3/4",
@@ -734,7 +875,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4029.3,
+      "FrequencyMHz": 4028.8,
       "Polarization": "H",
       "SymbolRateKs": 3600,
       "Fec": "3/4",
@@ -770,7 +911,25 @@
       ]
     },
     {
-      "FrequencyMHz": 4069.3,
+      "FrequencyMHz": 4046.8,
+      "Polarization": "H",
+      "SymbolRateKs": 3600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4052,
+      "Polarization": "H",
+      "SymbolRateKs": 4800,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4068.5,
       "Polarization": "H",
       "SymbolRateKs": 4000,
       "Fec": "3/5",
@@ -824,13 +983,20 @@
       ]
     },
     {
-      "FrequencyMHz": 4086,
+      "FrequencyMHz": 4089,
       "Polarization": "H",
-      "SymbolRateKs": 16852,
-      "Fec": "3/5",
+      "SymbolRateKs": 11000,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
+        {
+          "Name": "Digital 1",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Geo News",
           "Package": "GEO TV",
@@ -873,7 +1039,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4099.3,
+      "FrequencyMHz": 4099,
       "Polarization": "H",
       "SymbolRateKs": 3200,
       "Fec": "3/4",
@@ -953,7 +1119,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4102.3,
+      "FrequencyMHz": 4102,
       "Polarization": "H",
       "SymbolRateKs": 1600,
       "Fec": "3/5",
@@ -1027,14 +1193,14 @@
     {
       "FrequencyMHz": 4147,
       "Polarization": "H",
-      "SymbolRateKs": 2960,
+      "SymbolRateKs": 3200,
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Madani Channel",
-          "Package": "Service Provider",
+          "Package": "MADANI TV",
           "Languages": [
             "urd"
           ],
@@ -1044,7 +1210,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4150.3,
+      "FrequencyMHz": 4150,
       "Polarization": "H",
       "SymbolRateKs": 1600,
       "Fec": "5/6",
@@ -1070,9 +1236,44 @@
       ]
     },
     {
-      "FrequencyMHz": 4166,
+      "FrequencyMHz": 4154.3,
       "Polarization": "H",
-      "SymbolRateKs": 8000,
+      "SymbolRateKs": 2000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4156,
+      "Polarization": "H",
+      "SymbolRateKs": 1500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "Digital 1",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4159,
+      "Polarization": "H",
+      "SymbolRateKs": 1500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4165.3,
+      "Polarization": "H",
+      "SymbolRateKs": 6000,
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1102,7 +1303,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
@@ -1142,7 +1343,7 @@
           "Package": "GEO TV",
           "Languages": [],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Geo Tez",
@@ -1152,6 +1353,24 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 4194,
+      "Polarization": "V",
+      "SymbolRateKs": 97,
+      "Fec": "32/45",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4194.3,
+      "Polarization": "H",
+      "SymbolRateKs": 96,
+      "Fec": "11/45",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
     }
   ]
 }

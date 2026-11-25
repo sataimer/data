@@ -189,6 +189,24 @@
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
+    },
+    {
+      "FrequencyMHz": 4192,
+      "Polarization": "H",
+      "SymbolRateKs": 2075,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "Rádio Pentecostal Deus é Amor",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Radio",
+          "IsFta": true
+        }
+      ]
     }
   ]
 }

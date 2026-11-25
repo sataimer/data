@@ -149,7 +149,7 @@
           "Languages": [
             "amh"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -158,7 +158,7 @@
           "Languages": [
             "amh"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -167,7 +167,7 @@
           "Languages": [
             "amh"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -176,7 +176,7 @@
           "Languages": [
             "amh"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -191,9 +191,99 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11250.22,
+      "FrequencyMHz": 10973.1,
       "Polarization": "H",
-      "SymbolRateKs": 10830,
+      "SymbolRateKs": 25000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10980,
+      "Polarization": "V",
+      "SymbolRateKs": 7610,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11010.1,
+      "Polarization": "H",
+      "SymbolRateKs": 29999,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11042.1,
+      "Polarization": "H",
+      "SymbolRateKs": 16667,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11210.7,
+      "Polarization": "H",
+      "SymbolRateKs": 1200,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11234.9,
+      "Polarization": "H",
+      "SymbolRateKs": 6666,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11238.6,
+      "Polarization": "H",
+      "SymbolRateKs": 950,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11239.6,
+      "Polarization": "H",
+      "SymbolRateKs": 1100,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11249.9,
+      "Polarization": "H",
+      "SymbolRateKs": 6666,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11287.8,
+      "Polarization": "H",
+      "SymbolRateKs": 4000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11290,
+      "Polarization": "H",
+      "SymbolRateKs": 45000,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -208,16 +298,25 @@
           "IsFta": false
         },
         {
-          "Name": "Nostalgia (Russia)",
+          "Name": "\u041D\u043E\u0441\u0442\u0430\u043B\u044C\u0433\u0438\u044F",
           "Package": "Belintersat",
           "Languages": [
             "rus"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "Ryzhiy",
+          "Name": "\u0420\u044B\u0436\u0438\u0439",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Malysh",
           "Package": "Belintersat",
           "Languages": [
             "rus"
@@ -227,115 +326,6 @@
         },
         {
           "Name": "Europa Plus TV",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Muzhskoy",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Lya Minor",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "KVN",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Teatr",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Match Planeta",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "KHL Prime HD",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Box TV\u002B",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V gostyakh u skazki HD",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Music One - Ru TV",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Plus",
-          "Package": "Belintersat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 11290,
-      "Polarization": "H",
-      "SymbolRateKs": 45000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Malysh",
           "Package": "Belintersat",
           "Languages": [
             "rus"
@@ -386,6 +376,15 @@
             "rus"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "\u041C\u0443\u0436\u0441\u043A\u043E\u0439",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -497,6 +496,15 @@
           "IsFta": false
         },
         {
+          "Name": "\u041C\u0443\u0437\u044B\u043A\u0430 LIVE",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "Amedia Premium HD",
           "Package": "Belintersat",
           "Languages": [
@@ -587,7 +595,34 @@
           "IsFta": false
         },
         {
+          "Name": "KVN",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Teatr",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Dorama",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Match Planeta",
           "Package": "Belintersat",
           "Languages": [
             "rus"
@@ -639,8 +674,35 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "Ohotnik i Ribolov",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "\u0412 \u0433\u043E\u0441\u0442\u044F\u0445 \u0443 \u0441\u043A\u0430\u0437\u043A\u0438",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11313.6,
+      "Polarization": "V",
+      "SymbolRateKs": 4461,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11350,
@@ -650,6 +712,42 @@
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "KHL Prime HD",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Box TV\u002B",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Music One - Ru TV",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "\u002B TV",
+          "Package": "Belintersat",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
         {
           "Name": "Viju TV1000",
           "Package": "Belintersat",
@@ -822,12 +920,210 @@
       ]
     },
     {
+      "FrequencyMHz": 11409.9,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11410.7,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11411.9,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11413.5,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11413.7,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11415.7,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11418.2,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11420.4,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11420.8,
       "Polarization": "H",
       "SymbolRateKs": 22000,
       "Fec": "5/6",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11421.1,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11421.4,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11422.1,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11423.2,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11423.9,
+      "Polarization": "H",
+      "SymbolRateKs": 700,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11425.3,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11425.5,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11426.3,
+      "Polarization": "H",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11427.7,
+      "Polarization": "H",
+      "SymbolRateKs": 900,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11428,
+      "Polarization": "H",
+      "SymbolRateKs": 800,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11429.8,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11431.7,
+      "Polarization": "H",
+      "SymbolRateKs": 750,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11434,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11436.1,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     }
   ]

@@ -127,21 +127,21 @@
           "Name": "254_Rythm Radio 254",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "255_Ray FM Radio",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "257_Star Radio",
           "Package": "Harmonic",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -201,7 +201,49 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4119,
+      "FrequencyMHz": 3981.3,
+      "Polarization": "H",
+      "SymbolRateKs": 2623,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "RTG",
+          "Package": "RTG Koloma",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV-RTG-2",
+          "Package": "RTG",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RTG1",
+          "Package": "RTG Koloma",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIO-RKS",
+          "Package": "RTG",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4096.5,
       "Polarization": "H",
       "SymbolRateKs": 1100,
       "Fec": "5/6",
@@ -211,13 +253,20 @@
         {
           "Name": "Revival Channel",
           "Package": null,
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 4119,
+      "Polarization": "H",
+      "SymbolRateKs": 1100,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11718,

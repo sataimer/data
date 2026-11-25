@@ -196,6 +196,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 3844,
+      "Polarization": "V",
+      "SymbolRateKs": 1600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 3846,
       "Polarization": "H",
       "SymbolRateKs": 30000,
@@ -621,6 +630,51 @@
       ]
     },
     {
+      "FrequencyMHz": 3859,
+      "Polarization": "V",
+      "SymbolRateKs": 6400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Telesistema Hondureno",
+          "Package": "Televicentro",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal 5 El Lider",
+          "Package": "Televicentro",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Telecadena 7 Y 4",
+          "Package": "Televicentro",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Mega TV",
+          "Package": "Televicentro",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal 48",
+          "Package": "Televicentro",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 3885,
       "Polarization": "H",
       "SymbolRateKs": 30000,
@@ -748,7 +802,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3911,
+      "FrequencyMHz": 3909.7,
       "Polarization": "H",
       "SymbolRateKs": 4632,
       "Fec": "3/5",
@@ -776,7 +830,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3919,
+      "FrequencyMHz": 3918.1,
       "Polarization": "H",
       "SymbolRateKs": 7916,
       "Fec": "3/5",
@@ -829,7 +883,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3924,
+      "FrequencyMHz": 3924.3,
       "Polarization": "H",
       "SymbolRateKs": 2000,
       "Fec": "3/5",
@@ -933,7 +987,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3926,
+      "FrequencyMHz": 3926.4,
       "Polarization": "H",
       "SymbolRateKs": 1360,
       "Fec": "3/5",
@@ -1035,7 +1089,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1044,7 +1098,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1053,7 +1107,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1062,7 +1116,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1071,7 +1125,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1080,7 +1134,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1128,7 +1182,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3962,
+      "FrequencyMHz": 3962.3,
       "Polarization": "H",
       "SymbolRateKs": 3333,
       "Fec": "3/4",
@@ -1174,7 +1228,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3967,
+      "FrequencyMHz": 3967.3,
       "Polarization": "H",
       "SymbolRateKs": 5000,
       "Fec": "5/6",
@@ -1202,7 +1256,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3978,
+      "FrequencyMHz": 3978.3,
       "Polarization": "H",
       "SymbolRateKs": 13333,
       "Fec": "2/3",
@@ -1210,12 +1264,12 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "ATV",
+          "Name": "ATV Peru",
           "Package": null,
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -1235,10 +1289,12 @@
           "IsFta": true
         },
         {
-          "Name": "ATV HD",
+          "Name": "ATV HD Peru",
           "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -1301,7 +1357,7 @@
           "Name": "TEST TONE",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1316,7 +1372,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3989,
+      "FrequencyMHz": 3989.3,
       "Polarization": "H",
       "SymbolRateKs": 5000,
       "Fec": "3/5",
@@ -1356,7 +1412,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1365,7 +1421,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1374,7 +1430,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1383,7 +1439,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1392,7 +1448,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1401,7 +1457,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -1410,7 +1466,7 @@
           "Languages": [
             "eng"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1450,6 +1506,20 @@
         },
         {
           "Name": "HTV AC3 HD",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "DOWNLOAD LA6-1",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "DOWNLOAD LA6-2",
           "Package": null,
           "Languages": [],
           "Type": "Unknown",
@@ -1770,7 +1840,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4042,
+      "FrequencyMHz": 4041.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -1788,6 +1858,35 @@
           "Name": "LATAM",
           "Package": null,
           "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4048,
+      "Polarization": "V",
+      "SymbolRateKs": 3330,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "DHE HD (91)",
+          "Package": null,
+          "Languages": [
+            "esp",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "FOX News (70)",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         }
@@ -1832,9 +1931,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4062,
+      "FrequencyMHz": 4064,
       "Polarization": "V",
-      "SymbolRateKs": 17500,
+      "SymbolRateKs": 15000,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1994,7 +2093,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4105,
+      "FrequencyMHz": 4104.6,
       "Polarization": "V",
       "SymbolRateKs": 4000,
       "Fec": "3/5",
@@ -2077,7 +2176,7 @@
       ]
     },
     {
-      "FrequencyMHz": 4112,
+      "FrequencyMHz": 4112.6,
       "Polarization": "V",
       "SymbolRateKs": 2222,
       "Fec": "8/9",
@@ -2099,7 +2198,24 @@
           "Languages": [
             "por"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4118.5,
+      "Polarization": "V",
+      "SymbolRateKs": 2500,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": [
+        {
+          "Name": "Encoder",
+          "Package": "SES_MAIN_SRT",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2132,14 +2248,14 @@
           "Name": "Nossa Radio SP",
           "Package": "Scopus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
           "Name": "Radio Relogio RJ",
           "Package": "Scopus",
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2154,28 +2270,22 @@
       "Channels": [
         {
           "Name": "Latina",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
+          "Package": "Harmonic",
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
         {
           "Name": "Latina",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
+          "Package": "Harmonic",
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
         {
           "Name": "Latina",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
+          "Package": "Harmonic",
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         }
@@ -2189,6 +2299,151 @@
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
+    },
+    {
+      "FrequencyMHz": 4127,
+      "Polarization": "V",
+      "SymbolRateKs": 1666,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "RPP_NACIONAL",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "NVO_TIEMPO",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RLA_ZONA",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "AQPA_CUSCO",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "STUDIO92",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "PUNO_ICA",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FELICIDAD",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "HYO_SELVA",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ROXIGENO",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FELAM-SOLAR",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RLAMEGA",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "MINKA_TX",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "PIUR_CHYO",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TRUJ_CAJA",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RCORAZON",
+          "Package": "GRUPORPP",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 4130,
@@ -2228,7 +2483,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4139,
+      "FrequencyMHz": 4138.2,
       "Polarization": "V",
       "SymbolRateKs": 12500,
       "Fec": "5/6",
@@ -2302,14 +2557,14 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "ASPEN Pinamar",
           "Package": null,
           "Languages": [],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2318,7 +2573,7 @@
           "Languages": [
             "esp"
           ],
-          "Type": "Radio",
+          "Type": "Unknown",
           "IsFta": false
         }
       ]
