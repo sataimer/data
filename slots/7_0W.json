@@ -2,12 +2,12 @@
   "SlotKey": "7.0W",
   "Transponders": [
     {
-      "FrequencyMHz": 10723.6,
+      "FrequencyMHz": 10719.1,
       "Polarization": "V",
-      "SymbolRateKs": 32114,
-      "Fec": "1/2",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -617,6 +617,15 @@
           "Name": "Vatican Radio",
           "Package": null,
           "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Hawa Dijlah",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
           "Type": "Unknown",
           "IsFta": true
         }
@@ -3106,6 +3115,15 @@
           "Package": "TDA",
           "Languages": [
             "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "EL BAHDJA",
+          "Package": "TDA",
+          "Languages": [
+            "ara"
           ],
           "Type": "Unknown",
           "IsFta": true

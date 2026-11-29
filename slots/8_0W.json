@@ -1146,6 +1146,15 @@
           "IsFta": true
         },
         {
+          "Name": "Al Baraka TV",
+          "Package": "MY TV",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Al Mahdi",
           "Package": "MY TV",
           "Languages": [
@@ -3067,9 +3076,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12534.9,
+      "FrequencyMHz": 12530.6,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3418,18 +3427,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12640,
+      "FrequencyMHz": 12637,
       "Polarization": "V",
-      "SymbolRateKs": 2255,
-      "Fec": "5/6",
+      "SymbolRateKs": 7700,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12643.8,
+      "FrequencyMHz": 12645.5,
       "Polarization": "V",
-      "SymbolRateKs": 4200,
+      "SymbolRateKs": 7091,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",

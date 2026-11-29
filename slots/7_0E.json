@@ -266,9 +266,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10984.3,
+      "FrequencyMHz": 10982.7,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9800,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -497,6 +497,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11141.2,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11145.4,
       "Polarization": "V",
       "SymbolRateKs": 5000,
@@ -536,9 +545,9 @@
       "FrequencyMHz": 11173.1,
       "Polarization": "V",
       "SymbolRateKs": 2899,
-      "Fec": "5/6",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -1014,15 +1023,6 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11579.51,
-      "Polarization": "H",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11579.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
@@ -1050,6 +1050,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11584.2,
+      "Polarization": "H",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11593.1,
       "Polarization": "V",
       "SymbolRateKs": 14400,
@@ -1059,18 +1068,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11596,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11597.5,
       "Polarization": "V",
       "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11602.2,
+      "Polarization": "H",
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1550,7 +1559,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12701.2,
+      "FrequencyMHz": 12701.8,
       "Polarization": "V",
       "SymbolRateKs": 5000,
       "Fec": "3/4",
@@ -1568,7 +1577,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12723.2,
+      "FrequencyMHz": 12722.9,
       "Polarization": "V",
       "SymbolRateKs": 2899,
       "Fec": "3/4",

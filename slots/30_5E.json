@@ -49,6 +49,52 @@
       ]
     },
     {
+      "FrequencyMHz": 10902.7,
+      "Polarization": "H",
+      "SymbolRateKs": 2600,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "RTD Djibouti",
+          "Package": "RTD Radio TV Djibouti",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RTD Radio",
+          "Package": "RTD Radio TV Djibouti",
+          "Languages": [
+            "som"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RTD Radio",
+          "Package": "RTD Radio TV Djibouti",
+          "Languages": [
+            "som"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RTD Radio",
+          "Package": "RTD Radio TV Djibouti",
+          "Languages": [
+            "som"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 10973.6,
       "Polarization": "V",
       "SymbolRateKs": 27500,
@@ -621,6 +667,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11739.5,
+      "Polarization": "V",
+      "SymbolRateKs": 31418,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {

@@ -466,9 +466,9 @@
       "FrequencyMHz": 11457.6,
       "Polarization": "V",
       "SymbolRateKs": 3810,
-      "Fec": "5/6",
+      "Fec": "2/3",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -631,9 +631,9 @@
       "FrequencyMHz": 11517.7,
       "Polarization": "V",
       "SymbolRateKs": 7069,
-      "Fec": "1/2",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1046,17 +1046,17 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11766,
-      "Polarization": "V",
+      "FrequencyMHz": 11766.4,
+      "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 11766.4,
-      "Polarization": "H",
+      "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -3241,11 +3241,9 @@
         {
           "Name": "K24",
           "Package": "Multichoice Africa",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Channel 44",

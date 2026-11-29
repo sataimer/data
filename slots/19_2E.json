@@ -4298,12 +4298,12 @@
       "Modulation": "QPSK",
       "Channels": [
         {
-          "Name": "FUT NOVA",
+          "Name": "Nova",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -4316,21 +4316,21 @@
           "IsFta": false
         },
         {
-          "Name": "FUT ORIG",
+          "Name": "Movistar\u002B Originales",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT AX",
+          "Name": "AXN Spain",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -4343,84 +4343,84 @@
           "IsFta": true
         },
         {
-          "Name": "FUT LA2",
+          "Name": "La 2",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT STAR",
+          "Name": "Movistar Star Wars",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT DRAM",
+          "Name": "Movistar Drama",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT DSN",
+          "Name": "Disney Channel Spain",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT ACC",
+          "Name": "Movistar Accion",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT NGW",
+          "Name": "NatGeo Wild Spain",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT IBER",
+          "Name": "Canal Iberalia",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT COMED",
+          "Name": "Movistar Comedia",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "FUT DOCU",
+          "Name": "Movistar\u002B Documentales",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         }
       ]
@@ -4432,6 +4432,15 @@
       "Fec": "5/6",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11428,
+      "Polarization": "H",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -4452,7 +4461,50 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "FUT M\u002B GOLF HD",
+          "Name": "Movistar Golf HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Caza y Pesca HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Movistar Deportes 1 HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Movistar Vamos 3 HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "M\u002B HITS HD.",
+          "Package": "Movistar\u002B",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "M\u002B CL\u00C1SICOS HD.",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
@@ -4461,62 +4513,12 @@
           "IsFta": false
         },
         {
-          "Name": "FUT CAZAyPESCA HD",
-          "Package": "Movistar\u002B",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT DEP",
-          "Package": "Movistar\u002B",
-          "Languages": [
-            "esp",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT M\u002BLCAMPEONES",
+          "Name": "Movistar\u002B Documentales HD",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT M\u002B VAMOS 3",
-          "Package": "Movistar\u002B",
-          "Languages": [
-            "esp",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT M\u002B HITS HD",
-          "Package": "Movistar\u002B",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT CLASIC",
-          "Package": "Movistar\u002B",
-          "Languages": [
-            "esp"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "FUT DOCU",
-          "Package": "Movistar\u002B",
-          "Languages": [],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         }
       ]
@@ -5110,9 +5112,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11599,
+      "FrequencyMHz": 11597.5,
       "Polarization": "V",
-      "SymbolRateKs": 4800,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",

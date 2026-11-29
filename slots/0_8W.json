@@ -1819,9 +1819,9 @@
       "FrequencyMHz": 10960,
       "Polarization": "V",
       "SymbolRateKs": 1363,
-      "Fec": "4/5",
+      "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1926,6 +1926,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11058.5,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "1/2",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11065,
       "Polarization": "H",
       "SymbolRateKs": 1500,
@@ -1958,7 +1967,7 @@
       "SymbolRateKs": 592,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -3588,7 +3597,7 @@
     {
       "FrequencyMHz": 11463.5,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -7013,6 +7022,15 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "Max4",
+          "Package": "Focus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "TV8.SK",
           "Package": "M7",
           "Languages": [
@@ -10324,10 +10342,10 @@
     {
       "FrequencyMHz": 12510.1,
       "Polarization": "V",
-      "SymbolRateKs": 2600,
-      "Fec": "4/5",
+      "SymbolRateKs": 3333,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -10364,36 +10382,7 @@
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "Film \u002B Czechia \u0026 Slovakia",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Spektrum SK HD",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze",
-            "hun"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "AMC Slovakia HD",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12540.8,
@@ -10429,110 +10418,7 @@
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "Auto Motor Sport",
-          "Package": "Telly",
-          "Languages": [
-            "cze",
-            "hun"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Travelxp",
-          "Package": "Telly",
-          "Languages": [
-            "cze",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "CNN International Europe",
-          "Package": "Telly",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Sport HD Slovakia",
-          "Package": "Telly",
-          "Languages": [
-            "slk"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV Barrandov",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Filmbox\u002B Emotion Czech",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Filmbox\u002B Comedy Czech",
-          "Package": "Focus SatTelly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "CANAL\u002B Action HD Slovakia",
-          "Package": "Telly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Lala TV",
-          "Package": "Telly",
-          "Languages": [
-            "slk",
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "CS Film",
-          "Package": "Telly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "\u00D2cko",
-          "Package": "Telly",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12611.7,

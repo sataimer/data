@@ -1076,9 +1076,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10827,
+      "FrequencyMHz": 10828.4,
       "Polarization": "H",
-      "SymbolRateKs": 9700,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1184,9 +1184,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10868.3,
+      "FrequencyMHz": 10866.8,
       "Polarization": "H",
-      "SymbolRateKs": 4938,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3188,9 +3188,9 @@
     {
       "FrequencyMHz": 11061.5,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -3243,25 +3243,25 @@
       "FrequencyMHz": 11082.3,
       "Polarization": "H",
       "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11087,
+      "FrequencyMHz": 11088.5,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11091.3,
+      "FrequencyMHz": 11095.8,
       "Polarization": "H",
-      "SymbolRateKs": 7120,
-      "Fec": "3/4",
+      "SymbolRateKs": 9876,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3271,6 +3271,15 @@
       "Polarization": "H",
       "SymbolRateKs": 9600,
       "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11107.8,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3998,11 +4007,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11213,
+      "FrequencyMHz": 11211.5,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
+      "SymbolRateKs": 9600,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -6361,9 +6370,9 @@
       ]
     },
     {
-      "FrequencyMHz": 11590.5,
+      "FrequencyMHz": 11590.4,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6406,9 +6415,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11609.6,
+      "FrequencyMHz": 11611.2,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6433,10 +6442,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11617.6,
+      "FrequencyMHz": 11617.5,
       "Polarization": "H",
-      "SymbolRateKs": 7120,
-      "Fec": "2/3",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6453,17 +6462,8 @@
     {
       "FrequencyMHz": 11623.2,
       "Polarization": "V",
-      "SymbolRateKs": 9600,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11627.3,
-      "Polarization": "H",
-      "SymbolRateKs": 4938,
-      "Fec": "3/4",
+      "SymbolRateKs": 9875,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6474,6 +6474,15 @@
       "SymbolRateKs": 8022,
       "Fec": "25/36",
       "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11630.3,
+      "Polarization": "H",
+      "SymbolRateKs": 9875,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -6496,10 +6505,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11635.1,
+      "FrequencyMHz": 11635.2,
       "Polarization": "V",
       "SymbolRateKs": 9875,
-      "Fec": "3/4",
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6532,9 +6541,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11654.3,
+      "FrequencyMHz": 11655.8,
       "Polarization": "H",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6809,7 +6818,7 @@
     {
       "FrequencyMHz": 11685.2,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -12115,11 +12124,10 @@
           "IsFta": false
         },
         {
-          "Name": "Guardie \u0026 Ladri Collection",
+          "Name": "Twilight Collection HD",
           "Package": "SkyItalia",
           "Languages": [
-            "ita",
-            "vo"
+            "ita"
           ],
           "Type": "TV",
           "IsFta": false
@@ -12422,6 +12430,15 @@
           "IsFta": true
         },
         {
+          "Name": "BogBlagTV",
+          "Package": "STN",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Sterk TV HD",
           "Package": "STN",
           "Languages": [],
@@ -12529,9 +12546,9 @@
       ]
     },
     {
-      "FrequencyMHz": 12525.4,
+      "FrequencyMHz": 12526.9,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9874,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -12759,7 +12776,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12600.76,
+      "FrequencyMHz": 12600.9,
       "Polarization": "V",
       "SymbolRateKs": 8500,
       "Fec": "7/9",

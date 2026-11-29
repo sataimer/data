@@ -2332,9 +2332,9 @@
       "FrequencyMHz": 4034.3,
       "Polarization": "V",
       "SymbolRateKs": 21600,
-      "Fec": "None",
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Sonic Nickelodeon",
@@ -4298,9 +4298,9 @@
       "FrequencyMHz": 11491.6,
       "Polarization": "V",
       "SymbolRateKs": 1000,
-      "Fec": "3/4",
+      "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -4352,9 +4352,9 @@
       "FrequencyMHz": 11529.4,
       "Polarization": "H",
       "SymbolRateKs": 3888,
-      "Fec": "2/3",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -4385,7 +4385,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11580.1,
+      "FrequencyMHz": 11580.4,
       "Polarization": "H",
       "SymbolRateKs": 8285,
       "Fec": "None",
@@ -4397,9 +4397,9 @@
       "FrequencyMHz": 11583.3,
       "Polarization": "V",
       "SymbolRateKs": 2498,
-      "Fec": "8/9",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {

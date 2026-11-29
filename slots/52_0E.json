@@ -2045,6 +2045,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11238.5,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11239.4,
       "Polarization": "H",
       "SymbolRateKs": 1100,
@@ -2341,9 +2350,11 @@
           "IsFta": true
         },
         {
-          "Name": "Persiana Rap",
+          "Name": "Persiana Beats",
           "Package": "Persiana Cast",
-          "Languages": [],
+          "Languages": [
+            "far"
+          ],
           "Type": "TV",
           "IsFta": true
         }

@@ -484,6 +484,15 @@
     },
     {
       "FrequencyMHz": 10935.5,
+      "Polarization": "H",
+      "SymbolRateKs": 23000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10935.5,
       "Polarization": "V",
       "SymbolRateKs": 23000,
       "Fec": "3/4",
@@ -1306,15 +1315,6 @@
           "IsFta": false
         },
         {
-          "Name": "Sanskar TV",
-          "Package": "Sky Digital",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Euronews English",
           "Package": "Sky Digital",
           "Languages": [
@@ -1334,15 +1334,6 @@
         },
         {
           "Name": "Cruise First TV  Daytime",
-          "Package": "Sky Digital",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Aastha TV International",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -1935,6 +1926,15 @@
         {
           "Name": "Legend",
           "Package": "Sky Digital",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Together",
+          "Package": "BSkyB",
           "Languages": [
             "eng"
           ],
@@ -3504,17 +3504,7 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "CNN International HD",
-          "Package": "Sky Digital",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 11685.5,
@@ -4124,7 +4114,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12090.2,
+      "FrequencyMHz": 12089.9,
       "Polarization": "V",
       "SymbolRateKs": 29500,
       "Fec": "8/9",
@@ -4395,7 +4385,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12109.7,
+      "FrequencyMHz": 12109.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4540,7 +4530,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12129.2,
+      "FrequencyMHz": 12128.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4739,7 +4729,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12148.7,
+      "FrequencyMHz": 12148.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -5366,7 +5356,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12226.7,
+      "FrequencyMHz": 12226.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -5484,7 +5474,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12246.2,
+      "FrequencyMHz": 12245.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -5548,7 +5538,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12265.7,
+      "FrequencyMHz": 12265.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -5746,7 +5736,7 @@
           "IsFta": false
         },
         {
-          "Name": "Chipmunks HD",
+          "Name": "Sky Spider-Man HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5770,7 +5760,7 @@
       "Polarization": "H",
       "SymbolRateKs": 31428,
       "Fec": "1/4",
-      "Standard": "DVB-S2",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -5821,7 +5811,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12363.2,
+      "FrequencyMHz": 12362.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",

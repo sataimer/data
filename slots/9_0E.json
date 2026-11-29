@@ -2810,9 +2810,9 @@
       "FrequencyMHz": 12149.4,
       "Polarization": "V",
       "SymbolRateKs": 31400,
-      "Fec": "2/3",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Rete 4 HD",
@@ -3224,12 +3224,12 @@
           "IsFta": false
         },
         {
-          "Name": "Pop Up HD",
+          "Name": "MagentaCinemaChristmas",
           "Package": "Cosmote",
           "Languages": [
-            "gre"
+            "eng"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
