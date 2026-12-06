@@ -2987,6 +2987,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11029.9,
+      "Polarization": "H",
+      "SymbolRateKs": 327,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11032.3,
       "Polarization": "H",
       "SymbolRateKs": 1600,
@@ -3053,7 +3062,7 @@
       "FrequencyMHz": 11281.7,
       "Polarization": "H",
       "SymbolRateKs": 20833,
-      "Fec": "2/3",
+      "Fec": "4/5",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
       "Channels": []
@@ -3062,9 +3071,9 @@
       "FrequencyMHz": 11320.7,
       "Polarization": "H",
       "SymbolRateKs": 10476,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -3643,17 +3652,7 @@
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Al Ahad HD",
-          "Package": "Service Provider",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 11695,
@@ -3908,8 +3907,8 @@
     {
       "FrequencyMHz": 12729.4,
       "Polarization": "H",
-      "SymbolRateKs": 5000,
-      "Fec": "3/5",
+      "SymbolRateKs": 4800,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []

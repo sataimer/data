@@ -117,6 +117,13 @@
           "IsFta": true
         },
         {
+          "Name": "New Drama",
+          "Package": "ViewMedia",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "Libya Ahrar HD  Not permanent",
           "Package": "ViewMedia",
           "Languages": [
@@ -138,6 +145,13 @@
           "Languages": [
             "ara"
           ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "New Drama 2",
+          "Package": "ViewMedia",
+          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },
@@ -2832,6 +2846,15 @@
           "IsFta": true
         },
         {
+          "Name": "Imam Reza TV HD",
+          "Package": null,
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Al Maaref",
           "Package": null,
           "Languages": [
@@ -4247,6 +4270,15 @@
       "Modulation": "QPSK",
       "Channels": [
         {
+          "Name": "AlHayat HD",
+          "Package": "Nilesat",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "On  E HD",
           "Package": "NILESAT",
           "Languages": [
@@ -4256,10 +4288,31 @@
           "IsFta": true
         },
         {
-          "Name": "Test",
+          "Name": "Extra News HD",
           "Package": "NILESAT",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "CBC Sofra",
+          "Package": "NILESAT",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "CBC Drama",
+          "Package": "NILESAT",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -5652,7 +5705,34 @@
           "IsFta": true
         },
         {
+          "Name": "Al Qahera News",
+          "Package": "Nilesat",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "DMC Masraheyat",
+          "Package": "Nilesat",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "AlHayah Alaan",
+          "Package": "Nilesat",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Alhayat We Alnas",
           "Package": "Nilesat",
           "Languages": [
             "ara"
@@ -6426,15 +6506,6 @@
           "IsFta": true
         },
         {
-          "Name": "Alhayat We Alnas",
-          "Package": "NILESAT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "AlHayat HD",
           "Package": "NILESAT",
           "Languages": [
@@ -6448,15 +6519,6 @@
           "Package": "NILESAT",
           "Languages": [],
           "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "AlHayat Sport",
-          "Package": "NILESAT",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6481,13 +6543,6 @@
           "Languages": [
             "ara"
           ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Al Hayat Alan",
-          "Package": "Nilesat",
-          "Languages": [],
           "Type": "TV",
           "IsFta": true
         },

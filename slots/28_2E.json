@@ -907,15 +907,6 @@
           "IsFta": false
         },
         {
-          "Name": "Faith Channel",
-          "Package": "Sky Digital",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Aaj Tak UK",
           "Package": "Sky Digital",
           "Languages": [
@@ -1098,7 +1089,7 @@
           "IsFta": false
         },
         {
-          "Name": "Nick Sponge Bob",
+          "Name": "Nick Toons",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -1170,7 +1161,7 @@
           "IsFta": false
         },
         {
-          "Name": "Nick Jr Peppa",
+          "Name": "Nick Jr Too",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -1571,7 +1562,7 @@
           "IsFta": true
         },
         {
-          "Name": "Nick Jr Peppa Ireland",
+          "Name": "Nick Jr Too Ireland",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -1589,7 +1580,7 @@
           "IsFta": false
         },
         {
-          "Name": "Nick Sponge Bob Ireland",
+          "Name": "Nick Toons Ireland",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5655,7 +5646,7 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Sky Modern Greats HD",
+          "Name": "Sky Favourites HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5700,7 +5691,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Action HD",
+          "Name": "Sky Transformers HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5736,7 +5727,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Spider-Man HD",
+          "Name": "Sky Animation HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -6130,8 +6121,8 @@
     {
       "FrequencyMHz": 12510.5,
       "Polarization": "H",
-      "SymbolRateKs": 15000,
-      "Fec": "3/4",
+      "SymbolRateKs": 14250,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6139,8 +6130,8 @@
     {
       "FrequencyMHz": 12510.8,
       "Polarization": "H",
-      "SymbolRateKs": 14400,
-      "Fec": "3/4",
+      "SymbolRateKs": 15000,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6344,9 +6335,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12624.2,
+      "FrequencyMHz": 12625.7,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6362,19 +6353,19 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12631.5,
-      "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "FrequencyMHz": 12632.3,
+      "Polarization": "H",
+      "SymbolRateKs": 23000,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12632.3,
-      "Polarization": "H",
-      "SymbolRateKs": 23000,
-      "Fec": "2/3",
+      "FrequencyMHz": 12632.9,
+      "Polarization": "V",
+      "SymbolRateKs": 9600,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6497,7 +6488,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12704,
+      "FrequencyMHz": 12703.9,
       "Polarization": "V",
       "SymbolRateKs": 9600,
       "Fec": "3/4",

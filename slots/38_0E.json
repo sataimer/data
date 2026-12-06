@@ -733,6 +733,25 @@
       ]
     },
     {
+      "FrequencyMHz": 3990.1,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Mehran TV",
+          "Package": "MEHRAN TELEVISION",
+          "Languages": [
+            "urd"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 3992,
       "Polarization": "H",
       "SymbolRateKs": 2900,

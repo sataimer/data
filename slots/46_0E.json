@@ -361,7 +361,26 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Salt TV",
+          "Package": "SALT TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "SALT RADIO UGANDA",
+          "Package": "SALT TV",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 3843.1,
@@ -559,6 +578,24 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3903.7,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3934.8,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1182,7 +1219,17 @@
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "HOS TV",
+          "Package": "Harmonic",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 4136.8,
@@ -1608,7 +1655,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 4180.4,
+      "FrequencyMHz": 4180.3,
       "Polarization": "V",
       "SymbolRateKs": 16325,
       "Fec": "3/4",

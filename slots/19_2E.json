@@ -721,6 +721,24 @@
           "IsFta": true
         },
         {
+          "Name": "Canal Sur Andalucia",
+          "Package": "CANAL \u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Canal 24 Horas",
+          "Package": "24H",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "PORTADA",
           "Package": "DIGITAL\u002B",
           "Languages": [
@@ -2518,6 +2536,15 @@
           "IsFta": true
         },
         {
+          "Name": "Euronews German",
+          "Package": "TSA",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "NAIZ irratia",
           "Package": "TSA",
           "Languages": [
@@ -3215,9 +3242,9 @@
       ]
     },
     {
-      "FrequencyMHz": 11207.8,
+      "FrequencyMHz": 11209.2,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3227,6 +3254,15 @@
       "FrequencyMHz": 11221.2,
       "Polarization": "H",
       "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11224.2,
+      "Polarization": "H",
+      "SymbolRateKs": 4940,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4426,6 +4462,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11413.7,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11420.75,
       "Polarization": "H",
       "SymbolRateKs": 22000,
@@ -4592,6 +4637,24 @@
             "ger"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "SAT.1 HD Austria",
+          "Package": "Canal DigitaalSky Deutschland",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ProSieben HD Austria",
+          "Package": "Canal DigitaalSky Deutschland",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5014,8 +5077,8 @@
     {
       "FrequencyMHz": 11567.5,
       "Polarization": "V",
-      "SymbolRateKs": 17000,
-      "Fec": "5/6",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -5103,9 +5166,9 @@
       ]
     },
     {
-      "FrequencyMHz": 11588.5,
+      "FrequencyMHz": 11590,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5202,7 +5265,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11653.5,
+      "FrequencyMHz": 11655.3,
       "Polarization": "V",
       "SymbolRateKs": 3600,
       "Fec": "3/4",
@@ -5810,6 +5873,16 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "France 3 Alpes",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "NRJ Hits",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -5895,6 +5968,33 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "RFM",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "CHERIE FM",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIO NOTRE DAME",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -5914,132 +6014,7 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "BFM TV HD",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 7",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 8",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 9",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RMC Story",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "L\u00B4Equipe TV",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Grand Ecran",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Aquitaine",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 10",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Box Office UHD",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 6",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Arte HD",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "eng",
-            "qad",
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Gulli HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSatTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 11915.2,
@@ -6159,6 +6134,61 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "L\u00B4Equipe TV",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "BFM TV HD",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RMC Story",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Live 5",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Live 6",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Live 7",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "MTV HD France",
           "Package": "AustriasatCanal\u002B FranceTeleSat",
           "Languages": [
@@ -6186,26 +6216,6 @@
           "IsFta": false
         },
         {
-          "Name": "France 3 Paris Ile-de-France",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Poitou-Charentes",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Canal\u002B Promo",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -6220,36 +6230,6 @@
           "Package": "Canal\u002B France",
           "Languages": [
             "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Champagne-Ardennes",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Haute-Normandie",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Alsace",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
           ],
           "Type": "TV",
           "IsFta": false
@@ -6303,36 +6283,6 @@
           "IsFta": false
         },
         {
-          "Name": "France 3 Alpes",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Limousin",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Lorraine",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Novo 19",
           "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
@@ -6342,33 +6292,31 @@
           "IsFta": false
         },
         {
-          "Name": "France 3 Nouvelle Aquitaine",
-          "Package": "Canal\u002B FranceTNTSAT",
+          "Name": "NOVA",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
-          "Type": "TV",
-          "IsFta": false
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
-          "Name": "France 3 Orl\u00E9ans",
-          "Package": "Canal\u002B FranceTNTSAT",
+          "Name": "RADIO FG",
+          "Package": "CSAT",
           "Languages": [
-            "fra",
-            "qad"
+            "fra"
           ],
-          "Type": "TV",
-          "IsFta": false
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
-          "Name": "France 3 Nice",
-          "Package": "Canal\u002B FranceTNTSAT",
+          "Name": "CONTACT FM",
+          "Package": "CSAT",
           "Languages": [
-            "fra",
-            "qad"
+            "fra"
           ],
-          "Type": "TV",
-          "IsFta": false
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "DATASYSTEM",
@@ -6756,6 +6704,24 @@
           "IsFta": false
         },
         {
+          "Name": "EUROPE 2",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "SKYROCK",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "DATASYSTEM",
           "Package": "Canal\u002B France",
           "Languages": [],
@@ -7005,13 +6971,6 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
-        },
-        {
-          "Name": "MM2 SVC3",
-          "Package": "SES",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
         }
       ]
     },
@@ -7024,6 +6983,137 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "France 3 Nord Pas-de-Calais",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Orl\u00E9ans",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Aquitaine",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Limousin",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Novelas\u002B",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Dorcel XXX HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RFM TV HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TV Breizh HD",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Plan\u00E8te\u002B A\u0026E HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Piwi\u002B HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Plan\u00E8te\u002B C.I. HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Melody HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Nickelodeon HD France",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Live 4",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "France 3 Provence-Alpes",
           "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
@@ -7035,15 +7125,6 @@
         {
           "Name": "Eurosport 2 HD",
           "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Plan\u00E8te\u002B C.I. HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
           "Languages": [
             "fra"
           ],
@@ -7079,95 +7160,31 @@
           "IsFta": false
         },
         {
-          "Name": "Melody HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Nickelodeon HD France",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Dorcel XXX HD",
-          "Package": "AustriasatCanal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Dorcel TV HD",
-          "Package": "AustriasatCanal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 5",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Live 4",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Piwi\u002B HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RFM TV HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV BREIZH",
-          "Package": "Canal\u002B France",
+          "Name": "NOSTALGIE",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
           "Type": "Unknown",
-          "IsFta": false
+          "IsFta": true
         },
         {
-          "Name": "Plan\u00E8te\u002B A\u0026E HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSat",
+          "Name": "JAZZ RADIO",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
-          "Type": "TV",
-          "IsFta": false
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "NRJ",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "DATASYSTEM",
@@ -7527,14 +7544,31 @@
           "IsFta": false
         },
         {
-          "Name": "France 3 Nord Pas-de-Calais",
-          "Package": "Canal\u002B FranceTNTSAT",
+          "Name": "RIRE \u0026 CHANSONS",
+          "Package": "CSAT",
           "Languages": [
-            "fra",
-            "qad"
+            "fra"
           ],
-          "Type": "TV",
-          "IsFta": false
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "SUD RADIO",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "TSF JAZZ",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "DATASYSTEM",
@@ -7681,6 +7715,16 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "Canal\u002B Grand Ecran",
+          "Package": "CSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "T18",
           "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
@@ -7720,15 +7764,6 @@
           "IsFta": false
         },
         {
-          "Name": "France 3 Caen",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "France 5 HD",
           "Package": "AustriasatCanal\u002B FranceTeleSatTNTSAT",
           "Languages": [
@@ -7751,15 +7786,6 @@
         {
           "Name": "Infosport\u002B HD",
           "Package": "AustriasatCanal\u002B FranceTeleSat",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "France 3 Nantes",
-          "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
             "fra"
           ],
@@ -7803,6 +7829,33 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "ICI",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RFI INTERNAT",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "EUROPE 1",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "DATASYSTEM",
@@ -7936,15 +7989,6 @@
           ],
           "Type": "Unknown",
           "IsFta": false
-        },
-        {
-          "Name": "MM5-SVC5",
-          "Package": "SES",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
         }
       ]
     },
@@ -7957,10 +8001,28 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Automoto La Chaine",
+          "Name": "Animaux HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Action HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RTL 9 HD",
           "Package": "Canal\u002B France",
           "Languages": [
-            "tur",
             "fra"
           ],
           "Type": "TV",
@@ -7968,7 +8030,17 @@
         },
         {
           "Name": "AB 1",
-          "Package": "Canal\u002B France",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Chasse et P\u00EAche",
+          "Package": "Canal DigitaalCanal\u002B France",
           "Languages": [
             "fra"
           ],
@@ -7976,7 +8048,110 @@
           "IsFta": false
         },
         {
-          "Name": "Animaux HD",
+          "Name": "Seasons HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Histoire HD",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal J HD",
+          "Package": "Canal Digitaal",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "BeIN Sport Max 7",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "BeIN Sport Max 8",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "BeIN Sport Max 9",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "T\u00E9va HD",
+          "Package": "Canal\u002B France",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Union TV",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Haute-Normandie",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "F3 CHAMP ARDENNE",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Lorraine",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Automoto La Chaine",
           "Package": "Canal\u002B France",
           "Languages": [
             "fra"
@@ -7986,7 +8161,7 @@
         },
         {
           "Name": "Toute l\u00B4Histoire",
-          "Package": "Canal\u002B France",
+          "Package": "Canal Digitaal",
           "Languages": [
             "fra"
           ],
@@ -7994,8 +8169,8 @@
           "IsFta": false
         },
         {
-          "Name": "Seasons HD",
-          "Package": "AustriasatCanal\u002B France",
+          "Name": "BeIN Sport Max 10",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
@@ -8003,18 +8178,8 @@
           "IsFta": false
         },
         {
-          "Name": "Action HD",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RTL 9",
-          "Package": "Canal\u002B France",
+          "Name": "Canal Evenement Metropole",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
@@ -8022,85 +8187,19 @@
           "IsFta": false
         },
         {
-          "Name": "Chasse et P\u00EAche",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Histoire",
-          "Package": "Bis",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal J HD",
-          "Package": "AustriasatTeleSat",
+          "Name": "Dorcel TV",
+          "Package": "Canal Digitaal",
           "Languages": [
             "fra"
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "6ter",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Franceinfo: HD",
-          "Package": "AustriasatCanal\u002B FranceTeleSatTNTSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TF1 S\u00E9ries Films",
-          "Package": "Canal\u002B FranceTNTSAT",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "SUD RADIO",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
         },
         {
           "Name": "BBCW SERVICE",
           "Package": null,
           "Languages": [
             "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIO MELODY",
-          "Package": null,
-          "Languages": [
-            "fra"
           ],
           "Type": "Unknown",
           "IsFta": true
@@ -8115,70 +8214,7 @@
           "IsFta": true
         },
         {
-          "Name": "FIP",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "FRANCE INFO",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "FRANCE INTER",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "FRANCE CULTURE",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "FRANCE BLEU",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RFI INTERNATIONAL",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
           "Name": "RADIO CLASSIQUE",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "EUROPE 1",
           "Package": null,
           "Languages": [
             "fra"
@@ -8232,15 +8268,6 @@
           "IsFta": true
         },
         {
-          "Name": "CONTACT FM",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
           "Name": "NOSTALGIE",
           "Package": null,
           "Languages": [
@@ -8259,34 +8286,7 @@
           "IsFta": true
         },
         {
-          "Name": "RFM",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "EUROPE 2",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
           "Name": "CHERIE FM",
-          "Package": null,
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "SKYROCK",
           "Package": null,
           "Languages": [
             "fra"
@@ -8474,6 +8474,16 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "France 3 Alsace",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "BeIN Sport Max 4",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -8501,8 +8511,8 @@
           "IsFta": false
         },
         {
-          "Name": "BeIN Sport Max 7",
-          "Package": "Canal\u002B France",
+          "Name": "France 3 Nouvelle Aquitaine",
+          "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
             "fra"
           ],
@@ -8510,28 +8520,31 @@
           "IsFta": false
         },
         {
-          "Name": "BeIN Sport Max 8",
-          "Package": "Canal\u002B France",
+          "Name": "France 3 Nice",
+          "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
-            "fra"
+            "fra",
+            "qad"
           ],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "BeIN Sport Max 9",
-          "Package": "Canal\u002B France",
+          "Name": "France 3 Caen",
+          "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
-            "fra"
+            "fra",
+            "qad"
           ],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "BeIN Sport Max 10",
-          "Package": "Canal\u002B France",
+          "Name": "TF1 S\u00E9ries Films",
+          "Package": "Canal\u002B FranceTNTSAT",
           "Languages": [
-            "fra"
+            "fra",
+            "qad"
           ],
           "Type": "TV",
           "IsFta": false
@@ -8582,17 +8595,29 @@
           "IsFta": false
         },
         {
-          "Name": "Union TV",
-          "Package": "Canal\u002B France",
+          "Name": "Gulli HD",
+          "Package": "Canal DigitaalCanal\u002B FranceTNTSAT",
           "Languages": [
-            "fra"
+            "fra",
+            "qad"
           ],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Novelas TV",
-          "Package": "Canal\u002B France",
+          "Name": "Arte HD",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad",
+            "ger"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Canal\u002B Live 10",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
@@ -8609,6 +8634,15 @@
           "IsFta": false
         },
         {
+          "Name": "Franceinfo: HD",
+          "Package": "Canal DigitaalCanal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Canal\u002B Live 3",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -8616,6 +8650,33 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "FIP",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FRANCE INFO",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FRANCE INTER",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "MOSAIQUE",
@@ -8765,7 +8826,43 @@
           "IsFta": true
         },
         {
+          "Name": "Pink X HD",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "AUDIO PRIMO",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "BEUR FM",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "FRANCE CULTURE",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "MELODY",
           "Package": "CSAT",
           "Languages": [
             "fra"
@@ -9235,6 +9332,16 @@
           "IsFta": true
         },
         {
+          "Name": "6ter",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Polar\u002B",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -9290,18 +9397,8 @@
           "IsFta": false
         },
         {
-          "Name": "T\u00E9va HD",
-          "Package": "Canal\u002B France",
-          "Languages": [
-            "fra",
-            "qad"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Pink X HD",
-          "Package": "Canal\u002B France",
+          "Name": "Canal\u002B Live 8",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
@@ -9309,8 +9406,8 @@
           "IsFta": false
         },
         {
-          "Name": "Canal Evenement Metropole",
-          "Package": "Canal\u002B France",
+          "Name": "Canal\u002B Live 9",
+          "Package": "CSAT",
           "Languages": [
             "fra"
           ],
@@ -9336,6 +9433,16 @@
           "IsFta": false
         },
         {
+          "Name": "France 3 Poitou-Charentes",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Europe 1 TV",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -9343,6 +9450,26 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "France 3 Paris Ile-de-France",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "France 3 Nantes",
+          "Package": "Canal\u002B FranceTNTSAT",
+          "Languages": [
+            "fra",
+            "qad"
+          ],
+          "Type": "TV",
+          "IsFta": false
         },
         {
           "Name": "RMC Sport 1 HD",

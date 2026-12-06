@@ -200,12 +200,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10979.1,
+      "FrequencyMHz": 10980,
       "Polarization": "V",
       "SymbolRateKs": 7610,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Fec": "3/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -215,6 +215,15 @@
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11028.7,
+      "Polarization": "V",
+      "SymbolRateKs": 6000,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -685,7 +694,7 @@
           "IsFta": false
         },
         {
-          "Name": "\u0412 \u0433\u043E\u0441\u0442\u044F\u0445 \u0443 \u0441\u043A\u0430\u0437\u043A\u0438",
+          "Name": "\u0423 \u0441\u043A\u0430\u0437\u043A\u0438",
           "Package": "Belintersat",
           "Languages": [
             "rus"
@@ -1048,10 +1057,10 @@
     {
       "FrequencyMHz": 11423.9,
       "Polarization": "H",
-      "SymbolRateKs": 700,
-      "Fec": "3/4",
+      "SymbolRateKs": 600,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1078,13 +1087,13 @@
       "SymbolRateKs": 600,
       "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 11427.7,
       "Polarization": "H",
-      "SymbolRateKs": 900,
+      "SymbolRateKs": 600,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",

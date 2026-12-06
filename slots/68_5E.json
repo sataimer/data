@@ -610,11 +610,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3828,
+      "FrequencyMHz": 3827.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
+      "Fec": "2/3",
+      "Standard": "DVB-S",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -849,9 +849,9 @@
       "FrequencyMHz": 3850.3,
       "Polarization": "V",
       "SymbolRateKs": 14400,
-      "Fec": "None",
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Colors Marathi HD",
@@ -1035,11 +1035,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3886.7,
+      "FrequencyMHz": 3885,
       "Polarization": "V",
-      "SymbolRateKs": 1954,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": [
         {
@@ -1484,6 +1484,78 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "Peppers",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Total TV",
+          "Package": "Indo teleports",
+          "Languages": [
+            "hin"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Maha Punjabi",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "BRK News",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Chardikla Time TV",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Enterr10 Bangla",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ID TV",
+          "Package": "Indo Teleport",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "ID Times",
+          "Package": "Indo teleports",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1857,6 +1929,132 @@
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "SHALOM TV",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Jeevan TV",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "MEDIA ONE",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "KAUMUDY",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "POWER VISION",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "SATHIYAM TV",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Harvest Tv 24x7 Chri",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "SAFARI",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "R Kannada",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Valicham Plus",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Studio One \u002B",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Vertent SamacharPlus",
+          "Package": "PMSL",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Reporter Tv",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "God Tv",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "And TV HD",
           "Package": "ZEE NETWORK",
@@ -2885,10 +3083,10 @@
       ]
     },
     {
-      "FrequencyMHz": 4083,
+      "FrequencyMHz": 4084.3,
       "Polarization": "V",
-      "SymbolRateKs": 3550,
-      "Fec": "3/4",
+      "SymbolRateKs": 14149,
+      "Fec": "7/8",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": [
@@ -4025,7 +4223,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10955.8,
+      "FrequencyMHz": 10956.1,
       "Polarization": "V",
       "SymbolRateKs": 3792,
       "Fec": "1/4",
@@ -4034,10 +4232,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10963.8,
+      "FrequencyMHz": 10964.1,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "13/18",
+      "Fec": "3/4",
       "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
@@ -4055,7 +4253,7 @@
       "FrequencyMHz": 10972,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "2/3",
+      "Fec": "25/36",
       "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
@@ -4064,7 +4262,16 @@
       "FrequencyMHz": 10975.8,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "5/6",
+      "Fec": "4/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10986.4,
+      "Polarization": "V",
+      "SymbolRateKs": 750,
+      "Fec": "11/45",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
@@ -4126,7 +4333,7 @@
     {
       "FrequencyMHz": 11051,
       "Polarization": "H",
-      "SymbolRateKs": 28000,
+      "SymbolRateKs": 25000,
       "Fec": "5/9",
       "Standard": "DVB-S2X",
       "Modulation": "AUTO",
@@ -4169,7 +4376,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11100.9,
+      "FrequencyMHz": 11101.2,
       "Polarization": "H",
       "SymbolRateKs": 6338,
       "Fec": "None",
@@ -4187,7 +4394,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11123.6,
+      "FrequencyMHz": 11119.8,
+      "Polarization": "H",
+      "SymbolRateKs": 3750,
+      "Fec": "9/20",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11123.9,
       "Polarization": "H",
       "SymbolRateKs": 3750,
       "Fec": "2/3",
@@ -4232,7 +4448,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11138.6,
+      "FrequencyMHz": 11138.9,
       "Polarization": "H",
       "SymbolRateKs": 3461,
       "Fec": "5/9",
@@ -4250,7 +4466,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11463,
+      "FrequencyMHz": 11463.3,
       "Polarization": "H",
       "SymbolRateKs": 10580,
       "Fec": "1/2",
@@ -4349,8 +4565,8 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11529.4,
-      "Polarization": "H",
+      "FrequencyMHz": 11529.6,
+      "Polarization": "V",
       "SymbolRateKs": 3888,
       "Fec": "1/4",
       "Standard": "DVB-S2",
@@ -4358,12 +4574,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11529.6,
-      "Polarization": "V",
+      "FrequencyMHz": 11529.7,
+      "Polarization": "H",
       "SymbolRateKs": 3888,
-      "Fec": "1/4",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -4394,7 +4610,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11583.3,
+      "FrequencyMHz": 11583.6,
       "Polarization": "V",
       "SymbolRateKs": 2498,
       "Fec": "1/4",
@@ -4436,6 +4652,15 @@
       "Fec": "1/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11662.3,
+      "Polarization": "H",
+      "SymbolRateKs": 7931,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -5605,7 +5830,7 @@
     {
       "FrequencyMHz": 12722.2,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
+      "SymbolRateKs": 29999,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",

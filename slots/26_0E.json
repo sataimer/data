@@ -1120,6 +1120,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11155.6,
+      "Polarization": "V",
+      "SymbolRateKs": 4400,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11181.3,
       "Polarization": "V",
       "SymbolRateKs": 52473,
@@ -1791,12 +1800,12 @@
       ]
     },
     {
-      "FrequencyMHz": 11720.5,
+      "FrequencyMHz": 11721,
       "Polarization": "H",
-      "SymbolRateKs": 31428,
-      "Fec": "1/4",
-      "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 31748,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -2022,6 +2031,106 @@
             "ara"
           ],
           "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 11823.9,
+      "Polarization": "V",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Sharjah HD",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharjah Sport HD",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharjah Sport 2 HD",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharqiya from Kalba HD",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Al Wousta from Al Dhaid HD",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharjah Quran TV",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharjah Radio",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Sharjah Quran",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Pulse95 SHJ",
+          "Package": "SBA",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "WATAR SHJ",
+          "Package": "SBA",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2705,6 +2814,13 @@
           "IsFta": true
         },
         {
+          "Name": "Asharq Radio Bloomberg",
+          "Package": null,
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Thmanayh.1",
           "Package": "Asharq Bloomberg",
           "Languages": [
@@ -2729,15 +2845,6 @@
             "ara"
           ],
           "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Asharq Radio Bloomberg",
-          "Package": "Asharq Bloomberg",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -2997,7 +3104,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11976.8,
+      "FrequencyMHz": 11977.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3372,11 +3479,65 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 12042.8,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12043.5,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12044.3,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12045.8,
+      "Polarization": "H",
+      "SymbolRateKs": 500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12046.8,
       "Polarization": "H",
       "SymbolRateKs": 500,
       "Fec": "3/4",
       "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12048.3,
+      "Polarization": "H",
+      "SymbolRateKs": 333,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12049.3,
+      "Polarization": "H",
+      "SymbolRateKs": 250,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -3532,7 +3693,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12072.7,
+      "FrequencyMHz": 12073.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4140,7 +4301,68 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Thmanyah 4",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 5",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 6",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 7",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 8",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 4K",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 12227.1,
@@ -5610,7 +5832,7 @@
           "IsFta": false
         },
         {
-          "Name": "Almajd General",
+          "Name": "Almajd Zaman HD",
           "Package": "ALMAJD",
           "Languages": [
             "ara"
@@ -5619,46 +5841,40 @@
           "IsFta": true
         },
         {
-          "Name": "Almajd Kids",
+          "Name": "Majd Zaman HD",
           "Package": "ALMAJD",
           "Languages": [
             "ara"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
-          "Name": "Almajd 10 SD",
+          "Name": "Test",
           "Package": "ALMAJD",
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "Roda Channel",
+          "Name": "Test",
           "Package": "ALMAJD",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "Fakir wa Ela\u00B4ab",
+          "Name": "Test",
           "Package": "ALMAJD",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
-          "Name": "Masat Al Majd",
+          "Name": "Test",
           "Package": "ALMAJD",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -5669,7 +5885,21 @@
           "IsFta": false
         },
         {
+          "Name": "MDATA",
+          "Package": "OLA",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "Data",
+          "Package": "OLA",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Almajd OTA 09",
           "Package": "OLA",
           "Languages": [],
           "Type": "Unknown",
@@ -6835,6 +7065,15 @@
       ]
     },
     {
+      "FrequencyMHz": 12568.9,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12577.9,
       "Polarization": "H",
       "SymbolRateKs": 3330,
@@ -6854,10 +7093,10 @@
       ]
     },
     {
-      "FrequencyMHz": 12592.4,
+      "FrequencyMHz": 12594.4,
       "Polarization": "H",
-      "SymbolRateKs": 3046,
-      "Fec": "2/3",
+      "SymbolRateKs": 4146,
+      "Fec": "7/8",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": []
@@ -6874,8 +7113,8 @@
     {
       "FrequencyMHz": 12610.6,
       "Polarization": "H",
-      "SymbolRateKs": 6067,
-      "Fec": "1/2",
+      "SymbolRateKs": 6361,
+      "Fec": "5/6",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": []
@@ -6899,10 +7138,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12628.9,
+      "FrequencyMHz": 12628.2,
       "Polarization": "V",
-      "SymbolRateKs": 3500,
-      "Fec": "7/8",
+      "SymbolRateKs": 3600,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -7173,10 +7412,10 @@
     {
       "FrequencyMHz": 12727.7,
       "Polarization": "V",
-      "SymbolRateKs": 11801,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "SymbolRateKs": 5000,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

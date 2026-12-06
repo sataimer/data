@@ -31,8 +31,8 @@
     {
       "FrequencyMHz": 10962,
       "Polarization": "V",
-      "SymbolRateKs": 2500,
-      "Fec": "5/6",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -47,10 +47,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10967.3,
+      "FrequencyMHz": 10968.5,
       "Polarization": "V",
-      "SymbolRateKs": 7917,
-      "Fec": "5/6",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -191,9 +191,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11052,
+      "FrequencyMHz": 11050.5,
       "Polarization": "V",
-      "SymbolRateKs": 4100,
+      "SymbolRateKs": 7500,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -479,6 +479,15 @@
         },
         {
           "Name": "Meltem TV",
+          "Package": "TURKSAT",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Ekot\u00FCrk HD",
           "Package": "TURKSAT",
           "Languages": [
             "tur"
@@ -1417,6 +1426,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11425,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11425.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
@@ -2106,9 +2124,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11646.5,
+      "FrequencyMHz": 11648,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 10000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",

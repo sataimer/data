@@ -138,6 +138,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11180.6,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11220.9,
       "Polarization": "H",
       "SymbolRateKs": 30000,
@@ -468,7 +477,7 @@
       "SymbolRateKs": 3810,
       "Fec": "2/3",
       "Standard": "DVB-S2X",
-      "Modulation": "8PSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -631,9 +640,9 @@
       "FrequencyMHz": 11517.7,
       "Polarization": "V",
       "SymbolRateKs": 7069,
-      "Fec": "2/3",
+      "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1745,7 +1754,143 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "AMShwHD",
+          "Package": "MCA",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "PremLHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Lliga HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max1PHD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max2PHD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max1 HD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max2 HD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BLITZHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BLTZPHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "BlitzHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "EXTRAP HD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ExtraHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max3 HD",
+          "Package": "MCK",
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "EXTRAHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "MNetWHD",
+          "Package": "MCK",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 12188,
@@ -3131,6 +3276,13 @@
           "IsFta": false
         },
         {
+          "Name": "NSW",
+          "Package": "Multichoice Africa",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "ABOL HD",
           "Package": "MCK",
           "Languages": [
@@ -3282,10 +3434,12 @@
           "IsFta": false
         },
         {
-          "Name": "Silverbird TV",
+          "Name": "WL7",
           "Package": "Multichoice Africa",
-          "Languages": [],
-          "Type": "TV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -4018,6 +4172,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12731.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

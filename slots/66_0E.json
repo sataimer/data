@@ -391,7 +391,7 @@
       "SymbolRateKs": 30000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Raj TV",
@@ -1401,21 +1401,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10973.8,
+      "FrequencyMHz": 10974.1,
       "Polarization": "H",
       "SymbolRateKs": 4279,
-      "Fec": "1/2",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 10981.5,
       "Polarization": "V",
       "SymbolRateKs": 37500,
-      "Fec": "3/5",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1573,7 +1573,7 @@
       "Polarization": "V",
       "SymbolRateKs": 3600,
       "Fec": "None",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "AUTO",
       "Channels": []
     },
@@ -1617,7 +1617,7 @@
       "FrequencyMHz": 11052.7,
       "Polarization": "H",
       "SymbolRateKs": 6800,
-      "Fec": "8/9",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
       "Channels": []
@@ -1762,9 +1762,9 @@
       "FrequencyMHz": 11180.5,
       "Polarization": "H",
       "SymbolRateKs": 3350,
-      "Fec": "9/10",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -1804,16 +1804,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11553.3,
+      "FrequencyMHz": 11553.4,
       "Polarization": "H",
       "SymbolRateKs": 27599,
       "Fec": "None",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "AUTO",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11554.8,
+      "FrequencyMHz": 11555.1,
       "Polarization": "V",
       "SymbolRateKs": 11219,
       "Fec": "1/4",

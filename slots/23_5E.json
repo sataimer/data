@@ -2,6 +2,15 @@
   "SlotKey": "23.5E",
   "Transponders": [
     {
+      "FrequencyMHz": 11030.7,
+      "Polarization": "V",
+      "SymbolRateKs": 800,
+      "Fec": "3/4",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11306.2,
       "Polarization": "V",
       "SymbolRateKs": 27500,
@@ -2390,6 +2399,13 @@
           "IsFta": true
         },
         {
+          "Name": "Test 5",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "Test 6",
           "Package": null,
           "Languages": [
@@ -3385,15 +3401,17 @@
           "IsFta": true
         },
         {
-          "Name": "1\u002B1 International",
-          "Package": "1plus1 Media",
-          "Languages": [],
+          "Name": "Pryamiy",
+          "Package": null,
+          "Languages": [
+            "ukr"
+          ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
-          "Name": "1\u002B1",
-          "Package": "1plus1 Media",
+          "Name": "We-Ukraine\u002B",
+          "Package": "Streamline Media",
           "Languages": [
             "ukr"
           ],
@@ -3805,12 +3823,12 @@
           "IsFta": false
         },
         {
-          "Name": "Kurir TV",
+          "Name": "NIT_TEST",
           "Package": "Telekom Srbija",
           "Languages": [
             "ser"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -5290,7 +5308,7 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Ona",
@@ -5316,9 +5334,11 @@
           "IsFta": false
         },
         {
-          "Name": "Turizam",
+          "Name": "ZTV (Bosnia)",
           "Package": "M:Sat TV",
-          "Languages": [],
+          "Languages": [
+            "bos"
+          ],
           "Type": "TV",
           "IsFta": false
         },
@@ -5330,19 +5350,10 @@
           "IsFta": false
         },
         {
-          "Name": "TV Klan",
+          "Name": "KTV Zrenjanin",
           "Package": "M:Sat TV",
           "Languages": [
-            "alb"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Top Channel",
-          "Package": "M:Sat TV",
-          "Languages": [
-            "alb"
+            "bos"
           ],
           "Type": "TV",
           "IsFta": false
@@ -6109,7 +6120,7 @@
           "Package": "M:Sat TV",
           "Languages": [],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "TVCG 2",

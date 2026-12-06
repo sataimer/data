@@ -634,8 +634,8 @@
           "IsFta": false
         },
         {
-          "Name": "Tring Family HD",
-          "Package": "Tring Digital",
+          "Name": "Tring Festa",
+          "Package": "Tring TV",
           "Languages": [
             "alb"
           ],
@@ -866,6 +866,24 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "Big Brother VIP Albania 1",
+          "Package": "Tring Digital",
+          "Languages": [
+            "alb"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Big Brother VIP Albania 2",
+          "Package": "Tring Digital",
+          "Languages": [
+            "alb"
+          ],
+          "Type": "TV",
+          "IsFta": true
         },
         {
           "Name": "Love Radio",
@@ -1609,24 +1627,6 @@
           "Package": "A1 Bulgaria",
           "Languages": [
             "bul"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Detski Mir",
-          "Package": "A1 Bulgaria",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Teleklub",
-          "Package": "A1 Bulgaria",
-          "Languages": [
-            "rus"
           ],
           "Type": "TV",
           "IsFta": false
@@ -2922,15 +2922,6 @@
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
-        {
-          "Name": "7/8 TV",
-          "Package": "A1 BulgariaBulsatcom",
-          "Languages": [
-            "bul"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
         {
           "Name": "Animal Planet",
           "Package": "A1 BulgariaBulsatcom",
@@ -5438,7 +5429,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12428.4,
+      "FrequencyMHz": 12429,
       "Polarization": "H",
       "SymbolRateKs": 13198,
       "Fec": "3/4",

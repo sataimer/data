@@ -1358,11 +1358,28 @@
           "IsFta": true
         },
         {
-          "Name": "FilmUA Drama",
-          "Package": "Viasat Ukraine",
+          "Name": "Viasat Explore",
+          "Package": "VIASAT",
           "Languages": [
-            "ukr",
             "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat History",
+          "Package": "VIASAT",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Nature CEE",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
           ],
           "Type": "TV",
           "IsFta": false
@@ -1377,6 +1394,31 @@
           "IsFta": false
         },
         {
+          "Name": "Tvoe Kino Hit",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Tvoe Kino Action",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Tvoe Kino Relax",
+          "Package": "VIASAT",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Unian Serial",
           "Package": "1plus1 Media",
           "Languages": [
@@ -1384,6 +1426,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "UPL.TV",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
         },
         {
           "Name": "FX Life Russia",
@@ -1423,10 +1474,45 @@
           "IsFta": false
         },
         {
-          "Name": "Star Cinema",
-          "Package": "Viasat",
+          "Name": "Viasat Kino",
+          "Package": "VIASAT",
           "Languages": [
-            "ukr",
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Kino Action",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Kino Comedy",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Kino World",
+          "Package": "VIASAT",
+          "Languages": [
+            "ukr"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Epic Drama",
+          "Package": "VIASAT",
+          "Languages": [
             "rus"
           ],
           "Type": "TV",
@@ -1488,13 +1574,13 @@
           "IsFta": false
         },
         {
-          "Name": "Rozpakuy Hit Line",
-          "Package": "1plus1 Media",
+          "Name": "Investigation Discovery Europe",
+          "Package": "VIASAT",
           "Languages": [
-            "ukr"
+            "rus"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Plus Plus",
@@ -1768,12 +1854,12 @@
           "IsFta": false
         },
         {
-          "Name": "Duo 3",
+          "Name": "Duo Crime",
           "Package": "Home 3",
           "Languages": [
             "lit",
             "rus",
-            "eng"
+            "est"
           ],
           "Type": "TV",
           "IsFta": false
@@ -2007,10 +2093,10 @@
           "IsFta": false
         },
         {
-          "Name": "Duo 6",
+          "Name": "Duo Comedy",
           "Package": "Home 3",
           "Languages": [
-            "eng",
+            "est",
             "lit",
             "rus"
           ],
@@ -2465,6 +2551,15 @@
           "Name": "ICTV 2",
           "Package": "SES",
           "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Rozpakuy Hit Line",
+          "Package": null,
+          "Languages": [
+            "ukr"
+          ],
           "Type": "TV",
           "IsFta": true
         },
@@ -3427,9 +3522,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12670,
+      "FrequencyMHz": 12671.5,
       "Polarization": "H",
-      "SymbolRateKs": 5000,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3447,8 +3542,8 @@
     {
       "FrequencyMHz": 12680.2,
       "Polarization": "H",
-      "SymbolRateKs": 7667,
-      "Fec": "3/5",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3458,6 +3553,15 @@
       "Polarization": "V",
       "SymbolRateKs": 2000,
       "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12689.5,
+      "Polarization": "H",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []

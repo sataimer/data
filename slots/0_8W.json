@@ -1013,6 +1013,15 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "Kuukauden kanava",
+          "Package": "AllenteHome 3",
+          "Languages": [
+            "fin"
+          ],
+          "Type": "TV",
+          "IsFta": false
         }
       ]
     },
@@ -1819,16 +1828,16 @@
       "FrequencyMHz": 10960,
       "Polarization": "V",
       "SymbolRateKs": 1363,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 10970.1,
       "Polarization": "V",
       "SymbolRateKs": 15000,
-      "Fec": "3/4",
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -2000,7 +2009,7 @@
     {
       "FrequencyMHz": 11128.1,
       "Polarization": "V",
-      "SymbolRateKs": 15000,
+      "SymbolRateKs": 14250,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -2055,9 +2064,9 @@
       "FrequencyMHz": 11182,
       "Polarization": "V",
       "SymbolRateKs": 5625,
-      "Fec": "3/4",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -3586,6 +3595,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11437.4,
+      "Polarization": "V",
+      "SymbolRateKs": 5000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11445.8,
       "Polarization": "V",
       "SymbolRateKs": 4286,
@@ -3597,8 +3615,8 @@
     {
       "FrequencyMHz": 11463.5,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "SymbolRateKs": 6975,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3606,7 +3624,16 @@
     {
       "FrequencyMHz": 11468.1,
       "Polarization": "V",
-      "SymbolRateKs": 15000,
+      "SymbolRateKs": 16962,
+      "Fec": "3/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11472.6,
+      "Polarization": "V",
+      "SymbolRateKs": 6975,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3624,10 +3651,10 @@
     {
       "FrequencyMHz": 11481.6,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "3/5",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "SymbolRateKs": 6900,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -3642,7 +3669,7 @@
     {
       "FrequencyMHz": 11490.6,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3660,7 +3687,7 @@
     {
       "FrequencyMHz": 11499.6,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4205,9 +4232,9 @@
       "FrequencyMHz": 11766,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "3/4",
+      "Fec": "11/20",
       "Standard": "DVB-S2X",
-      "Modulation": "AUTO",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -5618,6 +5645,15 @@
       "Modulation": "QPSK",
       "Channels": [
         {
+          "Name": "Match4",
+          "Package": "Direct OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "CANAL\u002B Action Hungary",
           "Package": "Focus Sat",
           "Languages": [
@@ -5681,6 +5717,15 @@
             "hun"
           ],
           "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Max4",
+          "Package": "Direct OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -9047,9 +9092,9 @@
       "FrequencyMHz": 12341.4,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "3/4",
+      "Fec": "8/9",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {

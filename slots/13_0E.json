@@ -19,6 +19,15 @@
           "IsFta": false
         },
         {
+          "Name": "Canal\u002B 1 HD Polska",
+          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "BBC First HD",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
@@ -163,6 +172,15 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "TV RACHUNEK",
+          "Package": "CANAL\u002B",
+          "Languages": [
+            "pol"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "GDATA",
@@ -860,51 +878,6 @@
           "IsFta": false
         },
         {
-          "Name": "Motowizja TV HD",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Seriale HD",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Dokument HD",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TVP ABC",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TVP Historia",
-          "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Eleven Sports 1 HD",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
@@ -959,8 +932,8 @@
           "IsFta": true
         },
         {
-          "Name": "Nuta Gold",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Name": "Music Gold",
+          "Package": "CANAL\u002B",
           "Languages": [
             "pol"
           ],
@@ -968,8 +941,8 @@
           "IsFta": true
         },
         {
-          "Name": "Nuta TV",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
+          "Name": "Music TV",
+          "Package": "CANAL\u002B",
           "Languages": [
             "pol"
           ],
@@ -995,24 +968,6 @@
           "IsFta": false
         },
         {
-          "Name": "Canal\u002B Seriale HD",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Canal\u002B Dokument HD",
-          "Package": "Orange PolskaPlatforma Canal\u002B",
-          "Languages": [
-            "pol"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "(System Software Update)",
           "Package": null,
           "Languages": [],
@@ -1022,9 +977,9 @@
       ]
     },
     {
-      "FrequencyMHz": 10801.4,
+      "FrequencyMHz": 10802.9,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1067,9 +1022,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10822.8,
+      "FrequencyMHz": 10820.6,
       "Polarization": "V",
-      "SymbolRateKs": 3674,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1121,6 +1076,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 10844.3,
+      "Polarization": "H",
+      "SymbolRateKs": 14240,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10845.99,
       "Polarization": "V",
       "SymbolRateKs": 9700,
@@ -1151,9 +1115,9 @@
       "FrequencyMHz": 10848.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1168,7 +1132,7 @@
     {
       "FrequencyMHz": 10857.9,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1648,10 +1612,11 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Sundance Channel HD",
+          "Name": "FilmMania",
           "Package": "Orange PolskaPlatforma Canal\u002BPolsat Box",
           "Languages": [
-            "pol"
+            "pol",
+            "eng"
           ],
           "Type": "TV",
           "IsFta": false
@@ -3215,10 +3180,10 @@
     {
       "FrequencyMHz": 11070.5,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -3249,8 +3214,17 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11088.5,
+      "FrequencyMHz": 11084,
       "Polarization": "V",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11091.3,
+      "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -3260,26 +3234,26 @@
     {
       "FrequencyMHz": 11095.8,
       "Polarization": "H",
-      "SymbolRateKs": 9876,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11101.8,
-      "Polarization": "H",
-      "SymbolRateKs": 9600,
+      "SymbolRateKs": 9700,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11107.8,
+      "FrequencyMHz": 11100.3,
       "Polarization": "H",
-      "SymbolRateKs": 9875,
-      "Fec": "3/5",
+      "SymbolRateKs": 8500,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11109.3,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3962,21 +3936,21 @@
       ]
     },
     {
-      "FrequencyMHz": 11187.5,
+      "FrequencyMHz": 11190.5,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 11194.9,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -4003,7 +3977,7 @@
       "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -6370,9 +6344,9 @@
       ]
     },
     {
-      "FrequencyMHz": 11590.4,
+      "FrequencyMHz": 11592,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6415,9 +6389,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11611.2,
+      "FrequencyMHz": 11609.6,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6478,10 +6452,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11630.3,
+      "FrequencyMHz": 11628.8,
       "Polarization": "H",
-      "SymbolRateKs": 9875,
-      "Fec": "3/5",
+      "SymbolRateKs": 7120,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6505,10 +6479,19 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11635.2,
+      "FrequencyMHz": 11636.7,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
-      "Fec": "3/5",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11637.8,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6543,7 +6526,7 @@
     {
       "FrequencyMHz": 11655.8,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7120,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6810,6 +6793,15 @@
       "FrequencyMHz": 11671.7,
       "Polarization": "H",
       "SymbolRateKs": 15000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11676.2,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -12124,10 +12116,11 @@
           "IsFta": false
         },
         {
-          "Name": "Twilight Collection HD",
+          "Name": "Sky Cinema Christmas HD Italia",
           "Package": "SkyItalia",
           "Languages": [
-            "ita"
+            "ita",
+            "vo"
           ],
           "Type": "TV",
           "IsFta": false
@@ -12542,6 +12535,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Rudaw HD",
+          "Package": "IKOMG",
+          "Languages": [
+            "kur"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
@@ -12573,6 +12575,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 12541.1,
+      "Polarization": "H",
+      "SymbolRateKs": 3674,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12543.6,
       "Polarization": "H",
       "SymbolRateKs": 7200,
@@ -12582,10 +12593,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12550.9,
+      "FrequencyMHz": 12552.4,
       "Polarization": "H",
-      "SymbolRateKs": 9875,
-      "Fec": "3/4",
+      "SymbolRateKs": 7200,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -12742,10 +12753,10 @@
     {
       "FrequencyMHz": 12582.7,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "SymbolRateKs": 8500,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -12760,7 +12771,7 @@
     {
       "FrequencyMHz": 12591.9,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7120,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -12785,9 +12796,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12608.4,
+      "FrequencyMHz": 12605.4,
       "Polarization": "V",
-      "SymbolRateKs": 9700,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -14458,7 +14469,7 @@
     {
       "FrequencyMHz": 12687.8,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -14864,21 +14875,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12737.5,
+      "FrequencyMHz": 12740.5,
       "Polarization": "V",
-      "SymbolRateKs": 9875,
+      "SymbolRateKs": 14400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 12745,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     }
   ]
