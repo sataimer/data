@@ -2,6 +2,33 @@
   "SlotKey": "36.0E",
   "Transponders": [
     {
+      "FrequencyMHz": 10729.7,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10809.7,
+      "Polarization": "H",
+      "SymbolRateKs": 34286,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10929.7,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10951.9,
       "Polarization": "H",
       "SymbolRateKs": 1000,
@@ -930,9 +957,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11658.1,
+      "FrequencyMHz": 11659.1,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
+      "SymbolRateKs": 9875,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1026,19 +1053,10 @@
           "IsFta": true
         },
         {
-          "Name": "EMCI TV",
-          "Package": null,
+          "Name": "Qausain TV",
+          "Package": "aCAN Group",
           "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Dieu TV",
-          "Package": "Katapy",
-          "Languages": [
-            "fra"
+            "eng"
           ],
           "Type": "TV",
           "IsFta": true
@@ -4097,6 +4115,15 @@
       "FrequencyMHz": 12676.9,
       "Polarization": "H",
       "SymbolRateKs": 2000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12677.2,
+      "Polarization": "V",
+      "SymbolRateKs": 7053,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",

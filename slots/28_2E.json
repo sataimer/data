@@ -484,15 +484,6 @@
     },
     {
       "FrequencyMHz": 10935.5,
-      "Polarization": "H",
-      "SymbolRateKs": 23000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10935.5,
       "Polarization": "V",
       "SymbolRateKs": 23000,
       "Fec": "3/4",
@@ -739,7 +730,7 @@
     {
       "FrequencyMHz": 11023.3,
       "Polarization": "V",
-      "SymbolRateKs": 22999,
+      "SymbolRateKs": 23000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1709,6 +1700,24 @@
         {
           "Name": "Great! Xmas\u002B1",
           "Package": "Sky Digital",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Great! Christmas Ireland",
+          "Package": "BSkyB",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Great! Christmas \u002B1",
+          "Package": "BSkyB",
           "Languages": [
             "eng"
           ],
@@ -4429,7 +4438,7 @@
           "IsFta": false
         },
         {
-          "Name": "SkySp F1 HD",
+          "Name": "SkySp DartsHD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -4438,7 +4447,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Sports F1 HD",
+          "Name": "Sky Sports Darts HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -4728,7 +4737,7 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Sky Sports F1",
+          "Name": "Sky Sports Darts",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -4926,7 +4935,7 @@
           "IsFta": false
         },
         {
-          "Name": "SkySp F1",
+          "Name": "SkySp Darts",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -4960,15 +4969,6 @@
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "Together",
-          "Package": "Sky Digital",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
         },
         {
           "Name": "Sky Witness",
@@ -5691,7 +5691,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Transformers HD",
+          "Name": "Sky Fast HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5751,7 +5751,7 @@
       "Polarization": "H",
       "SymbolRateKs": 31428,
       "Fec": "1/4",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -5773,7 +5773,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Sports F1 UHD",
+          "Name": "Sky Sports Darts UHD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5782,7 +5782,7 @@
           "IsFta": false
         },
         {
-          "Name": "SkySpF1 UHD",
+          "Name": "SkySpDartsUHD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -6110,9 +6110,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12507.7,
+      "FrequencyMHz": 12506.2,
       "Polarization": "H",
-      "SymbolRateKs": 9600,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6130,8 +6130,8 @@
     {
       "FrequencyMHz": 12510.8,
       "Polarization": "H",
-      "SymbolRateKs": 15000,
-      "Fec": "5/6",
+      "SymbolRateKs": 14250,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -6231,7 +6231,7 @@
       "Polarization": "H",
       "SymbolRateKs": 24762,
       "Fec": "1/2",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -6335,9 +6335,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12625.7,
+      "FrequencyMHz": 12624.2,
       "Polarization": "H",
-      "SymbolRateKs": 9600,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6353,18 +6353,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12632.3,
-      "Polarization": "H",
-      "SymbolRateKs": 23000,
-      "Fec": "2/3",
+      "FrequencyMHz": 12631.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 12632.9,
-      "Polarization": "V",
-      "SymbolRateKs": 9600,
+      "FrequencyMHz": 12633.2,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6488,9 +6488,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12703.9,
+      "FrequencyMHz": 12702.5,
       "Polarization": "V",
-      "SymbolRateKs": 9600,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6512,15 +6512,6 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12732,
-      "Polarization": "V",
-      "SymbolRateKs": 18001,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
       "Channels": []
     }
   ]

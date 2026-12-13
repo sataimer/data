@@ -667,7 +667,7 @@
             "ita"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Bubble",
@@ -706,7 +706,7 @@
           "Package": "Tring Digital",
           "Languages": [],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "SuperSport HD-3",
@@ -724,7 +724,7 @@
             "ita"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "SuperSport HD-4",
@@ -760,7 +760,7 @@
             "ita"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Supersport 6 HD Albania",
@@ -934,15 +934,6 @@
     },
     {
       "FrequencyMHz": 10970.2,
-      "Polarization": "V",
-      "SymbolRateKs": 9883,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 10970.5,
       "Polarization": "V",
       "SymbolRateKs": 9883,
       "Fec": "2/3",
@@ -1140,15 +1131,6 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11133.6,
-      "Polarization": "V",
-      "SymbolRateKs": 3333,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11138.9,
       "Polarization": "V",
       "SymbolRateKs": 1000,
@@ -1192,15 +1174,6 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11185,
-      "Polarization": "V",
-      "SymbolRateKs": 17143,
-      "Fec": "5/9",
-      "Standard": "DVB-S2",
-      "Modulation": "",
       "Channels": []
     },
     {
@@ -1376,26 +1349,8 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11717.2,
-      "Polarization": "V",
-      "SymbolRateKs": 4167,
-      "Fec": "1/4",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11722.1,
       "Polarization": "H",
-      "SymbolRateKs": 4166,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11722.2,
-      "Polarization": "V",
       "SymbolRateKs": 4166,
       "Fec": "3/4",
       "Standard": "DVB-S2",
@@ -1483,7 +1438,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11760.9,
+      "FrequencyMHz": 11761,
       "Polarization": "V",
       "SymbolRateKs": 16514,
       "Fec": "5/6",
@@ -1552,7 +1507,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11779.1,
+      "FrequencyMHz": 11779.2,
       "Polarization": "V",
       "SymbolRateKs": 16514,
       "Fec": "5/6",
@@ -2093,15 +2048,6 @@
           "Package": "A1 Bulgaria",
           "Languages": [
             "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "7/8 TV HD",
-          "Package": "A1 Bulgaria",
-          "Languages": [
-            "bul"
           ],
           "Type": "TV",
           "IsFta": false
@@ -5659,9 +5605,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12510.5,
+      "FrequencyMHz": 12512.5,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -6188,7 +6134,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12636.2,
+      "FrequencyMHz": 12637.1,
       "Polarization": "H",
       "SymbolRateKs": 2500,
       "Fec": "5/6",

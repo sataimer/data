@@ -1351,16 +1351,6 @@
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "Kuukauden kanava",
-          "Package": "AllenteHome 3",
-          "Languages": [
-            "eng",
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
         }
       ]
     },
@@ -1830,7 +1820,7 @@
       "SymbolRateKs": 1363,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -3615,8 +3605,8 @@
     {
       "FrequencyMHz": 11463.5,
       "Polarization": "V",
-      "SymbolRateKs": 6975,
-      "Fec": "5/6",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -3687,7 +3677,7 @@
     {
       "FrequencyMHz": 11499.6,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -7177,24 +7167,6 @@
           "IsFta": false
         },
         {
-          "Name": "Slager Original",
-          "Package": "Focus Sat",
-          "Languages": [
-            "cze"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV Lux",
-          "Package": "Focus Sat",
-          "Languages": [
-            "slk"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Filmbox\u002B Love \u0026 Crime Czech",
           "Package": "Focus Sat",
           "Languages": [
@@ -7281,15 +7253,6 @@
             "slk"
           ],
           "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Mezzo",
-          "Package": "Focus Sat",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
           "IsFta": false
         },
         {
@@ -10591,12 +10554,12 @@
       ]
     },
     {
-      "FrequencyMHz": 12657,
+      "FrequencyMHz": 12656.7,
       "Polarization": "H",
-      "SymbolRateKs": 7138,
-      "Fec": "2/3",
-      "Standard": "DVB-S",
-      "Modulation": "64APSK",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

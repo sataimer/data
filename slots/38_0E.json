@@ -435,17 +435,17 @@
       "FrequencyMHz": 3879.5,
       "Polarization": "H",
       "SymbolRateKs": 1800,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "AJK TV",
           "Package": "PTV",
           "Languages": [
-            "eng"
+            "urd"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": true
         }
       ]
@@ -769,12 +769,10 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Green Entertainment",
-          "Package": "Green TV",
-          "Languages": [
-            "urd"
-          ],
-          "Type": "TV",
+          "Name": "Digital 1",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]

@@ -84,12 +84,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3984.5,
+      "FrequencyMHz": 3985.4,
       "Polarization": "V",
       "SymbolRateKs": 68570,
-      "Fec": "11/15",
-      "Standard": "DVB-S2X",
-      "Modulation": "32APSK",
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -105,6 +105,15 @@
       "FrequencyMHz": 3987.7,
       "Polarization": "H",
       "SymbolRateKs": 1418,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4025.8,
+      "Polarization": "H",
+      "SymbolRateKs": 1059,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -146,12 +155,21 @@
       ]
     },
     {
-      "FrequencyMHz": 4118.4,
+      "FrequencyMHz": 4121.9,
       "Polarization": "V",
-      "SymbolRateKs": 3332,
-      "Fec": "4/5",
+      "SymbolRateKs": 10548,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4128.5,
+      "Polarization": "V",
+      "SymbolRateKs": 1905,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -467,94 +485,6 @@
           "IsFta": false
         },
         {
-          "Name": "Enc 081",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 082",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 083",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 084",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 085",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 086",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 087",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 088",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 089",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Enc 090",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
           "Name": "GMA Pinoy TV",
           "Package": null,
           "Languages": [],
@@ -564,12 +494,12 @@
       ]
     },
     {
-      "FrequencyMHz": 4166.7,
+      "FrequencyMHz": 4175.2,
       "Polarization": "V",
-      "SymbolRateKs": 9156,
-      "Fec": "None",
-      "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 34999,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -586,7 +516,7 @@
       "Polarization": "V",
       "SymbolRateKs": 68571,
       "Fec": "1/4",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -640,7 +570,7 @@
       "Polarization": "V",
       "SymbolRateKs": 68570,
       "Fec": "1/4",
-      "Standard": "DVB-S2",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },

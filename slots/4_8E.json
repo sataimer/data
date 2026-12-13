@@ -1228,7 +1228,7 @@
             "ukr"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Bigudi TV",
@@ -1237,7 +1237,7 @@
             "ukr"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "2\u002B2",
@@ -1301,7 +1301,7 @@
             "ukr"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Animal Planet Eastern Europe",
@@ -1425,7 +1425,7 @@
             "ukr"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "UPL.TV",
@@ -1589,7 +1589,7 @@
             "ukr"
           ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Playboy TV",
@@ -2424,8 +2424,8 @@
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

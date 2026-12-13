@@ -20,7 +20,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10959.5,
+      "FrequencyMHz": 10959,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -83,10 +83,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10977,
+      "FrequencyMHz": 10978.5,
       "Polarization": "V",
-      "SymbolRateKs": 2962,
-      "Fec": "5/6",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -173,7 +173,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11043,
+      "FrequencyMHz": 11041,
       "Polarization": "V",
       "SymbolRateKs": 4400,
       "Fec": "3/4",
@@ -209,7 +209,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11059,
+      "FrequencyMHz": 11058,
       "Polarization": "V",
       "SymbolRateKs": 4400,
       "Fec": "3/4",
@@ -416,7 +416,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11225.1,
+      "FrequencyMHz": 11225,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -677,15 +677,6 @@
           "IsFta": false
         }
       ]
-    },
-    {
-      "FrequencyMHz": 11305,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 11305,
@@ -1427,15 +1418,6 @@
     },
     {
       "FrequencyMHz": 11425,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11425.1,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1669,7 +1651,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11506.7,
+      "FrequencyMHz": 11506.6,
       "Polarization": "V",
       "SymbolRateKs": 6250,
       "Fec": "5/6",
@@ -1868,6 +1850,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11522.9,
+      "Polarization": "V",
+      "SymbolRateKs": 400,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11523.6,
       "Polarization": "V",
       "SymbolRateKs": 400,
@@ -2030,44 +2021,7 @@
       "Fec": "2/3",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "PAL NOSTALJI",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "PAL STATION",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ERKAM RADYO",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "AKRA FM",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 11587,
@@ -2115,7 +2069,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11624.5,
+      "FrequencyMHz": 11623.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -2124,9 +2078,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11648,
+      "FrequencyMHz": 11646.5,
       "Polarization": "V",
-      "SymbolRateKs": 10000,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -2151,7 +2105,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11666.8,
+      "FrequencyMHz": 11669.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -2178,7 +2132,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11687.5,
+      "FrequencyMHz": 11686.5,
       "Polarization": "V",
       "SymbolRateKs": 7500,
       "Fec": "3/4",
@@ -2534,7 +2488,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11794.3,
+      "FrequencyMHz": 11794,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -2700,7 +2654,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11845,
+      "FrequencyMHz": 11844.7,
       "Polarization": "V",
       "SymbolRateKs": 10833,
       "Fec": "2/3",
@@ -2799,15 +2753,6 @@
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 11862,
-      "Polarization": "H",
-      "SymbolRateKs": 16666,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 11862,
@@ -2920,7 +2865,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11901.3,
+      "FrequencyMHz": 11901,
       "Polarization": "V",
       "SymbolRateKs": 12500,
       "Fec": "2/3",
@@ -3272,7 +3217,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11996.3,
+      "FrequencyMHz": 11996,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3485,7 +3430,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12015.4,
+      "FrequencyMHz": 12015.1,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3735,7 +3680,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12073,
+      "FrequencyMHz": 12072.7,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4226,7 +4171,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12149.7,
+      "FrequencyMHz": 12149.4,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4271,15 +4216,6 @@
         },
         {
           "Name": "BRT 3",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Gonca TV",
           "Package": "TURKSAT",
           "Languages": [
             "tur"
@@ -5065,7 +5001,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12207.3,
+      "FrequencyMHz": 12207,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5337,7 +5273,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12264.8,
+      "FrequencyMHz": 12264.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -5688,7 +5624,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12344.8,
+      "FrequencyMHz": 12344.5,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -5807,7 +5743,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12379.8,
+      "FrequencyMHz": 12379.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -6035,7 +5971,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12422.8,
+      "FrequencyMHz": 12422.5,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -6178,16 +6114,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12457.8,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12457.8,
+      "FrequencyMHz": 12457.5,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "2/3",
@@ -6393,6 +6320,15 @@
       ]
     },
     {
+      "FrequencyMHz": 12457.8,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12521,
       "Polarization": "H",
       "SymbolRateKs": 30000,
@@ -6498,22 +6434,6 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "RIBAT FM",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "TKGS DATA",
-          "Package": "TURKSAT",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
         }
       ]
     },
@@ -6524,33 +6444,7 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "RADYO 7",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "LALEGUL FM",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "TKGS DATA",
-          "Package": "TURKSAT",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12729.2,
@@ -6568,35 +6462,7 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "NR1 TURK FM",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "NR1 FM",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "NR1 OPET RADYOSU",
-          "Package": "TURKSAT",
-          "Languages": [
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     }
   ]
 }

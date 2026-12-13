@@ -188,6 +188,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "SBN HD",
+          "Package": null,
+          "Languages": [
+            "chi"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
@@ -1952,6 +1961,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12526.6,
+      "Polarization": "H",
+      "SymbolRateKs": 5000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

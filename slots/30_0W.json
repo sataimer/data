@@ -273,7 +273,7 @@
     {
       "FrequencyMHz": 10917.3,
       "Polarization": "V",
-      "SymbolRateKs": 3220,
+      "SymbolRateKs": 3616,
       "Fec": "None",
       "Standard": "DVB-S2",
       "Modulation": "AUTO",
@@ -332,6 +332,15 @@
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "Press TV HD",
+          "Package": null,
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
         {
           "Name": "Al Bayyinah TV",
           "Package": null,
@@ -1049,9 +1058,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11671,
+      "FrequencyMHz": 11669.5,
       "Polarization": "V",
-      "SymbolRateKs": 10000,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",

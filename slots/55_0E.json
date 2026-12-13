@@ -732,6 +732,25 @@
     },
     {
       "FrequencyMHz": 11275.8,
+      "Polarization": "H",
+      "SymbolRateKs": 8333,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": [
+        {
+          "Name": "TeleMag",
+          "Package": "TricolorTV",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 11275.8,
       "Polarization": "V",
       "SymbolRateKs": 10858,
       "Fec": "1/2",
@@ -892,6 +911,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11295.4,
+      "Polarization": "V",
+      "SymbolRateKs": 9090,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11306,
       "Polarization": "H",
       "SymbolRateKs": 1394,
@@ -925,15 +953,6 @@
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "16APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11343.8,
-      "Polarization": "V",
-      "SymbolRateKs": 32000,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -1240,6 +1259,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11344.8,
+      "Polarization": "V",
+      "SymbolRateKs": 35294,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11384.8,
       "Polarization": "H",
       "SymbolRateKs": 30000,
@@ -1359,6 +1387,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11384.8,
+      "Polarization": "V",
+      "SymbolRateKs": 35294,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11424.8,
@@ -1738,6 +1775,15 @@
       "Fec": "7/8",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11693.8,
+      "Polarization": "V",
+      "SymbolRateKs": 3643,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {

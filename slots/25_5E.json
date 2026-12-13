@@ -75,6 +75,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11082.3,
+      "Polarization": "H",
+      "SymbolRateKs": 23000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11089.6,
       "Polarization": "V",
       "SymbolRateKs": 5000,
@@ -237,7 +246,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11133.6,
+      "FrequencyMHz": 11133.4,
       "Polarization": "H",
       "SymbolRateKs": 10364,
       "Fec": "3/4",
@@ -573,49 +582,13 @@
       "FrequencyMHz": 11180.9,
       "Polarization": "H",
       "SymbolRateKs": 30476,
-      "Fec": "1/2",
-      "Standard": "DVB-S2X",
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 11225,
-      "Polarization": "V",
-      "SymbolRateKs": 23000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11310,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11310,
-      "Polarization": "V",
-      "SymbolRateKs": 30000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11350,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11508.5,
       "Polarization": "V",
       "SymbolRateKs": 23000,
       "Fec": "2/3",
@@ -760,12 +733,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11681.2,
+      "FrequencyMHz": 11680.6,
       "Polarization": "V",
-      "SymbolRateKs": 4762,
-      "Fec": "None",
+      "SymbolRateKs": 2347,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {

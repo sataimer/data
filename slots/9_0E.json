@@ -389,7 +389,7 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Kabel eins HD Austria",
+          "Name": "Kabel 1 HD",
           "Package": "KabelkioskSky Deutschland",
           "Languages": [
             "ger"
@@ -398,7 +398,7 @@
           "IsFta": false
         },
         {
-          "Name": "Kabel 1 HD",
+          "Name": "Kabel eins HD Austria",
           "Package": "KabelkioskSky Deutschland",
           "Languages": [
             "ger"
@@ -2301,13 +2301,6 @@
           "IsFta": true
         },
         {
-          "Name": "Cusano News 7",
-          "Package": null,
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Sicilia 242",
           "Package": null,
           "Languages": [
@@ -2586,6 +2579,13 @@
             "ita"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIOBRESCIA - La Leonessa",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -3205,16 +3205,6 @@
           "IsFta": true
         },
         {
-          "Name": "Novasports Extra 4 HD",
-          "Package": "Cosmote",
-          "Languages": [
-            "gre",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "FX Greece",
           "Package": "Cosmote",
           "Languages": [
@@ -3506,6 +3496,15 @@
       "Modulation": "16APSK",
       "Channels": [
         {
+          "Name": "Telereporter",
+          "Package": "PUBLIROSE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Telecity Lombardia",
           "Package": "In Aria!",
           "Languages": [
@@ -3628,8 +3627,35 @@
           "IsFta": true
         },
         {
+          "Name": "TRS",
+          "Package": "PUBLIROSE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "CR1",
+          "Package": "CR1 COMMUNICATIONS",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Radio Birikina TV",
           "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Italia 8 Prestige",
+          "Package": "PUBLIROSE",
           "Languages": [
             "ita"
           ],
@@ -3812,15 +3838,6 @@
             "ita"
           ],
           "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "RTR 99 TI RICORDI",
-          "Package": "Intecgroup",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -4055,7 +4072,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12283.6,
+      "FrequencyMHz": 12283.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4367,6 +4384,24 @@
         {
           "Name": "Motori TV",
           "Package": "Motori TV",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telereporter",
+          "Package": "PUBLIROSE",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RBE TV",
+          "Package": "RBE",
           "Languages": [
             "ita"
           ],
@@ -4738,17 +4773,17 @@
           "IsFta": true
         },
         {
-          "Name": "WELCOME IN",
+          "Name": "ITCHANNEL",
           "Package": "Persidera",
           "Languages": [],
           "Type": "Unknown",
           "IsFta": true
         },
         {
-          "Name": "Canale 235",
+          "Name": "WELCOME IN",
           "Package": "Persidera",
           "Languages": [],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -5646,7 +5681,7 @@
         },
         {
           "Name": "TeleGenova Sat",
-          "Package": "TEGENOVA",
+          "Package": "TELEGENOVA",
           "Languages": [
             "ita"
           ],
@@ -5780,6 +5815,15 @@
         {
           "Name": "TV Sei",
           "Package": "Telemolise",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Telemax",
+          "Package": "AjV-Ottcast",
           "Languages": [
             "ita"
           ],
@@ -6559,8 +6603,8 @@
           "IsFta": true
         },
         {
-          "Name": "Telestense",
-          "Package": "rei",
+          "Name": "Telestense Gold",
+          "Package": "RETE 8",
           "Languages": [
             "ita"
           ],
@@ -6627,12 +6671,10 @@
           "IsFta": true
         },
         {
-          "Name": "Telestense",
-          "Package": "rei",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "TV",
+          "Name": "TELESTENSE GOLD",
+          "Package": "RETE 8",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -6744,7 +6786,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12475.4,
+      "FrequencyMHz": 12475.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",

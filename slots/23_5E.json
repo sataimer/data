@@ -29,7 +29,25 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11426.3,
+      "Polarization": "V",
+      "SymbolRateKs": 29499,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11474.9,
+      "Polarization": "H",
+      "SymbolRateKs": 30608,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11515,
       "Polarization": "H",
       "SymbolRateKs": 30608,
       "Fec": "3/4",
@@ -56,12 +74,30 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11555,
+      "Polarization": "H",
+      "SymbolRateKs": 29999,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11594.7,
       "Polarization": "V",
       "SymbolRateKs": 34285,
       "Fec": "1/4",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11634.9,
+      "Polarization": "H",
+      "SymbolRateKs": 29999,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -394,6 +430,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11856.1,
+      "Polarization": "H",
+      "SymbolRateKs": 29899,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -2781,6 +2826,26 @@
           "IsFta": false
         },
         {
+          "Name": "RTL Harom",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "hun",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RTL Ketto",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "hun",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "BNR Nieuwsradio",
           "Package": "Canal DigitaalTV Vlaanderen",
           "Languages": [
@@ -2979,12 +3044,12 @@
         },
         {
           "Name": "Belle Amie",
-          "Package": "Telekom Srbija",
+          "Package": "M:Sat TV",
           "Languages": [
             "ser"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Pink and Roll",
@@ -3675,10 +3740,10 @@
           "IsFta": false
         },
         {
-          "Name": "FilmBox Hits Adria",
+          "Name": "Vision Plus",
           "Package": "M:Sat TV",
           "Languages": [
-            "eng"
+            "alb"
           ],
           "Type": "TV",
           "IsFta": false
@@ -4215,13 +4280,6 @@
           "Languages": [],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "TV Rain HD",
-          "Package": "TVR",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
         },
         {
           "Name": "RTS Nauka",
@@ -5359,6 +5417,15 @@
           "IsFta": false
         },
         {
+          "Name": "Tring Comedy",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "alb"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Tring Action",
           "Package": "M:Sat TV",
           "Languages": [
@@ -6218,21 +6285,21 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 12523.1,
+      "Polarization": "H",
+      "SymbolRateKs": 27499,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12525,
       "Polarization": "V",
       "SymbolRateKs": 34285,
       "Fec": "1/2",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12533,
-      "Polarization": "H",
-      "SymbolRateKs": 10833,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
       "Channels": []
     },
     {

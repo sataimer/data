@@ -613,8 +613,8 @@
       "FrequencyMHz": 3827.6,
       "Polarization": "V",
       "SymbolRateKs": 7200,
-      "Fec": "2/3",
-      "Standard": "DVB-S",
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -1061,6 +1061,15 @@
       ]
     },
     {
+      "FrequencyMHz": 3886.7,
+      "Polarization": "V",
+      "SymbolRateKs": 1954,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 3892.6,
       "Polarization": "V",
       "SymbolRateKs": 7500,
@@ -1403,6 +1412,13 @@
           "Package": "INDIA TV",
           "Languages": [],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "OTA",
+          "Package": "INDIA TV",
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -4235,7 +4251,7 @@
       "FrequencyMHz": 10964.1,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "3/4",
+      "Fec": "13/18",
       "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
@@ -4253,7 +4269,7 @@
       "FrequencyMHz": 10972,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "25/36",
+      "Fec": "2/3",
       "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
@@ -4262,7 +4278,7 @@
       "FrequencyMHz": 10975.8,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "4/5",
+      "Fec": "5/6",
       "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
@@ -4451,9 +4467,9 @@
       "FrequencyMHz": 11138.9,
       "Polarization": "H",
       "SymbolRateKs": 3461,
-      "Fec": "5/9",
+      "Fec": "3/5",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -5354,6 +5370,20 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "EPG Guide",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "DDA",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -5767,7 +5797,7 @@
           "Package": "MCK",
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Rock",
@@ -5824,6 +5854,20 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": true
+        },
+        {
+          "Name": "EPG Guide",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "DDA",
+          "Package": "MCK",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -5855,6 +5899,15 @@
         },
         {
           "Name": "Mercy TV Plus",
+          "Package": "SENTECH",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Kingdom Life Network",
           "Package": "SENTECH",
           "Languages": [
             "eng"

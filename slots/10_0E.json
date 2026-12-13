@@ -1167,10 +1167,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10720.4,
+      "FrequencyMHz": 10719.3,
       "Polarization": "V",
-      "SymbolRateKs": 9600,
-      "Fec": "3/4",
+      "SymbolRateKs": 27500,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -1376,9 +1376,9 @@
       "FrequencyMHz": 11112,
       "Polarization": "V",
       "SymbolRateKs": 80357,
-      "Fec": "1/4",
+      "Fec": "None",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -2247,12 +2247,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12580.7,
+      "FrequencyMHz": 12581,
       "Polarization": "V",
-      "SymbolRateKs": 8500,
-      "Fec": "4/5",
+      "SymbolRateKs": 8450,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -2349,8 +2349,8 @@
       "FrequencyMHz": 12718.6,
       "Polarization": "V",
       "SymbolRateKs": 20086,
-      "Fec": "7/9",
-      "Standard": "DVB-S2",
+      "Fec": "3/4",
+      "Standard": "DVB-S2X",
       "Modulation": "16APSK",
       "Channels": []
     },
@@ -2358,9 +2358,9 @@
       "FrequencyMHz": 12736,
       "Polarization": "V",
       "SymbolRateKs": 4000,
-      "Fec": "9/10",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "ZAP Viva HD",

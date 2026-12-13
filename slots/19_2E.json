@@ -941,13 +941,12 @@
           "IsFta": false
         },
         {
-          "Name": "TEST TXP60",
+          "Name": "Movistar Liga Campeones 14",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         }
       ]
@@ -2637,12 +2636,12 @@
           "IsFta": false
         },
         {
-          "Name": "DAZN Moto GP",
+          "Name": "TEST TP 42",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "TV",
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -2830,23 +2829,21 @@
       "Modulation": "QPSK",
       "Channels": [
         {
-          "Name": "TEST 4 TXP 44",
+          "Name": "Movistar Liga Campeones 15",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "TEST 6 TXP 44",
+          "Name": "Movistar Liga Campeones 18",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -2886,24 +2883,22 @@
           "IsFta": false
         },
         {
-          "Name": "TEST 2 TXP 44",
+          "Name": "Movistar Liga Campeones 16",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "TEST 1 TXP 44",
+          "Name": "Movistar Liga Campeones 19",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp",
-            "cat",
-            "gal"
+            "cat"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -2954,13 +2949,12 @@
           "IsFta": false
         },
         {
-          "Name": "TEST 5 TXP 44",
+          "Name": "Movistar Liga Campeones 17",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         }
       ]
@@ -3114,7 +3108,7 @@
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Movistar Deportes 2",
@@ -4301,7 +4295,7 @@
     {
       "FrequencyMHz": 11384.3,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4482,7 +4476,7 @@
     {
       "FrequencyMHz": 11428,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4533,6 +4527,15 @@
           "IsFta": false
         },
         {
+          "Name": "Canal\u002B Liga Campeones HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Movistar Vamos 3 HD",
           "Package": "Movistar\u002B",
           "Languages": [
@@ -4542,19 +4545,21 @@
           "IsFta": false
         },
         {
-          "Name": "M\u002B HITS HD.",
-          "Package": "Movistar\u002B",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "M\u002B CL\u00C1SICOS HD.",
+          "Name": "Movistar Hits HD",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Movistar Clasicos HD",
+          "Package": "Movistar\u002B",
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -4772,8 +4777,8 @@
     {
       "FrequencyMHz": 11508.4,
       "Polarization": "V",
-      "SymbolRateKs": 17140,
-      "Fec": "5/6",
+      "SymbolRateKs": 14400,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -5086,7 +5091,7 @@
     {
       "FrequencyMHz": 11574,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 10000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5175,9 +5180,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11597.5,
+      "FrequencyMHz": 11599,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 4800,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5247,6 +5252,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11634.8,
+      "Polarization": "H",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11641.2,
       "Polarization": "H",
       "SymbolRateKs": 25000,
@@ -5256,9 +5270,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11648.5,
+      "FrequencyMHz": 11650,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -8803,6 +8817,15 @@
       "Modulation": "QPSK",
       "Channels": [
         {
+          "Name": "AUDIO PRIMO",
+          "Package": "CSAT",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "ASSOCIATION MATERIEL",
           "Package": "Canal\u002B France",
           "Languages": [
@@ -8833,15 +8856,6 @@
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "AUDIO PRIMO",
-          "Package": "CSAT",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
         },
         {
           "Name": "BEUR FM",
@@ -10917,15 +10931,6 @@
     {
       "FrequencyMHz": 12692.25,
       "Polarization": "H",
-      "SymbolRateKs": 22000,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12706.7,
-      "Polarization": "V",
       "SymbolRateKs": 22000,
       "Fec": "5/6",
       "Standard": "DVB-S",

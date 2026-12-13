@@ -2244,24 +2244,6 @@
       ]
     },
     {
-      "FrequencyMHz": 11593,
-      "Polarization": "H",
-      "SymbolRateKs": 30000,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11678,
-      "Polarization": "H",
-      "SymbolRateKs": 29949,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11678,
       "Polarization": "V",
       "SymbolRateKs": 29950,
@@ -4608,21 +4590,22 @@
     },
     {
       "FrequencyMHz": 12690,
-      "Polarization": "H",
-      "SymbolRateKs": 35295,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 12690,
       "Polarization": "V",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
+        {
+          "Name": "Rai 3 HD",
+          "Package": "Rai",
+          "Languages": [
+            "ita",
+            "vo"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
         {
           "Name": "Rai 1 HD",
           "Package": "RAI",
@@ -4954,15 +4937,6 @@
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 12732,
-      "Polarization": "H",
-      "SymbolRateKs": 29500,
-      "Fec": "8/9",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 12732,

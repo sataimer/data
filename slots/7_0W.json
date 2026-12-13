@@ -2297,6 +2297,24 @@
       ]
     },
     {
+      "FrequencyMHz": 11456.2,
+      "Polarization": "V",
+      "SymbolRateKs": 2548,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11461.2,
+      "Polarization": "V",
+      "SymbolRateKs": 5780,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11470.9,
       "Polarization": "V",
       "SymbolRateKs": 29950,
@@ -3881,33 +3899,6 @@
             "eng"
           ],
           "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Test",
-          "Package": "NILESAT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Test",
-          "Package": "NILESAT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Test",
-          "Package": "NILESAT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
           "IsFta": true
         },
         {
