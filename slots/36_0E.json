@@ -499,10 +499,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11457.6,
+      "FrequencyMHz": 11457.3,
       "Polarization": "V",
       "SymbolRateKs": 3810,
-      "Fec": "2/3",
+      "Fec": "5/6",
       "Standard": "DVB-S2X",
       "Modulation": "16APSK",
       "Channels": []
@@ -529,7 +529,7 @@
     {
       "FrequencyMHz": 11465.9,
       "Polarization": "V",
-      "SymbolRateKs": 3220,
+      "SymbolRateKs": 3200,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -538,7 +538,7 @@
     {
       "FrequencyMHz": 11469.9,
       "Polarization": "V",
-      "SymbolRateKs": 1750,
+      "SymbolRateKs": 3200,
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -748,18 +748,18 @@
     },
     {
       "FrequencyMHz": 11555.6,
-      "Polarization": "V",
-      "SymbolRateKs": 3333,
-      "Fec": "3/4",
+      "Polarization": "H",
+      "SymbolRateKs": 16667,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11555.9,
-      "Polarization": "H",
-      "SymbolRateKs": 16667,
-      "Fec": "2/3",
+      "FrequencyMHz": 11555.6,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -1055,6 +1055,24 @@
         {
           "Name": "Qausain TV",
           "Package": "aCAN Group",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Cem TV",
+          "Package": "ViewMedia",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Efatha TV",
+          "Package": "ViewMedia",
           "Languages": [
             "eng"
           ],
@@ -1755,6 +1773,15 @@
           "IsFta": false
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12150,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12150,
@@ -3350,9 +3377,9 @@
       "FrequencyMHz": 12437.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "Wazobia Max Lagos",
@@ -3579,15 +3606,6 @@
           "Name": "TV3",
           "Package": "MCK",
           "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "SY4",
-          "Package": "MCK",
-          "Languages": [
-            "eng"
-          ],
           "Type": "Unknown",
           "IsFta": false
         },
@@ -3995,7 +4013,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12575.2,
+      "FrequencyMHz": 12575.3,
       "Polarization": "V",
       "SymbolRateKs": 1667,
       "Fec": "3/5",
@@ -4130,7 +4148,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12683.6,
+      "FrequencyMHz": 12683.7,
       "Polarization": "V",
       "SymbolRateKs": 18000,
       "Fec": "3/4",
@@ -4160,9 +4178,9 @@
       "FrequencyMHz": 12695.7,
       "Polarization": "H",
       "SymbolRateKs": 4750,
-      "Fec": "3/5",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {

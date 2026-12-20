@@ -925,12 +925,12 @@
       ]
     },
     {
-      "FrequencyMHz": 10809.4,
+      "FrequencyMHz": 10804,
       "Polarization": "H",
-      "SymbolRateKs": 25000,
-      "Fec": "3/4",
+      "SymbolRateKs": 15763,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Mezzo Live HD",
@@ -1032,109 +1032,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "TV6 HD (S)",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport\u002B HD Norway",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport 2 HD",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport 3 HD Norway",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Moonbug",
-          "Package": "Allente",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viaplay Sport HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport 1 HD Sweden",
-          "Package": "Allente",
-          "Languages": [
-            "swe",
-            "fin"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 3 HD Norge",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport Football HD Sweden",
-          "Package": "Allente",
-          "Languages": [
-            "swe",
-            "fin"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport 2 HD",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV6 HD Sweden",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 10840.7,
@@ -1370,115 +1268,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "V Sport Motor HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV3 HD (S)",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 8 Sweden HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 10 Sweden HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport premium HD Sweden",
-          "Package": "Allente",
-          "Languages": [
-            "swe",
-            "fin"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV3\u002B HD Norge",
-          "Package": "Allente",
-          "Languages": [
-            "nor"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "V Sport Extra HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV8 HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "TV10 HD",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "TV 3 HD Sverige",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "TV3 Text h\u00F6rselskadade",
-          "Package": "Allente",
-          "Languages": [
-            "swe"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "OnePlace Bootload",
-          "Package": "Telenor",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 10903.3,
@@ -1818,9 +1608,9 @@
       "FrequencyMHz": 10960,
       "Polarization": "V",
       "SymbolRateKs": 1363,
-      "Fec": "3/4",
+      "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1954,10 +1744,10 @@
     {
       "FrequencyMHz": 11086.1,
       "Polarization": "V",
-      "SymbolRateKs": 8022,
-      "Fec": "3/5",
-      "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -2054,9 +1844,9 @@
       "FrequencyMHz": 11182,
       "Polarization": "V",
       "SymbolRateKs": 5625,
-      "Fec": "1/4",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -3603,11 +3393,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11463.5,
+      "FrequencyMHz": 11465.1,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
+      "SymbolRateKs": 11245,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -3659,7 +3449,7 @@
     {
       "FrequencyMHz": 11490.6,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3713,7 +3503,7 @@
     {
       "FrequencyMHz": 11537.5,
       "Polarization": "V",
-      "SymbolRateKs": 63809,
+      "SymbolRateKs": 63810,
       "Fec": "None",
       "Standard": "DVB-S2",
       "Modulation": "AUTO",
@@ -3781,6 +3571,15 @@
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": [
+        {
+          "Name": "Galaxy 4",
+          "Package": "Direct OneFocus SatTelly",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
         {
           "Name": "Hir TV",
           "Package": "Focus Sat",
@@ -4645,18 +4444,10 @@
       "Fec": "None",
       "Standard": "DVB-S2X",
       "Modulation": "AUTO",
-      "Channels": [
-        {
-          "Name": "TelenorMaritime EU THOR K2 BSS09",
-          "Package": "TelenorMaritime EU THOR K2 BSS09",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
-      "FrequencyMHz": 11900.1,
+      "FrequencyMHz": 11900.4,
       "Polarization": "H",
       "SymbolRateKs": 28000,
       "Fec": "5/6",
@@ -4936,6 +4727,15 @@
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": [
+        {
+          "Name": "Film4 Hungary",
+          "Package": "Direct OneFocus SatTelly",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
         {
           "Name": "Cartoon Network Eastern Europe",
           "Package": "Focus Sat",
@@ -5970,7 +5770,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11976.8,
+      "FrequencyMHz": 11977.1,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -6492,21 +6292,13 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12015.2,
+      "FrequencyMHz": 12015.5,
       "Polarization": "H",
       "SymbolRateKs": 30000,
-      "Fec": "2/3",
+      "Fec": "None",
       "Standard": "DVB-S2X",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "T5-BSS16",
-          "Package": "T5-BSS16",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Modulation": "AUTO",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12034.5,
@@ -6842,7 +6634,182 @@
       "Fec": "7/8",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Animax   20h-1h CET.",
+          "Package": "AllenteDigi TVDirect One",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Minimax Hungary  6h-20h",
+          "Package": "AllenteDigi TVDirect One",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "M1 - Magyar TV",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Investigation Discovery Hungary",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Eurosport 2 Hungary",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Explore",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sport 1 Hungary",
+          "Package": "AllenteDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Sport 2 Hungary",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "HBO 2 Central Europe",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "HBO Hungary",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Travel Channel",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Magyar TV 2",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Spektrum Home",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Fashion TV",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Duna TV",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Discovery Channel Hungary",
+          "Package": "AllenteDigi TVDirect OneFocus Sat",
+          "Languages": [
+            "hun",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Petofi Radio",
+          "Package": "Digi TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Kossuth Radio",
+          "Package": "Digi TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Bartok Radio",
+          "Package": "Digi TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 12092.2,
@@ -7490,12 +7457,30 @@
           "IsFta": false
         },
         {
+          "Name": "Film \u002B Czechia \u0026 Slovakia",
+          "Package": "Focus Sat",
+          "Languages": [
+            "cze"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Bloomberg Europe",
           "Package": "Focus Sat",
           "Languages": [
             "eng"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Film\u002B CZE",
+          "Package": "Focus Sat",
+          "Languages": [
+            "cze"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -9851,15 +9836,6 @@
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": [
-        {
-          "Name": "GOD Europe",
-          "Package": "Telenor",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
         {
           "Name": "CGTN HD",
           "Package": "Telenor",

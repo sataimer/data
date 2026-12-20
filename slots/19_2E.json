@@ -2544,7 +2544,7 @@
           "IsFta": true
         },
         {
-          "Name": "NAIZ irratia",
+          "Name": "Radio Naiz",
           "Package": "TSA",
           "Languages": [
             "ger"
@@ -2636,12 +2636,13 @@
           "IsFta": false
         },
         {
-          "Name": "TEST TP 42",
+          "Name": "Star Channel Spain",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp"
+            "esp",
+            "eng"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -2703,21 +2704,20 @@
           "IsFta": false
         },
         {
-          "Name": "Movistar Vamos 2",
+          "Name": "Disney Channel Spain",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp",
-            "vo"
+            "eng"
           ],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "Movistar Liga Campeones",
+          "Name": "Movistar\u002B Originales",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
           "Type": "TV",
           "IsFta": false
@@ -2763,11 +2763,10 @@
           "IsFta": false
         },
         {
-          "Name": "Movistar Plus\u002B",
+          "Name": "AXN Spain",
           "Package": "Movistar\u002B",
           "Languages": [
-            "esp",
-            "vo"
+            "esp"
           ],
           "Type": "TV",
           "IsFta": false
@@ -2977,13 +2976,11 @@
       "Modulation": "QPSK",
       "Channels": [
         {
-          "Name": "Canal Sur Andalucia",
+          "Name": "Movistar Accion",
           "Package": "Movistar\u002B",
-          "Languages": [
-            "esp"
-          ],
+          "Languages": [],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "DAZN 2 Spain",
@@ -3073,23 +3070,17 @@
           "IsFta": false
         },
         {
-          "Name": "#Vamos",
+          "Name": "Movistar Drama",
           "Package": "Movistar\u002B",
-          "Languages": [
-            "esp",
-            "vo"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "M\u002B VAMOS",
+          "Name": "Movistar Drama Public",
           "Package": "Movistar\u002B",
-          "Languages": [
-            "esp",
-            "vo"
-          ],
-          "Type": "Unknown",
+          "Languages": [],
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -3102,21 +3093,18 @@
           "IsFta": false
         },
         {
-          "Name": "Canal 24 Horas",
+          "Name": "La 2",
           "Package": "Movistar\u002B",
           "Languages": [
             "esp"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
-          "Name": "Movistar Deportes 2",
+          "Name": "Movistar Comedia",
           "Package": "Movistar\u002B",
-          "Languages": [
-            "esp",
-            "vo"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         }
@@ -4284,7 +4272,7 @@
           "IsFta": true
         },
         {
-          "Name": "NAIZ irratia",
+          "Name": "Radio Naiz",
           "Package": "TSA",
           "Languages": [],
           "Type": "Unknown",
@@ -4458,7 +4446,7 @@
     {
       "FrequencyMHz": 11413.7,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -4529,9 +4517,7 @@
         {
           "Name": "Canal\u002B Liga Campeones HD",
           "Package": "Movistar\u002B",
-          "Languages": [
-            "esp"
-          ],
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -4777,8 +4763,8 @@
     {
       "FrequencyMHz": 11508.4,
       "Polarization": "V",
-      "SymbolRateKs": 14400,
-      "Fec": "3/4",
+      "SymbolRateKs": 17140,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -5073,7 +5059,7 @@
     {
       "FrequencyMHz": 11561,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 9600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5171,9 +5157,27 @@
       ]
     },
     {
+      "FrequencyMHz": 11587,
+      "Polarization": "V",
+      "SymbolRateKs": 4800,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11590,
       "Polarization": "V",
       "SymbolRateKs": 9600,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11593.1,
+      "Polarization": "V",
+      "SymbolRateKs": 4800,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5270,9 +5274,18 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11650,
+      "FrequencyMHz": 11643.8,
       "Polarization": "V",
-      "SymbolRateKs": 9600,
+      "SymbolRateKs": 1005,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11648.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -5382,6 +5395,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "SaT.2 HD  Ab 17.2.27",
+          "Package": "HD \u002BSky Deutschland",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "TV",
+          "IsFta": false
         }
       ]
     },
@@ -7216,98 +7238,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
-      "Channels": [
-        {
-          "Name": "Xplore",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "DYN Sport Mix",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "One Terra",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Deluxe Rap",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Deluxe Dance by Kontor",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Just Cooking",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Just Fishing",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "H\u00F6henrausch",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Crime Time",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Serien\u002B",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12129,
@@ -10048,6 +9979,15 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Sat.2  Ab 14.Feb 2027",
+          "Package": "ProSiebenSat.1",
+          "Languages": [
+            "ger"
+          ],
+          "Type": "TV",
+          "IsFta": true
         }
       ]
     },
@@ -10336,12 +10276,12 @@
           "IsFta": true
         },
         {
-          "Name": "Astra Demo",
-          "Package": null,
+          "Name": "Wedotv Movies",
+          "Package": "Amtecco",
           "Languages": [
             "ger"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -10415,116 +10355,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "ALT_Xplore",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_One Terra",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Deluxe Rock",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Deluxe Rap",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Deluxe Dance by Kontor",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Deluxe Flashback",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Just Cooking",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Just Fishing",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Deluxe Lounge",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_H\u00F6henrausch",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_Crime Time",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "ALT_SERIEN\u002B",
-          "Package": "SES",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12633.9,
@@ -10536,7 +10367,7 @@
       "Channels": [
         {
           "Name": "Telegold",
-          "Package": "MB Satellite",
+          "Package": "SES",
           "Languages": [
             "ger"
           ],
@@ -10697,71 +10528,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "One Terra HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Xplore HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Deluxe Dance by Kontor HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Deluxe Flashback HD",
-          "Package": "HD \u002B",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Just Cooking HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Deluxe Rock HD",
-          "Package": "HD \u002B",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Deluxe Rap HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12663.4,
@@ -10880,53 +10647,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Just Fishing HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Crime Time HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Serien\u002B HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Deluxe Lounge HD",
-          "Package": "HD \u002B",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "H\u00F6henrausch HD",
-          "Package": "HD \u002BSky Deutschland",
-          "Languages": [
-            "ger"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12692.25,
@@ -10938,7 +10659,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12734.75,
+      "FrequencyMHz": 12706.6,
+      "Polarization": "V",
+      "SymbolRateKs": 22000,
+      "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12736.1,
       "Polarization": "V",
       "SymbolRateKs": 22000,
       "Fec": "2/3",

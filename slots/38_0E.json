@@ -434,10 +434,10 @@
     {
       "FrequencyMHz": 3879.5,
       "Polarization": "H",
-      "SymbolRateKs": 1800,
-      "Fec": "3/4",
+      "SymbolRateKs": 1300,
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "AJK TV",
@@ -764,9 +764,9 @@
       "FrequencyMHz": 3999,
       "Polarization": "H",
       "SymbolRateKs": 6400,
-      "Fec": "3/5",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": [
         {
           "Name": "Digital 1",
@@ -1003,7 +1003,7 @@
       "FrequencyMHz": 4089,
       "Polarization": "H",
       "SymbolRateKs": 11000,
-      "Fec": "3/4",
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": [
@@ -1012,45 +1012,6 @@
           "Package": null,
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "Geo News",
-          "Package": "GEO TV",
-          "Languages": [
-            "urd"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Geo TV",
-          "Package": "GEO TV",
-          "Languages": [
-            "urd"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "GEO Kahani",
-          "Package": "GEO TV",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Geo Super",
-          "Package": "GEO TV",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Geo Tez",
-          "Package": "GEO TV",
-          "Languages": [],
-          "Type": "TV",
           "IsFta": true
         }
       ]

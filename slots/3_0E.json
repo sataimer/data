@@ -2852,6 +2852,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 10762,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10863,
       "Polarization": "H",
       "SymbolRateKs": 9708,
@@ -2953,7 +2962,7 @@
     {
       "FrequencyMHz": 10999.8,
       "Polarization": "H",
-      "SymbolRateKs": 11500,
+      "SymbolRateKs": 13333,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
@@ -3041,6 +3050,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11169,
+      "Polarization": "H",
+      "SymbolRateKs": 15000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11172.9,
       "Polarization": "V",
       "SymbolRateKs": 2899,
@@ -3059,16 +3077,16 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11281.7,
+      "FrequencyMHz": 11281.4,
       "Polarization": "H",
       "SymbolRateKs": 20833,
-      "Fec": "3/4",
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
-      "FrequencyMHz": 11320.7,
+      "FrequencyMHz": 11320.4,
       "Polarization": "H",
       "SymbolRateKs": 10476,
       "Fec": "3/4",
@@ -3104,20 +3122,13 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11430.2,
+      "FrequencyMHz": 11429.9,
       "Polarization": "H",
-      "SymbolRateKs": 18330,
+      "SymbolRateKs": 18331,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
-        {
-          "Name": "SUDFM_TV",
-          "Package": "RASCOM",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
         {
           "Name": "Canal 2 International",
           "Package": null,
@@ -3212,10 +3223,12 @@
           "IsFta": true
         },
         {
-          "Name": "ROHOBOTH_tv",
+          "Name": "NTA Cameroun",
           "Package": "RASCOM",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -3523,7 +3536,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11646.7,
+      "FrequencyMHz": 11646.4,
       "Polarization": "H",
       "SymbolRateKs": 1900,
       "Fec": "3/4",
@@ -3542,7 +3555,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11656.2,
+      "FrequencyMHz": 11655.9,
       "Polarization": "H",
       "SymbolRateKs": 7350,
       "Fec": "3/4",
@@ -3675,7 +3688,7 @@
     {
       "FrequencyMHz": 12510,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
+      "SymbolRateKs": 6332,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",

@@ -1204,15 +1204,6 @@
           "IsFta": false
         },
         {
-          "Name": "RAZ-3",
-          "Package": "Viasat",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "TET",
           "Package": "Viasat Ukraine",
           "Languages": [
@@ -1247,24 +1238,6 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "Svit\u002B",
-          "Package": "1plus1 Media",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "1\u002B1 International",
-          "Package": "1plus1 Media",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
         },
         {
           "Name": "2\u002B2 Marafon",
@@ -1332,15 +1305,6 @@
         },
         {
           "Name": "Tuso TV",
-          "Package": "1plus1 Media",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Karavan TV",
           "Package": "1plus1 Media",
           "Languages": [
             "ukr"
@@ -1589,24 +1553,6 @@
             "ukr"
           ],
           "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Playboy TV",
-          "Package": "Viasat",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Blue Hustler",
-          "Package": "Viasat",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
           "IsFta": false
         }
       ]
@@ -2776,126 +2722,6 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Viasat Explorer Russia",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat History",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat Nature CEE",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat Kino",
-          "Package": "Viasat",
-          "Languages": [
-            "rus",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat Kino Action",
-          "Package": "Viasat",
-          "Languages": [
-            "rus",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat Kino Comedy",
-          "Package": "Viasat",
-          "Languages": [
-            "rus",
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Viasat Kino World",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Epic Drama HD",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Tvoe Kino Hit",
-          "Package": "Viasat",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Tvoe Kino Action",
-          "Package": "Viasat",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Tvoe Kino Relax",
-          "Package": "Viasat",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "UPL.TV",
-          "Package": "Viasat",
-          "Languages": [
-            "ukr"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Investigation Discovery Russia",
-          "Package": "Viasat",
-          "Languages": [
-            "rus"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Dizi TV",
           "Package": "Viasat",
           "Languages": [
@@ -3427,6 +3253,15 @@
       "Polarization": "H",
       "SymbolRateKs": 1608,
       "Fec": "5/6",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12585,
+      "Polarization": "V",
+      "SymbolRateKs": 512,
+      "Fec": "3/4",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": []

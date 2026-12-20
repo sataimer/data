@@ -65,21 +65,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11554.73,
-      "Polarization": "V",
-      "SymbolRateKs": 34285,
-      "Fec": "1/4",
-      "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11555,
       "Polarization": "H",
       "SymbolRateKs": 29999,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11555,
+      "Polarization": "V",
+      "SymbolRateKs": 34285,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -311,6 +311,15 @@
             "cze"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RTL.",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1142,6 +1151,16 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "Viasat Epic Drama HD.",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "cze",
+            "hun"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
     },
@@ -1268,6 +1287,15 @@
             "hun"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "SuperTV2.",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "hun"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {
@@ -1430,6 +1458,16 @@
             "slk"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Viasat Explore.",
+          "Package": "M:Sat TV",
+          "Languages": [
+            "cze",
+            "hun"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {

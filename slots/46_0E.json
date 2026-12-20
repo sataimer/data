@@ -927,7 +927,7 @@
       "Polarization": "V",
       "SymbolRateKs": 2432,
       "Fec": "2/3",
-      "Standard": "DVB-S2",
+      "Standard": "DVB-S",
       "Modulation": "8PSK",
       "Channels": [
         {
@@ -1712,28 +1712,28 @@
           "Name": "Azam Sports 1 HD",
           "Package": "Azam Digital",
           "Languages": [],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Azam Sports 2 HD",
           "Package": "Azam Digital",
           "Languages": [],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Azam Sports 3 HD",
           "Package": "Azam Digital",
           "Languages": [],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
           "Name": "Azam Sports 4 HD",
           "Package": "Azam Digital",
           "Languages": [],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -2232,6 +2232,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11069.2,
+      "Polarization": "H",
+      "SymbolRateKs": 1695,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11071.7,
       "Polarization": "H",
       "SymbolRateKs": 2500,
@@ -2390,6 +2399,13 @@
           "IsFta": true
         },
         {
+          "Name": "ATV Plus",
+          "Package": "Vector A.G",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Marao TV",
           "Package": "Vector A.G",
           "Languages": [],
@@ -2449,7 +2465,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11134.1,
+      "FrequencyMHz": 11134.4,
       "Polarization": "H",
       "SymbolRateKs": 30000,
       "Fec": "5/6",

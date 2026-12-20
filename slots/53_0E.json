@@ -77,7 +77,7 @@
     {
       "FrequencyMHz": 10992.9,
       "Polarization": "V",
-      "SymbolRateKs": 5000,
+      "SymbolRateKs": 3500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
@@ -300,15 +300,6 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11475.7,
-      "Polarization": "H",
-      "SymbolRateKs": 44999,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11479,
       "Polarization": "V",
       "SymbolRateKs": 6283,
@@ -318,12 +309,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11516,
+      "FrequencyMHz": 11484.7,
       "Polarization": "H",
-      "SymbolRateKs": 1200,
-      "Fec": "3/4",
+      "SymbolRateKs": 44999,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11515.7,
+      "Polarization": "H",
+      "SymbolRateKs": 800,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -616,6 +616,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 12527.6,
+      "Polarization": "H",
+      "SymbolRateKs": 7500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12532.6,
       "Polarization": "V",
       "SymbolRateKs": 54000,
@@ -783,17 +792,7 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Almasera",
-          "Package": "Harmonic",
-          "Languages": [
-            "ara"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 12642.5,

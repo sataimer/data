@@ -2,16 +2,7 @@
   "SlotKey": "9.0E",
   "Transponders": [
     {
-      "FrequencyMHz": 11727.6,
-      "Polarization": "H",
-      "SymbolRateKs": 29999,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11727.7,
+      "FrequencyMHz": 11727.4,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -53,25 +44,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11747,
-      "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11759,
-      "Polarization": "V",
-      "SymbolRateKs": 14324,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11785.1,
+      "FrequencyMHz": 11784.9,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -612,7 +585,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11900.3,
+      "FrequencyMHz": 11900,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -903,7 +876,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11919.5,
+      "FrequencyMHz": 11919.2,
       "Polarization": "V",
       "SymbolRateKs": 30000,
       "Fec": "3/4",
@@ -1538,7 +1511,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11996.2,
+      "FrequencyMHz": 11995.9,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -1600,7 +1573,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12015.3,
+      "FrequencyMHz": 12015,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -1681,13 +1654,6 @@
           ],
           "Type": "TV",
           "IsFta": true
-        },
-        {
-          "Name": "TC ATV 2",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
         }
       ]
     },
@@ -1730,15 +1696,6 @@
           "IsFta": true
         },
         {
-          "Name": "TV Congo  Daytime",
-          "Package": "TELEDIFFUSION DU CONGO",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "PCNE - Phoenix Chinese News \u0026 Entertainment",
           "Package": "GLOBECAST",
           "Languages": [
@@ -1754,15 +1711,6 @@
             "fra"
           ],
           "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIO CONGO",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
           "IsFta": true
         }
       ]
@@ -1937,7 +1885,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12092.1,
+      "FrequencyMHz": 12091.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -2067,12 +2015,12 @@
       ]
     },
     {
-      "FrequencyMHz": 12111.3,
+      "FrequencyMHz": 12111,
       "Polarization": "V",
       "SymbolRateKs": 31400,
-      "Fec": "2/3",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "LA7 HD",
@@ -2144,6 +2092,15 @@
             "ita"
           ],
           "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "Radio Kiss Kiss TV",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
           "IsFta": true
         },
         {
@@ -2389,6 +2346,13 @@
           "IsFta": true
         },
         {
+          "Name": "ARTEORA TV",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "Genius TV",
           "Package": null,
           "Languages": [
@@ -2501,6 +2465,13 @@
             "ita"
           ],
           "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIO ROMA NETWORK",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
           "IsFta": true
         },
         {
@@ -2626,21 +2597,7 @@
           "IsFta": true
         },
         {
-          "Name": "ARTEORA TV",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "BABEL",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIO ROMA NETWORK",
+          "Name": "244",
           "Package": null,
           "Languages": [],
           "Type": "Unknown",
@@ -2810,9 +2767,9 @@
       "FrequencyMHz": 12149.4,
       "Polarization": "V",
       "SymbolRateKs": 31400,
-      "Fec": "2/3",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "Rete 4 HD",
@@ -3188,7 +3145,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12168.8,
+      "FrequencyMHz": 12168.5,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -3488,7 +3445,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12226.4,
+      "FrequencyMHz": 12226.1,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
@@ -4072,7 +4029,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12283.9,
+      "FrequencyMHz": 12283.6,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",
@@ -4250,7 +4207,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12303.1,
+      "FrequencyMHz": 12302.8,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "8/9",
@@ -4668,9 +4625,7 @@
         {
           "Name": "ROMANTICA RADIO",
           "Package": "ROMANTICA RADIO",
-          "Languages": [
-            "ita"
-          ],
+          "Languages": [],
           "Type": "Unknown",
           "IsFta": true
         }
@@ -4950,6 +4905,33 @@
           "IsFta": true
         },
         {
+          "Name": "RTL 102.5",
+          "Package": "Persidera",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIO ZETA",
+          "Package": "Persidera",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "RADIOFRECCIA",
+          "Package": "Persidera",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "RTL 102.5 TRAFFIC",
           "Package": "Persidera",
           "Languages": [],
@@ -4988,33 +4970,6 @@
           "Name": "RTL 102.5 BRO\u0026SIS",
           "Package": "Persidera",
           "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RTL 102.5",
-          "Package": "Persidera",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIO ZETA",
-          "Package": "Persidera",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "RADIOFRECCIA",
-          "Package": "Persidera",
-          "Languages": [
-            "ita"
-          ],
           "Type": "Unknown",
           "IsFta": true
         },
@@ -5580,6 +5535,15 @@
           "IsFta": true
         },
         {
+          "Name": "frisbee",
+          "Package": "Persidera",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "Radio Deejay",
           "Package": "Persidera",
           "Languages": [
@@ -5614,15 +5578,6 @@
           ],
           "Type": "Unknown",
           "IsFta": true
-        },
-        {
-          "Name": "RDS 100% GRANDI SUCCESSI",
-          "Package": "Persidera",
-          "Languages": [
-            "ita"
-          ],
-          "Type": "Unknown",
-          "IsFta": true
         }
       ]
     },
@@ -5636,7 +5591,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12379.8,
+      "FrequencyMHz": 12379.5,
       "Polarization": "V",
       "SymbolRateKs": 31400,
       "Fec": "2/3",
@@ -6786,7 +6741,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12475.7,
+      "FrequencyMHz": 12475.4,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "2/3",

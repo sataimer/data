@@ -1185,6 +1185,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 10727.9,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 10732.4,
       "Polarization": "V",
       "SymbolRateKs": 9600,
@@ -1934,8 +1943,8 @@
     {
       "FrequencyMHz": 11246.7,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
-      "Fec": "5/6",
+      "SymbolRateKs": 7200,
+      "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -2067,6 +2076,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11355.8,
+      "Polarization": "H",
+      "SymbolRateKs": 489,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11460,
       "Polarization": "H",
       "SymbolRateKs": 63907,
@@ -2085,9 +2103,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11574.5,
+      "FrequencyMHz": 11584.2,
       "Polarization": "H",
-      "SymbolRateKs": 43518,
+      "SymbolRateKs": 108853,
       "Fec": "None",
       "Standard": "DVB-S2X",
       "Modulation": "AUTO",
@@ -2249,10 +2267,10 @@
     {
       "FrequencyMHz": 12581,
       "Polarization": "V",
-      "SymbolRateKs": 8450,
-      "Fec": "3/4",
+      "SymbolRateKs": 8500,
+      "Fec": "1/3",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -2340,8 +2358,8 @@
       "FrequencyMHz": 12681.7,
       "Polarization": "H",
       "SymbolRateKs": 30128,
-      "Fec": "AUTO",
-      "Standard": "DVB-S2",
+      "Fec": "5/6",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -2358,9 +2376,9 @@
       "FrequencyMHz": 12736,
       "Polarization": "V",
       "SymbolRateKs": 4000,
-      "Fec": "None",
+      "Fec": "9/10",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "ZAP Viva HD",

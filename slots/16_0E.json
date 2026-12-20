@@ -2343,11 +2343,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11127.1,
+      "FrequencyMHz": 11128.6,
       "Polarization": "H",
-      "SymbolRateKs": 8022,
-      "Fec": "25/36",
-      "Standard": "DVB-S2X",
+      "SymbolRateKs": 9875,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -7129,9 +7129,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12512.1,
+      "FrequencyMHz": 12511.4,
       "Polarization": "V",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 3600,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -7447,7 +7447,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12546.8,
+      "FrequencyMHz": 12546.1,
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -7665,7 +7665,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12603.1,
+      "FrequencyMHz": 12602.4,
       "Polarization": "H",
       "SymbolRateKs": 7201,
       "Fec": "3/4",
@@ -7746,7 +7746,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12629.8,
+      "FrequencyMHz": 12629.5,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -8069,15 +8069,6 @@
           "Name": "1530 Paprotnia SuperNova",
           "Package": null,
           "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
-        },
-        {
-          "Name": "2000 ESKA SES",
-          "Package": null,
-          "Languages": [
-            "pol"
-          ],
           "Type": "Unknown",
           "IsFta": true
         },
@@ -8767,12 +8758,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12712.9,
+      "FrequencyMHz": 12712.4,
       "Polarization": "H",
       "SymbolRateKs": 3615,
       "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

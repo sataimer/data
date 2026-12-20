@@ -559,6 +559,15 @@
       ]
     },
     {
+      "FrequencyMHz": 11464.7,
+      "Polarization": "H",
+      "SymbolRateKs": 667,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11465.2,
       "Polarization": "H",
       "SymbolRateKs": 667,
@@ -3193,6 +3202,15 @@
           "IsFta": true
         },
         {
+          "Name": "Radio Kiss Kiss TV",
+          "Package": null,
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "ITALIA 121",
           "Package": "Canale Italia",
           "Languages": [],
@@ -4590,6 +4608,15 @@
     },
     {
       "FrequencyMHz": 12690,
+      "Polarization": "H",
+      "SymbolRateKs": 35294,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12690,
       "Polarization": "V",
       "SymbolRateKs": 35294,
       "Fec": "2/3",
@@ -4937,6 +4964,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 12732,
+      "Polarization": "H",
+      "SymbolRateKs": 29500,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 12732,

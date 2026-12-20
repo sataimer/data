@@ -1107,7 +1107,7 @@
         },
         {
           "Name": "Sony Aath",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [],
           "Type": "TV",
           "IsFta": false
@@ -1235,7 +1235,7 @@
         },
         {
           "Name": "SONY AATH Hindi",
-          "Package": null,
+          "Package": "SONY",
           "Languages": [
             "hin"
           ],
@@ -4473,9 +4473,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11461.4,
+      "FrequencyMHz": 11462.1,
       "Polarization": "V",
-      "SymbolRateKs": 9073,
+      "SymbolRateKs": 10244,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
@@ -4540,7 +4540,7 @@
       "Polarization": "V",
       "SymbolRateKs": 2250,
       "Fec": "2/3",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "16APSK",
       "Channels": []
     },
@@ -4662,21 +4662,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11659.2,
-      "Polarization": "V",
-      "SymbolRateKs": 4954,
-      "Fec": "1/4",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11662.3,
       "Polarization": "H",
       "SymbolRateKs": 7931,
       "Fec": "None",
       "Standard": "DVB-S2",
       "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11666.8,
+      "Polarization": "V",
+      "SymbolRateKs": 19700,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -5094,6 +5094,15 @@
           "IsFta": true
         },
         {
+          "Name": "G-Eye TV",
+          "Package": "ViewMedia",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Kingdom TV",
           "Package": "ViewMedia",
           "Languages": [
@@ -5128,7 +5137,7 @@
           "IsFta": true
         },
         {
-          "Name": "CCTV Zimbabwe",
+          "Name": "CT Live! Beats",
           "Package": "ViewMedia",
           "Languages": [
             "eng"
@@ -5147,15 +5156,6 @@
           "Name": "Dove Entertainment",
           "Package": "ViewMedia",
           "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "APTIM TV",
-          "Package": "ViewMedia",
-          "Languages": [
-            "eng"
-          ],
           "Type": "TV",
           "IsFta": true
         },
@@ -5694,8 +5694,8 @@
           "IsFta": false
         },
         {
-          "Name": "F2930",
-          "Package": "MCK",
+          "Name": "City",
+          "Package": "Multichoice Africa",
           "Languages": [
             "eng"
           ],
@@ -5703,9 +5703,11 @@
           "IsFta": false
         },
         {
-          "Name": "F2935",
-          "Package": "MCK",
-          "Languages": [],
+          "Name": "Jive",
+          "Package": "Multichoice Africa",
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
