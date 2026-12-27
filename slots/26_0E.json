@@ -3141,7 +3141,7 @@
       ]
     },
     {
-      "FrequencyMHz": 11977.7,
+      "FrequencyMHz": 11976.8,
       "Polarization": "V",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -3393,26 +3393,38 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "test.1",
+          "Name": "Thmanyah 1",
           "Package": "thmanyah",
           "Languages": [
-            "ara"
+            "ara",
+            "eng"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "test.2",
+          "Name": "Thmanyah 2",
           "Package": "thmanyah",
           "Languages": [
-            "ara"
+            "ara",
+            "eng"
           ],
-          "Type": "Unknown",
+          "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "Thmanyah 3",
+          "Package": "thmanyah",
+          "Languages": [
+            "ara",
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
         },
         {
           "Name": "Thmanyah 1",
-          "Package": "Asharq Bloomberg",
+          "Package": "thmanyah",
           "Languages": [
             "ara"
           ],
@@ -3703,7 +3715,7 @@
       ]
     },
     {
-      "FrequencyMHz": 12073.6,
+      "FrequencyMHz": 12072.7,
       "Polarization": "H",
       "SymbolRateKs": 27500,
       "Fec": "3/4",
@@ -4534,8 +4546,8 @@
     {
       "FrequencyMHz": 12266.4,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
-      "Fec": "2/3",
+      "SymbolRateKs": 29900,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": [
@@ -6050,7 +6062,7 @@
       "Channels": [
         {
           "Name": "ENTV HD",
-          "Package": "TDA DZ",
+          "Package": "TDA",
           "Languages": [
             "ara"
           ],
@@ -6077,7 +6089,7 @@
         },
         {
           "Name": "Alg\u00E9rie 5",
-          "Package": "tda",
+          "Package": "TDA",
           "Languages": [
             "ara"
           ],
@@ -6142,7 +6154,7 @@
           "IsFta": true
         },
         {
-          "Name": "RADI0_CHAINE 3",
+          "Name": "CHAINE 3",
           "Package": "TDA",
           "Languages": [
             "fra"
@@ -7103,10 +7115,19 @@
       ]
     },
     {
-      "FrequencyMHz": 12594.4,
+      "FrequencyMHz": 12593,
       "Polarization": "H",
-      "SymbolRateKs": 4146,
-      "Fec": "7/8",
+      "SymbolRateKs": 3968,
+      "Fec": "2/3",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12595.1,
+      "Polarization": "H",
+      "SymbolRateKs": 3834,
+      "Fec": "2/3",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
       "Channels": []
@@ -7130,12 +7151,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12614.2,
+      "FrequencyMHz": 12613.2,
       "Polarization": "H",
-      "SymbolRateKs": 5123,
-      "Fec": "2/3",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 4999,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -7168,9 +7189,9 @@
     {
       "FrequencyMHz": 12632.7,
       "Polarization": "V",
-      "SymbolRateKs": 3600,
+      "SymbolRateKs": 4200,
       "Fec": "5/6",
-      "Standard": "DVB-S2",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -7282,6 +7303,13 @@
           "IsFta": true
         },
         {
+          "Name": "Radio Jeune",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "R-Tunisie Internationale",
           "Package": null,
           "Languages": [],
@@ -7327,7 +7355,17 @@
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Ministry of Media",
+          "Package": "ERICSSON Television",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 12649.6,
@@ -7357,12 +7395,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12666.5,
+      "FrequencyMHz": 12666.8,
       "Polarization": "H",
-      "SymbolRateKs": 2509,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "SymbolRateKs": 2501,
+      "Fec": "1/2",
+      "Standard": "DVB-S",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {

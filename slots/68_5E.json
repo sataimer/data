@@ -1127,13 +1127,6 @@
           "IsFta": false
         },
         {
-          "Name": "CH16 (Kolkata CH8)",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
           "Name": "SONY WAH",
           "Package": "SONY",
           "Languages": [
@@ -1153,13 +1146,6 @@
             "vo",
             "ben"
           ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Sony Aath MPEG 4",
-          "Package": null,
-          "Languages": [],
           "Type": "Unknown",
           "IsFta": false
         },
@@ -1336,20 +1322,6 @@
           "Languages": [
             "mal"
           ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Download 200",
-          "Package": null,
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "CH 8 Kolkata PIDs",
-          "Package": null,
-          "Languages": [],
           "Type": "Unknown",
           "IsFta": false
         },
@@ -3483,15 +3455,6 @@
           "IsFta": false
         },
         {
-          "Name": "Bhojpuri Cinema",
-          "Package": "Indo Teleport",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
           "Name": "Jan TV Plus",
           "Package": "Indo Teleport",
           "Languages": [
@@ -4260,8 +4223,8 @@
       "FrequencyMHz": 10967.9,
       "Polarization": "V",
       "SymbolRateKs": 3792,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -4530,9 +4493,9 @@
       "FrequencyMHz": 11491.6,
       "Polarization": "V",
       "SymbolRateKs": 1000,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
@@ -4593,9 +4556,9 @@
       "FrequencyMHz": 11529.7,
       "Polarization": "H",
       "SymbolRateKs": 3888,
-      "Fec": "3/4",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {

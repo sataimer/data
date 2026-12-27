@@ -30,6 +30,15 @@
     },
     {
       "FrequencyMHz": 11043.3,
+      "Polarization": "H",
+      "SymbolRateKs": 44100,
+      "Fec": "9/10",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11043.3,
       "Polarization": "V",
       "SymbolRateKs": 44100,
       "Fec": "9/10",
@@ -477,15 +486,6 @@
           "IsFta": false
         }
       ]
-    },
-    {
-      "FrequencyMHz": 11049,
-      "Polarization": "H",
-      "SymbolRateKs": 3600,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 11059,
@@ -1075,7 +1075,7 @@
       "FrequencyMHz": 12535,
       "Polarization": "V",
       "SymbolRateKs": 51427,
-      "Fec": "25/36",
+      "Fec": "4/5",
       "Standard": "DVB-S2X",
       "Modulation": "16APSK",
       "Channels": []
@@ -1349,10 +1349,8 @@
         },
         {
           "Name": "Sky News International",
-          "Package": null,
-          "Languages": [
-            "eng"
-          ],
+          "Package": "MTNTV",
+          "Languages": [],
           "Type": "TV",
           "IsFta": false
         },
@@ -1482,6 +1480,15 @@
           "IsFta": false
         },
         {
+          "Name": "TEMP 2",
+          "Package": "MTNTV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
           "Name": "CNN International Europe",
           "Package": "Anuvu",
           "Languages": [
@@ -1581,12 +1588,30 @@
           "IsFta": false
         },
         {
+          "Name": "Rai News 24",
+          "Package": "MTNTV",
+          "Languages": [
+            "ita"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
           "Name": "Hunan TV",
           "Package": "Anuvu",
           "Languages": [
             "chi"
           ],
           "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TEMP 3",
+          "Package": "MTNTV",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
           "IsFta": false
         },
         {

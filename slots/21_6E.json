@@ -239,8 +239,8 @@
     {
       "FrequencyMHz": 10988.8,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
-      "Fec": "3/4",
+      "SymbolRateKs": 2200,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -529,7 +529,7 @@
       "Polarization": "V",
       "SymbolRateKs": 7619,
       "Fec": "3/4",
-      "Standard": "DVB-S2X",
+      "Standard": "DVB-S2",
       "Modulation": "AUTO",
       "Channels": []
     },
@@ -750,6 +750,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11473.5,
+      "Polarization": "H",
+      "SymbolRateKs": 1000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11474.5,
       "Polarization": "H",
       "SymbolRateKs": 3152,
@@ -905,12 +914,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11496.4,
+      "FrequencyMHz": 11495.8,
       "Polarization": "H",
-      "SymbolRateKs": 2000,
-      "Fec": "3/4",
+      "SymbolRateKs": 1580,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -934,10 +943,10 @@
     {
       "FrequencyMHz": 11498,
       "Polarization": "H",
-      "SymbolRateKs": 1497,
-      "Fec": "3/4",
+      "SymbolRateKs": 1600,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -952,6 +961,15 @@
     {
       "FrequencyMHz": 11499.8,
       "Polarization": "H",
+      "SymbolRateKs": 1620,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11499.9,
+      "Polarization": "V",
       "SymbolRateKs": 1620,
       "Fec": "5/6",
       "Standard": "DVB-S2",
@@ -2219,9 +2237,9 @@
       "FrequencyMHz": 12698.9,
       "Polarization": "V",
       "SymbolRateKs": 1200,
-      "Fec": "1/4",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {

@@ -1400,6 +1400,15 @@
       ]
     },
     {
+      "FrequencyMHz": 3883.7,
+      "Polarization": "L",
+      "SymbolRateKs": 1459,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 3910.8,
       "Polarization": "L",
       "SymbolRateKs": 1000,
@@ -1462,9 +1471,45 @@
       ]
     },
     {
+      "FrequencyMHz": 3923.8,
+      "Polarization": "L",
+      "SymbolRateKs": 1249,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 3937.4,
       "Polarization": "R",
       "SymbolRateKs": 5130,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3940.5,
+      "Polarization": "L",
+      "SymbolRateKs": 5261,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3946.8,
+      "Polarization": "L",
+      "SymbolRateKs": 4672,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3954.3,
+      "Polarization": "L",
+      "SymbolRateKs": 6250,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1557,6 +1602,15 @@
           "IsFta": false
         }
       ]
+    },
+    {
+      "FrequencyMHz": 3968.7,
+      "Polarization": "R",
+      "SymbolRateKs": 4500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "16APSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 3977,
@@ -1658,6 +1712,13 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1702,6 +1763,13 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1761,6 +1829,15 @@
       ]
     },
     {
+      "FrequencyMHz": 4066.7,
+      "Polarization": "L",
+      "SymbolRateKs": 2166,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 4076.7,
       "Polarization": "L",
       "SymbolRateKs": 8233,
@@ -1776,6 +1853,42 @@
       "Fec": "13/18",
       "Standard": "DVB-S2X",
       "Modulation": "16APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4136.5,
+      "Polarization": "L",
+      "SymbolRateKs": 20780,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4148,
+      "Polarization": "R",
+      "SymbolRateKs": 2400,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4160.5,
+      "Polarization": "R",
+      "SymbolRateKs": 16327,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4180,
+      "Polarization": "R",
+      "SymbolRateKs": 16327,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     }
   ]

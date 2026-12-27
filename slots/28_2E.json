@@ -11,9 +11,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10728,
+      "FrequencyMHz": 10735,
       "Polarization": "V",
-      "SymbolRateKs": 23000,
+      "SymbolRateKs": 27500,
       "Fec": "2/3",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -2551,7 +2551,7 @@
         },
         {
           "Name": "GOD U.K. \u0026 Ireland",
-          "Package": "Sky Digital",
+          "Package": "BSkyB",
           "Languages": [
             "eng"
           ],
@@ -2560,7 +2560,7 @@
         },
         {
           "Name": "Revelation TV",
-          "Package": "Sky Digital",
+          "Package": "BSkyB",
           "Languages": [
             "eng"
           ],
@@ -3003,6 +3003,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11552.8,
+      "Polarization": "V",
+      "SymbolRateKs": 23000,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11567.5,
@@ -3686,6 +3695,15 @@
       "Fec": "2/3",
       "Standard": "DVB-S",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12012,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -5619,7 +5637,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Drama HD",
+          "Name": "Sky Hallmark\u002B HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5655,7 +5673,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Action HD",
+          "Name": "Sky Indiana Jones HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5664,7 +5682,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Family HD",
+          "Name": "Sky Shaun HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5700,7 +5718,7 @@
           "IsFta": false
         },
         {
-          "Name": "Sky Bourne HD",
+          "Name": "Sky M:I HD",
           "Package": "Sky Digital",
           "Languages": [
             "eng"
@@ -5715,7 +5733,7 @@
       "Polarization": "H",
       "SymbolRateKs": 31428,
       "Fec": "1/4",
-      "Standard": "DVB-S2",
+      "Standard": "DVB-S2X",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -6443,12 +6461,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12692.6,
+      "FrequencyMHz": 12691.9,
       "Polarization": "V",
-      "SymbolRateKs": 3750,
-      "Fec": "2/3",
+      "SymbolRateKs": 9600,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

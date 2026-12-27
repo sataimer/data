@@ -341,7 +341,7 @@
           "IsFta": true
         },
         {
-          "Name": "Grand Cinema",
+          "Name": "Iran Shahr",
           "Package": "WNS",
           "Languages": [
             "far"
@@ -1499,7 +1499,7 @@
           "IsFta": true
         },
         {
-          "Name": "Salam Radio Watandar",
+          "Name": "Salam Watandar Radio",
           "Package": "WNS",
           "Languages": [
             "far"
@@ -1850,9 +1850,9 @@
       "FrequencyMHz": 11027.5,
       "Polarization": "H",
       "SymbolRateKs": 4540,
-      "Fec": "None",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -2209,12 +2209,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11365.9,
+      "FrequencyMHz": 11365.6,
       "Polarization": "V",
       "SymbolRateKs": 6400,
-      "Fec": "3/4",
+      "Fec": "1/4",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -2361,7 +2361,7 @@
           "IsFta": true
         },
         {
-          "Name": "Persiana China",
+          "Name": "Persiana Asia",
           "Package": "Persiana Cast",
           "Languages": [
             "far"
@@ -2397,6 +2397,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11384.1,
+      "Polarization": "H",
+      "SymbolRateKs": 2500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11396.6,

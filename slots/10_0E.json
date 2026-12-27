@@ -11,7 +11,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3836,
+      "FrequencyMHz": 3836.3,
       "Polarization": "R",
       "SymbolRateKs": 1650,
       "Fec": "5/6",
@@ -48,7 +48,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3860.8,
+      "FrequencyMHz": 3861,
       "Polarization": "R",
       "SymbolRateKs": 4042,
       "Fec": "2/3",
@@ -98,10 +98,10 @@
     {
       "FrequencyMHz": 3874,
       "Polarization": "R",
-      "SymbolRateKs": 3333,
-      "Fec": "2/3",
+      "SymbolRateKs": 2083,
+      "Fec": "8/9",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Deeper Christian Life Ministry HD",
@@ -142,7 +142,309 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 3900,
+      "FrequencyMHz": 3904.1,
+      "Polarization": "L",
+      "SymbolRateKs": 3750,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3908.8,
+      "Polarization": "L",
+      "SymbolRateKs": 2750,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3917.1,
+      "Polarization": "L",
+      "SymbolRateKs": 4500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3943,
+      "Polarization": "R",
+      "SymbolRateKs": 2083,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3945,
+      "Polarization": "R",
+      "SymbolRateKs": 2083,
+      "Fec": "3/5",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3949,
+      "Polarization": "R",
+      "SymbolRateKs": 1212,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "HIP TV",
+          "Package": "Harmonic",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 3963.7,
+      "Polarization": "L",
+      "SymbolRateKs": 13333,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3964.2,
+      "Polarization": "R",
+      "SymbolRateKs": 13333,
+      "Fec": "None",
+      "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3985.8,
+      "Polarization": "L",
+      "SymbolRateKs": 21867,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3986,
+      "Polarization": "R",
+      "SymbolRateKs": 18260,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "Salam TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Uganda Catholic TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "UBC TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "NTV Uganda",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "NBS (Uganda)",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Bukedde TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Bukedde 2",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "BBS TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Tayari West",
+          "Package": "Azam",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "TV West (Uganda)",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Spark TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Salt TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Channel 44",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Top TV Uganda",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Chamuka TV",
+          "Package": "Azam",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Kingdom TV Uganda",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "King Solomon TV",
+          "Package": "Azam",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "KBS TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Sanyuka TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Baba TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Bunyoro TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "West Nile TV",
+          "Package": "Azam",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 3998.7,
+      "Polarization": "L",
+      "SymbolRateKs": 2500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "32APSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4011,
       "Polarization": "R",
       "SymbolRateKs": 23330,
       "Fec": "8/9",
@@ -655,371 +957,6 @@
       ]
     },
     {
-      "FrequencyMHz": 3904.1,
-      "Polarization": "L",
-      "SymbolRateKs": 3750,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3908.8,
-      "Polarization": "L",
-      "SymbolRateKs": 2750,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "AUTO",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3917.1,
-      "Polarization": "L",
-      "SymbolRateKs": 4500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3943,
-      "Polarization": "R",
-      "SymbolRateKs": 2083,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3945,
-      "Polarization": "R",
-      "SymbolRateKs": 2083,
-      "Fec": "3/5",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3949,
-      "Polarization": "R",
-      "SymbolRateKs": 1212,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "HIP TV",
-          "Package": "Harmonic",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 3963.7,
-      "Polarization": "L",
-      "SymbolRateKs": 13333,
-      "Fec": "None",
-      "Standard": "DVB-S2X",
-      "Modulation": "AUTO",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3964.2,
-      "Polarization": "R",
-      "SymbolRateKs": 13333,
-      "Fec": "None",
-      "Standard": "DVB-S2X",
-      "Modulation": "AUTO",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3985.8,
-      "Polarization": "L",
-      "SymbolRateKs": 21867,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 3986,
-      "Polarization": "R",
-      "SymbolRateKs": 18260,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Salam TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Uganda Catholic TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "UBC TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "NTV Uganda",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "NBS (Uganda)",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Bukedde TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Bukedde 2",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "BBS TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Tayari West",
-          "Package": "Azam",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "TV West (Uganda)",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Spark TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Salt TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Channel 44",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Top TV Uganda",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Chamuka TV",
-          "Package": "Azam",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Kingdom TV Uganda",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "King Solomon TV",
-          "Package": "Azam",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "KBS TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Sanyuka TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Baba TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Bunyoro TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "West Nile TV",
-          "Package": "Azam",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 3998.7,
-      "Polarization": "L",
-      "SymbolRateKs": 2500,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "32APSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4008,
-      "Polarization": "R",
-      "SymbolRateKs": 3600,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "Antenne A",
-          "Package": "Harmonic",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Cinarc TV",
-          "Package": "Harmonic",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "RTNC",
-          "Package": "Harmonic",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "B-One TV",
-          "Package": "Harmonic",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "T\u00E9l\u00E9 7",
-          "Package": "Harmonic",
-          "Languages": [
-            "fra"
-          ],
-          "Type": "TV",
-          "IsFta": true
-        },
-        {
-          "Name": "Moli\u00E8re TV",
-          "Package": "Harmonic",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
-          "Name": "Tele 50",
-          "Package": "Harmonic",
-          "Languages": [],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
-    },
-    {
       "FrequencyMHz": 4020.9,
       "Polarization": "L",
       "SymbolRateKs": 35328,
@@ -1119,7 +1056,61 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Antenne A",
+          "Package": "Harmonic",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Cinarc TV",
+          "Package": "Harmonic",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "RTNC",
+          "Package": "Harmonic",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "B-One TV",
+          "Package": "Harmonic",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "T\u00E9l\u00E9 7",
+          "Package": "Harmonic",
+          "Languages": [
+            "fra"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "Moli\u00E8re TV",
+          "Package": "Harmonic",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Tele 50",
+          "Package": "Harmonic",
+          "Languages": [],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 4067.3,
@@ -1178,8 +1169,8 @@
     {
       "FrequencyMHz": 10721.4,
       "Polarization": "H",
-      "SymbolRateKs": 7500,
-      "Fec": "5/6",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -1280,6 +1271,15 @@
       "Fec": "None",
       "Standard": "DVB-S2X",
       "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10834.2,
+      "Polarization": "H",
+      "SymbolRateKs": 739,
+      "Fec": "8/9",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1970,8 +1970,8 @@
     {
       "FrequencyMHz": 11258.2,
       "Polarization": "V",
-      "SymbolRateKs": 7120,
-      "Fec": "2/3",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -1995,6 +1995,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11267.3,
+      "Polarization": "V",
+      "SymbolRateKs": 7200,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11273.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
@@ -2013,7 +2022,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11287.56,
+      "FrequencyMHz": 11285.3,
       "Polarization": "V",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
@@ -2103,9 +2112,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11584.2,
+      "FrequencyMHz": 11574.3,
       "Polarization": "H",
-      "SymbolRateKs": 108853,
+      "SymbolRateKs": 43519,
       "Fec": "None",
       "Standard": "DVB-S2X",
       "Modulation": "AUTO",
@@ -2265,7 +2274,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12581,
+      "FrequencyMHz": 12580.7,
       "Polarization": "V",
       "SymbolRateKs": 8500,
       "Fec": "1/3",
@@ -2358,9 +2367,9 @@
       "FrequencyMHz": 12681.7,
       "Polarization": "H",
       "SymbolRateKs": 30128,
-      "Fec": "5/6",
+      "Fec": "None",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -2369,16 +2378,16 @@
       "SymbolRateKs": 20086,
       "Fec": "3/4",
       "Standard": "DVB-S2X",
-      "Modulation": "16APSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 12736,
       "Polarization": "V",
       "SymbolRateKs": 4000,
-      "Fec": "9/10",
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": [
         {
           "Name": "ZAP Viva HD",

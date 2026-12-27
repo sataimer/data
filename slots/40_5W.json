@@ -526,12 +526,21 @@
       ]
     },
     {
-      "FrequencyMHz": 3915,
+      "FrequencyMHz": 3912.5,
       "Polarization": "L",
-      "SymbolRateKs": 3750,
-      "Fec": "3/4",
+      "SymbolRateKs": 2500,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 3915.7,
+      "Polarization": "L",
+      "SymbolRateKs": 2700,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -544,32 +553,32 @@
       "Channels": [
         {
           "Name": "America TV",
-          "Package": "CPR",
+          "Package": "America",
           "Languages": [
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "America TV",
-          "Package": "CPR",
+          "Package": "America",
           "Languages": [
             "eng",
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "America TV",
-          "Package": "CPR",
+          "Package": "America",
           "Languages": [
             "eng",
             "esp"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "PDG Service",
@@ -710,21 +719,21 @@
       ]
     },
     {
-      "FrequencyMHz": 3967,
+      "FrequencyMHz": 3966.2,
       "Polarization": "R",
-      "SymbolRateKs": 5000,
-      "Fec": "2/3",
+      "SymbolRateKs": 4762,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
-      "FrequencyMHz": 3972,
+      "FrequencyMHz": 3971.5,
       "Polarization": "R",
-      "SymbolRateKs": 2000,
-      "Fec": "5/6",
+      "SymbolRateKs": 1211,
+      "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -871,7 +880,7 @@
           "IsFta": true
         },
         {
-          "Name": "Se\u0451al Colombia M\u0453vil",
+          "Name": "Se\u00F1al Colombia M\u00F3vil",
           "Package": "RTVC",
           "Languages": [],
           "Type": "Unknown",
@@ -882,14 +891,14 @@
           "Package": "RTVC",
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "RADIONICA",
           "Package": "RTVC",
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
@@ -1754,7 +1763,7 @@
           "IsFta": true
         },
         {
-          "Name": "RAIZAL TV",
+          "Name": "[02] RAIZAL TV",
           "Package": "TELEISLAS",
           "Languages": [
             "eng"
@@ -1763,15 +1772,6 @@
           "IsFta": true
         }
       ]
-    },
-    {
-      "FrequencyMHz": 4060.4,
-      "Polarization": "R",
-      "SymbolRateKs": 4286,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 4065,
@@ -2160,10 +2160,10 @@
         },
         {
           "Name": "TELEANTIOQUIA RADIO",
-          "Package": "TELEANTIOQUIA",
+          "Package": null,
           "Languages": [],
           "Type": "Unknown",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
@@ -2196,163 +2196,12 @@
       ]
     },
     {
-      "FrequencyMHz": 4111,
-      "Polarization": "R",
-      "SymbolRateKs": 2000,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4118.5,
-      "Polarization": "R",
-      "SymbolRateKs": 2960,
-      "Fec": "3/4",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4125,
-      "Polarization": "R",
-      "SymbolRateKs": 3255,
-      "Fec": "5/6",
-      "Standard": "DVB-S",
-      "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4126,
-      "Polarization": "L",
-      "SymbolRateKs": 3750,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4131,
-      "Polarization": "L",
-      "SymbolRateKs": 4280,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 4131.9,
       "Polarization": "R",
       "SymbolRateKs": 22505,
       "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 4134.5,
-      "Polarization": "L",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "USA Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "SU Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Dreamworks Brasil",
-          "Package": null,
-          "Languages": [
-            "por"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "E! Brasil",
-          "Package": "Amagi",
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Universal Premiere Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Universal Reality Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "UC Brasil",
-          "Package": null,
-          "Languages": [
-            "por",
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Liga 1 Max",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "Liga 1 Basico",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 4134.5,
-      "Polarization": "R",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "BBC One London",
@@ -2364,38 +2213,48 @@
           "IsFta": false
         },
         {
-          "Name": "02 BBC Two",
+          "Name": "BBC Two England",
           "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "03 ITV",
+          "Name": "ITV",
           "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "18 Sky Sports",
+          "Name": "Sky Sports 1",
           "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "19 TNT Sports",
+          "Name": "TNT Sports 1",
           "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
-          "Name": "20 BFBS Sport",
+          "Name": "BFBS Sport",
           "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "TV",
           "IsFta": false
         },
         {
@@ -2410,42 +2269,54 @@
         {
           "Name": "11 Channel 4 delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "12 Channel 5 delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "08 BBC One delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "09 BBC Two delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "10 ITV delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
         {
           "Name": "13 BFBS Extra delayed",
           "Package": "BFBS",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
           "IsFta": false
         },
@@ -2462,17 +2333,10 @@
           "Name": "Kantipur TV",
           "Package": "BFBS",
           "Languages": [
-            "nep"
+            "eng"
           ],
           "Type": "TV",
           "IsFta": false
-        },
-        {
-          "Name": "28",
-          "Package": "BFBS",
-          "Languages": [],
-          "Type": "Unknown",
-          "IsFta": true
         },
         {
           "Name": "02 BFBS Radio 2",
@@ -2482,11 +2346,9 @@
           "IsFta": false
         },
         {
-          "Name": "22 BFBS Best of British",
+          "Name": "22 BFBS Christmas",
           "Package": "BFBS",
-          "Languages": [
-            "eng"
-          ],
+          "Languages": [],
           "Type": "Unknown",
           "IsFta": true
         },
@@ -2582,11 +2444,255 @@
           "IsFta": true
         },
         {
+          "Name": "99(DATA)",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "06",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "04",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "05",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "16",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "07",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "04",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "12",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "28",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "14",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "10",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "18",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "25",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "26",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "08",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "06",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "07",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "15",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "16",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "17",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
+          "Name": "30",
+          "Package": "BFBS",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
+        {
           "Name": "8728 Quadrille Data",
           "Package": "BFBS",
           "Languages": [],
           "Type": "Unknown",
           "IsFta": true
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4134.5,
+      "Polarization": "L",
+      "SymbolRateKs": 30000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "USA Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "SU Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Dreamworks Brasil",
+          "Package": null,
+          "Languages": [
+            "por"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "E! Brasil",
+          "Package": "Amagi",
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Universal Premiere Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Universal Reality Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "UC Brasil",
+          "Package": null,
+          "Languages": [
+            "por",
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Liga 1 Max",
+          "Package": null,
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "Liga 1 Basico",
+          "Package": null,
+          "Languages": [
+            "esp"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
         }
       ]
     },
@@ -2705,15 +2811,6 @@
       "Modulation": "8PSK",
       "Channels": [
         {
-          "Name": "Pasiones Latinoam\u00E9rica HD",
-          "Package": null,
-          "Languages": [
-            "esp"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        },
-        {
           "Name": "Cubavision Internacional",
           "Package": "OVERON",
           "Languages": [
@@ -2721,17 +2818,17 @@
           ],
           "Type": "TV",
           "IsFta": true
+        },
+        {
+          "Name": "Pasiones Latinoam\u00E9rica HD",
+          "Package": null,
+          "Languages": [
+            "esp"
+          ],
+          "Type": "TV",
+          "IsFta": false
         }
       ]
-    },
-    {
-      "FrequencyMHz": 4194,
-      "Polarization": "R",
-      "SymbolRateKs": 5520,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
-      "Channels": []
     },
     {
       "FrequencyMHz": 4196,

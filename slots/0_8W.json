@@ -925,12 +925,12 @@
       ]
     },
     {
-      "FrequencyMHz": 10804,
+      "FrequencyMHz": 10809.4,
       "Polarization": "H",
-      "SymbolRateKs": 15763,
-      "Fec": "None",
+      "SymbolRateKs": 25000,
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "AUTO",
+      "Modulation": "8PSK",
       "Channels": [
         {
           "Name": "Mezzo Live HD",
@@ -1608,18 +1608,18 @@
       "FrequencyMHz": 10960,
       "Polarization": "V",
       "SymbolRateKs": 1363,
-      "Fec": "1/2",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 10970.1,
       "Polarization": "V",
-      "SymbolRateKs": 15000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
+      "SymbolRateKs": 16962,
+      "Fec": "3/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "16APSK",
       "Channels": []
     },
     {
@@ -1756,7 +1756,7 @@
       "SymbolRateKs": 592,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -3377,7 +3377,7 @@
     {
       "FrequencyMHz": 11437.4,
       "Polarization": "V",
-      "SymbolRateKs": 5000,
+      "SymbolRateKs": 10000,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "32APSK",
@@ -3456,11 +3456,11 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11497.3,
+      "FrequencyMHz": 11498.1,
       "Polarization": "V",
-      "SymbolRateKs": 3333,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
+      "SymbolRateKs": 11245,
+      "Fec": "13/18",
+      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -4021,9 +4021,9 @@
       "FrequencyMHz": 11766,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "11/20",
+      "Fec": "3/4",
       "Standard": "DVB-S2X",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -9040,9 +9040,9 @@
       "FrequencyMHz": 12341.4,
       "Polarization": "V",
       "SymbolRateKs": 30000,
-      "Fec": "8/9",
+      "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "32APSK",
       "Channels": []
     },
     {

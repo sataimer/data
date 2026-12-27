@@ -11,10 +11,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10956.5,
+      "FrequencyMHz": 10957.1,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
+      "SymbolRateKs": 2500,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -31,8 +31,8 @@
     {
       "FrequencyMHz": 10962,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
+      "SymbolRateKs": 2222,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -83,10 +83,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10978.5,
+      "FrequencyMHz": 10980.1,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
+      "SymbolRateKs": 4100,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -104,6 +104,15 @@
       "FrequencyMHz": 10985.1,
       "Polarization": "H",
       "SymbolRateKs": 5000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 10986.1,
+      "Polarization": "V",
+      "SymbolRateKs": 3200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -164,21 +173,21 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11040,
-      "Polarization": "H",
-      "SymbolRateKs": 5000,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
       "FrequencyMHz": 11041,
       "Polarization": "V",
       "SymbolRateKs": 4400,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11043,
+      "Polarization": "H",
+      "SymbolRateKs": 8300,
+      "Fec": "1/2",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -209,7 +218,7 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11058,
+      "FrequencyMHz": 11059,
       "Polarization": "V",
       "SymbolRateKs": 4400,
       "Fec": "3/4",
@@ -236,10 +245,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11067.5,
+      "FrequencyMHz": 11069.1,
       "Polarization": "V",
-      "SymbolRateKs": 7500,
-      "Fec": "3/4",
+      "SymbolRateKs": 4100,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []
@@ -512,6 +521,15 @@
           "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 11265,
+      "Polarization": "H",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
     },
     {
       "FrequencyMHz": 11265,
@@ -1703,46 +1721,7 @@
       "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": [
-        {
-          "Name": "IC YAPIMLAR",
-          "Package": "Service Provider",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "SPOR PGM",
-          "Package": "TRT",
-          "Languages": [
-            "eng",
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "HABER PGM",
-          "Package": "TRT",
-          "Languages": [
-            "eng",
-            "tur"
-          ],
-          "Type": "Unknown",
-          "IsFta": false
-        },
-        {
-          "Name": "TRT 2",
-          "Package": "TRT",
-          "Languages": [
-            "eng"
-          ],
-          "Type": "TV",
-          "IsFta": false
-        }
-      ]
+      "Channels": []
     },
     {
       "FrequencyMHz": 11522.1,
@@ -2024,12 +2003,21 @@
       ]
     },
     {
-      "FrequencyMHz": 11538.8,
+      "FrequencyMHz": 11537.2,
       "Polarization": "V",
-      "SymbolRateKs": 700,
-      "Fec": "2/5",
+      "SymbolRateKs": 2000,
+      "Fec": "3/5",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11542.5,
+      "Polarization": "V",
+      "SymbolRateKs": 7500,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -2042,6 +2030,54 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11565,
+      "Polarization": "V",
+      "SymbolRateKs": 8000,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
+          "Name": "IC YAPIMLAR",
+          "Package": "Service Provider",
+          "Languages": [
+            "eng"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "TRT Spor HD",
+          "Package": "TRT",
+          "Languages": [
+            "eng",
+            "tur"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TRT Haber HD",
+          "Package": "TRT",
+          "Languages": [
+            "eng",
+            "tur"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "TRT 2",
+          "Package": "TRT",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        }
+      ]
+    },
+    {
       "FrequencyMHz": 11587,
       "Polarization": "V",
       "SymbolRateKs": 7500,
@@ -2052,6 +2088,15 @@
     },
     {
       "FrequencyMHz": 11589.74,
+      "Polarization": "V",
+      "SymbolRateKs": 3333,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11593,
       "Polarization": "V",
       "SymbolRateKs": 3333,
       "Fec": "5/6",
@@ -2105,9 +2150,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11659,
+      "FrequencyMHz": 11660.5,
       "Polarization": "V",
-      "SymbolRateKs": 10000,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -3689,11 +3734,11 @@
       ]
     },
     {
-      "FrequencyMHz": 12054,
+      "FrequencyMHz": 12054.4,
       "Polarization": "H",
-      "SymbolRateKs": 27500,
+      "SymbolRateKs": 2962,
       "Fec": "5/6",
-      "Standard": "DVB-S",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -6398,7 +6443,26 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "ANKARA BURO 1",
+          "Package": "ANKARA BURO 1",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        },
+        {
+          "Name": "ANKARA BURO 2",
+          "Package": "ANKARA BURO 2",
+          "Languages": [
+            "tur"
+          ],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
     },
     {
       "FrequencyMHz": 12576.3,

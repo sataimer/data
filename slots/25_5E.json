@@ -135,7 +135,17 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Imam Ali Holy Shrine TV HD",
+          "Package": "IMAM ALI TV",
+          "Languages": [
+            "ara"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 11103.7,
@@ -597,6 +607,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11344,
+      "Polarization": "H",
+      "SymbolRateKs": 27500,
+      "Fec": "2/3",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11508.5,
       "Polarization": "V",
       "SymbolRateKs": 23000,
@@ -753,10 +772,10 @@
     {
       "FrequencyMHz": 11680.6,
       "Polarization": "V",
-      "SymbolRateKs": 2347,
+      "SymbolRateKs": 2616,
       "Fec": "2/3",
       "Standard": "DVB-S2",
-      "Modulation": "16APSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {

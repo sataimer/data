@@ -1101,7 +1101,7 @@
       ]
     },
     {
-      "FrequencyMHz": 3835,
+      "FrequencyMHz": 3835.3,
       "Polarization": "L",
       "SymbolRateKs": 5130,
       "Fec": "3/4",
@@ -1143,6 +1143,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_0_Maykop",
+          "Package": "RTRN_MAYKOP",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1235,6 +1242,13 @@
           ],
           "Type": "Unknown",
           "IsFta": true
+        },
+        {
+          "Name": "T2-MI_Orel",
+          "Package": "RTRN_Orel",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1288,13 +1302,20 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_0_Cherkessk",
+          "Package": "RTRN_Cherkessk",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
     {
-      "FrequencyMHz": 3867,
+      "FrequencyMHz": 3865.3,
       "Polarization": "R",
-      "SymbolRateKs": 3600,
+      "SymbolRateKs": 5130,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -1350,6 +1371,13 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_0",
+          "Package": "RTRN_Bryansk",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1484,6 +1512,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_0_Ivanovo",
+          "Package": "RTRN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1539,6 +1574,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_KIROV",
+          "Package": "RTRN",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1604,6 +1646,15 @@
           ],
           "Type": "TV",
           "IsFta": false
+        },
+        {
+          "Name": "Alania FM",
+          "Package": "RTRN",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "Unknown",
+          "IsFta": true
         },
         {
           "Name": "\u0420\u0430\u0434\u0438\u043E \u0420\u043E\u0441\u0441\u0438\u0438",
@@ -1774,6 +1825,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_0_Tatarstan",
+          "Package": "RTRN_Tatarstan",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1784,7 +1842,26 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
-      "Channels": []
+      "Channels": [
+        {
+          "Name": "Osetiya-Iryston",
+          "Package": null,
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "GTRK IR",
+          "Package": null,
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        }
+      ]
     },
     {
       "FrequencyMHz": 3942,
@@ -1829,6 +1906,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "N NOVGOROD",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1875,6 +1959,13 @@
           ],
           "Type": "Unknown",
           "IsFta": true
+        },
+        {
+          "Name": "T2_MI_0",
+          "Package": "RTRN_CHECHNYA",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1919,6 +2010,13 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -1965,8 +2063,24 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "T2_MI_Rostov",
+          "Package": "RTRN_Rostov",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
+    },
+    {
+      "FrequencyMHz": 3981.1,
+      "Polarization": "R",
+      "SymbolRateKs": 27800,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
     },
     {
       "FrequencyMHz": 3985.3,
@@ -2057,6 +2171,13 @@
           ],
           "Type": "Unknown",
           "IsFta": false
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
         }
       ]
     },
@@ -2150,6 +2271,50 @@
       "Modulation": "8PSK",
       "Channels": [
         {
+          "Name": "Rossiya 1",
+          "Package": "\u0420\u0422\u0420\u0421",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": false
+        },
+        {
+          "Name": "Rossiya 24",
+          "Package": "\u0413\u041F \u041A\u0421",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "OTR",
+          "Package": "\u0413\u041F \u041A\u0421",
+          "Languages": [
+            "rus"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
+          "Name": "\u0420\u0430\u0434\u0438\u043E \u0420\u043E\u0441\u0441\u0438\u0438",
+          "Package": "\u0413\u041F \u041A\u0421",
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": false
+        }
+      ]
+    },
+    {
+      "FrequencyMHz": 4085.8,
+      "Polarization": "L",
+      "SymbolRateKs": 15285,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": [
+        {
           "Name": "Perviy Kanal",
           "Package": "\u0420\u0422\u0420\u0421",
           "Languages": [
@@ -2225,17 +2390,14 @@
           "Languages": [],
           "Type": "Unknown",
           "IsFta": false
-        }
-      ]
-    },
-    {
-      "FrequencyMHz": 4085,
-      "Polarization": "L",
-      "SymbolRateKs": 15245,
-      "Fec": "3/4",
-      "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": [
+        },
+        {
+          "Name": "(T2-MI)",
+          "Package": null,
+          "Languages": [],
+          "Type": "Unknown",
+          "IsFta": true
+        },
         {
           "Name": "Rossiya 1",
           "Package": "\u0420\u0422\u0420\u0421",
@@ -2243,11 +2405,11 @@
             "rus"
           ],
           "Type": "TV",
-          "IsFta": false
+          "IsFta": true
         },
         {
           "Name": "Rossiya 24",
-          "Package": "\u0413\u041F \u041A\u0421",
+          "Package": "\u0420\u0422\u0420\u0421",
           "Languages": [
             "rus"
           ],
@@ -2256,7 +2418,7 @@
         },
         {
           "Name": "OTR",
-          "Package": "\u0413\u041F \u041A\u0421",
+          "Package": "\u0420\u0422\u0420\u0421",
           "Languages": [
             "rus"
           ],
@@ -2265,18 +2427,20 @@
         },
         {
           "Name": "\u0420\u0430\u0434\u0438\u043E \u0420\u043E\u0441\u0441\u0438\u0438",
-          "Package": "\u0413\u041F \u041A\u0421",
-          "Languages": [],
+          "Package": "\u0420\u0422\u0420\u0421",
+          "Languages": [
+            "rus"
+          ],
           "Type": "Unknown",
-          "IsFta": false
+          "IsFta": true
         }
       ]
     },
     {
       "FrequencyMHz": 11471,
       "Polarization": "V",
-      "SymbolRateKs": 4247,
-      "Fec": "1/2",
+      "SymbolRateKs": 1750,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []

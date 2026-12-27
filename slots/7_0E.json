@@ -72,11 +72,13 @@
           "IsFta": false
         },
         {
-          "Name": "NHL Service-5",
+          "Name": "UFC Clean",
           "Package": "Telstra",
-          "Languages": [],
+          "Languages": [
+            "eng"
+          ],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "ESPN EMEA Service-6",
@@ -170,12 +172,12 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10845.25,
+      "FrequencyMHz": 10854.2,
       "Polarization": "V",
-      "SymbolRateKs": 30000,
-      "Fec": "5/6",
-      "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "SymbolRateKs": 24750,
+      "Fec": "25/36",
+      "Standard": "DVB-S2X",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -221,17 +223,17 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 10928.3,
-      "Polarization": "H",
-      "SymbolRateKs": 32727,
-      "Fec": "None",
-      "Standard": "DVB-S2",
-      "Modulation": "64APSK",
+      "FrequencyMHz": 10908,
+      "Polarization": "V",
+      "SymbolRateKs": 63908,
+      "Fec": "1/4",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
       "FrequencyMHz": 10928.3,
-      "Polarization": "V",
+      "Polarization": "H",
       "SymbolRateKs": 32727,
       "Fec": "None",
       "Standard": "DVB-S2",
@@ -241,7 +243,7 @@
     {
       "FrequencyMHz": 10957.3,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 7500,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -284,6 +286,15 @@
       "Channels": []
     },
     {
+      "FrequencyMHz": 11002.9,
+      "Polarization": "V",
+      "SymbolRateKs": 107123,
+      "Fec": "3/5",
+      "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 11007.8,
       "Polarization": "H",
       "SymbolRateKs": 7200,
@@ -307,15 +318,6 @@
       "SymbolRateKs": 7200,
       "Fec": "3/4",
       "Standard": "DVB-S2",
-      "Modulation": "8PSK",
-      "Channels": []
-    },
-    {
-      "FrequencyMHz": 11041.7,
-      "Polarization": "V",
-      "SymbolRateKs": 9600,
-      "Fec": "2/3",
-      "Standard": "DVB-S2X",
       "Modulation": "8PSK",
       "Channels": []
     },
@@ -572,9 +574,9 @@
       "FrequencyMHz": 11173.1,
       "Polarization": "V",
       "SymbolRateKs": 2899,
-      "Fec": "3/4",
+      "Fec": "1/2",
       "Standard": "DVB-S2",
-      "Modulation": "32APSK",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -587,9 +589,9 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 11182.7,
+      "FrequencyMHz": 11181.1,
       "Polarization": "H",
-      "SymbolRateKs": 7200,
+      "SymbolRateKs": 4938,
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
@@ -629,6 +631,15 @@
       "Fec": "3/4",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 11220.8,
+      "Polarization": "V",
+      "SymbolRateKs": 24760,
+      "Fec": "5/6",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
       "Channels": []
     },
     {
@@ -1164,9 +1175,9 @@
       "FrequencyMHz": 11650.2,
       "Polarization": "V",
       "SymbolRateKs": 4400,
-      "Fec": "1/3",
+      "Fec": "8/9",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "8PSK",
       "Channels": []
     },
     {
@@ -1628,6 +1639,24 @@
       "Polarization": "H",
       "SymbolRateKs": 7200,
       "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12731.2,
+      "Polarization": "H",
+      "SymbolRateKs": 4938,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 12736.6,
+      "Polarization": "V",
+      "SymbolRateKs": 4000,
+      "Fec": "9/10",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []

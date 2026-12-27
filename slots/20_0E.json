@@ -95,6 +95,15 @@
           "IsFta": true
         },
         {
+          "Name": "ERI TV",
+          "Package": null,
+          "Languages": [
+            "amh"
+          ],
+          "Type": "TV",
+          "IsFta": true
+        },
+        {
           "Name": "Nile TV International",
           "Package": null,
           "Languages": [
@@ -283,7 +292,7 @@
           "IsFta": true
         },
         {
-          "Name": "Oman - Holy Quran",
+          "Name": "Oman -Holy Quran",
           "Package": "JMC",
           "Languages": [
             "ara"
@@ -371,7 +380,7 @@
           "IsFta": true
         },
         {
-          "Name": "European Progrm",
+          "Name": "European Program",
           "Package": "JMC",
           "Languages": [
             "ara"
@@ -423,6 +432,33 @@
       "SymbolRateKs": 31200,
       "Fec": "31/45",
       "Standard": "DVB-S2X",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4004.2,
+      "Polarization": "R",
+      "SymbolRateKs": 30000,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4031.3,
+      "Polarization": "L",
+      "SymbolRateKs": 1239,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
+      "Modulation": "QPSK",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4031.3,
+      "Polarization": "R",
+      "SymbolRateKs": 1239,
+      "Fec": "1/4",
+      "Standard": "DVB-S2",
       "Modulation": "QPSK",
       "Channels": []
     },
@@ -551,6 +587,24 @@
       "SymbolRateKs": 34285,
       "Fec": "None",
       "Standard": "DVB-S2X",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4159.2,
+      "Polarization": "L",
+      "SymbolRateKs": 494,
+      "Fec": "None",
+      "Standard": "DVB-S2",
+      "Modulation": "AUTO",
+      "Channels": []
+    },
+    {
+      "FrequencyMHz": 4182.5,
+      "Polarization": "L",
+      "SymbolRateKs": 1401,
+      "Fec": "None",
+      "Standard": "DVB-S2",
       "Modulation": "AUTO",
       "Channels": []
     },

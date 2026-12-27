@@ -869,21 +869,21 @@
         },
         {
           "Name": "Big Brother VIP Albania 1",
-          "Package": "Tring Digital",
+          "Package": "Tring TV",
           "Languages": [
             "alb"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Big Brother VIP Albania 2",
-          "Package": "Tring Digital",
+          "Package": "Tring TV",
           "Languages": [
             "alb"
           ],
           "Type": "TV",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Love Radio",
@@ -5614,10 +5614,10 @@
       "Channels": []
     },
     {
-      "FrequencyMHz": 12512.5,
+      "FrequencyMHz": 12511,
       "Polarization": "H",
-      "SymbolRateKs": 9600,
-      "Fec": "3/4",
+      "SymbolRateKs": 7200,
+      "Fec": "5/6",
       "Standard": "DVB-S2",
       "Modulation": "8PSK",
       "Channels": []

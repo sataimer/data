@@ -138,8 +138,8 @@
       "FrequencyMHz": 10778.6,
       "Polarization": "V",
       "SymbolRateKs": 16100,
-      "Fec": "1/2",
-      "Standard": "DVB-S",
+      "Fec": "None",
+      "Standard": "DVB-S2",
       "Modulation": "AUTO",
       "Channels": []
     },
@@ -276,7 +276,7 @@
       "SymbolRateKs": 3220,
       "Fec": "None",
       "Standard": "DVB-S2",
-      "Modulation": "QPSK",
+      "Modulation": "AUTO",
       "Channels": []
     },
     {
@@ -2632,6 +2632,15 @@
       ]
     },
     {
+      "FrequencyMHz": 12360.5,
+      "Polarization": "V",
+      "SymbolRateKs": 27500,
+      "Fec": "3/4",
+      "Standard": "DVB-S2",
+      "Modulation": "8PSK",
+      "Channels": []
+    },
+    {
       "FrequencyMHz": 12398.8,
       "Polarization": "H",
       "SymbolRateKs": 27500,
@@ -3593,20 +3602,16 @@
         {
           "Name": "Oxig\u00E9nio",
           "Package": "MeoNos",
-          "Languages": [
-            "por"
-          ],
+          "Languages": [],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "Radar",
           "Package": "MeoNos",
-          "Languages": [
-            "por"
-          ],
+          "Languages": [],
           "Type": "Unknown",
-          "IsFta": true
+          "IsFta": false
         },
         {
           "Name": "R\u00E1dio Regional",
